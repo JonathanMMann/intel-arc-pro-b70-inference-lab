@@ -1,0 +1,2 @@
+{"endpoint": "completions", "label": "cold", "prompt_tokens": 512, "completion_tokens": 128, "ttft_s": 0.34588, "e2e_s": 1.832642, "prefill_tps": 1480.3, "decode_tps": 86.1}
+{"endpoint": "completions", "label": "warm", "prompt_tokens": 512, "completion_tokens": 128, "ttft_s": 0.348039, "e2e_s": 1.83381, "prefill_tps": 1471.1, "decode_tps": 86.2}

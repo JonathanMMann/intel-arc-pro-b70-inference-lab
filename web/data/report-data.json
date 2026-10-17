@@ -1,0 +1,63 @@
+{
+  "schema_version": "evidence-report-v2",
+  "b70": {
+    "primary": {
+      "title": "Recovered MTP4 + v5 p512/g128 repetitions",
+      "decode_tps": 86.1,
+      "ttft_s": 0.345,
+      "prefill_tps": 1485.8,
+      "runs": 5,
+      "label": "warm median / 5 paired cold-warm repetitions",
+      "source": "artifacts/b70-benchmarks/mtp4_v5_p512_g128_rep1_20260914.jsonl through rep5",
+      "status": "historical owner measurement",
+      "note": "Qwen3.8-27B GPTQ INT4, B70, vLLM XPU, MTP4 + mixed-split v5. This is separate from the README's earlier 84.56 tok/s / 0.352 s historical headline; the two records have different recovered runtime conditions and are both retained."
+    },
+    "headline": {
+      "title": "README historical favorite configuration",
+      "decode_tps": 84.56,
+      "ttft_s": 0.352,
+      "prefill_tps": null,
+      "runs": null,
+      "label": "p512/g128, single request, no prefix cache",
+      "source": "README.md#my-favorite-configuration",
+      "status": "historical owner measurement",
+      "note": "Preserved historical headline: Qwen3.8-27B on B70 with vLLM XPU. Do not silently replace it with later measurements."
+    },
+    "suite": {
+      "title": "OpenAI local standard suite",
+      "backend": "EXL3 XPU Qwen3.8-27B MTP3 FP8 KV",
+      "source": "artifacts/b70-benchmarks/exl3-xpu-qwen38-27b-mtp3_20261017T014500Z.jsonl",
+      "status": "historical owner measurement",
+      "note": "A different backend/configuration from the MTP4 + v5 records. It supplies the six repeatable standard cells; compare only within matching conditions.",
+      "rows": [
+        {"case":"chat p512/g128 · single","prompt_tokens":540,"completion_tokens":75,"ttft_s":0.349,"prefill_tps":1548.9,"decode_tps":77.0},
+        {"case":"completions p512/g128 · single","prompt_tokens":529,"completion_tokens":128,"ttft_s":0.348,"prefill_tps":1522.3,"decode_tps":100.0},
+        {"case":"chat p8192/g128 · single","prompt_tokens":8221,"completion_tokens":128,"ttft_s":3.148,"prefill_tps":2611.9,"decode_tps":68.1},
+        {"case":"completions p8192/g128 · single","prompt_tokens":8210,"completion_tokens":128,"ttft_s":3.158,"prefill_tps":2600.1,"decode_tps":83.5},
+        {"case":"chat p512/g128 · parallel 4","prompt_tokens":512,"completion_tokens":128,"ttft_s":null,"prefill_tps":82.2,"decode_tps":47.8,"aggregate_decode_tps":52.8},
+        {"case":"completions p512/g128 · parallel 4","prompt_tokens":512,"completion_tokens":128,"ttft_s":null,"prefill_tps":340.3,"decode_tps":69.8,"aggregate_decode_tps":148.2}
+      ]
+    }
+  },
+  "rtx3080": {
+    "title": "Bonsai 2 27B · valid llama-bench repetitions",
+    "platform": "NVIDIA RTX 3080 10 GB",
+    "backend": "Prism CUDA llama.cpp, build 9a9394a",
+    "comparison_eligible": false,
+    "warning": "Reference/control only: it is a different model and backend from the primary B70 Qwen configuration. The available PCIe capture was post-hoc and idle, so it cannot support cross-GPU conclusions.",
+    "source": "artifacts/rtx3080-benchmarks/bonsai2-27b-rtx3080-20260921-*.txt",
+    "runs": [
+      {"id":"172055","batch":"not recorded","pp512":948.90,"pp1024":943.57,"tg128":43.59,"tg256":43.16,"source":"bonsai2-27b-rtx3080-20260921-172055.txt"},
+      {"id":"173355","batch":"4096 / 1024","pp512":949.65,"pp1024":1074.75,"tg128":43.53,"tg256":42.95,"source":"bonsai2-27b-rtx3080-20260921-173355.txt"},
+      {"id":"173612","batch":"default / 1024","pp512":942.53,"pp1024":1061.44,"tg128":43.07,"tg256":42.54,"source":"bonsai2-27b-rtx3080-20260921-173612.txt"}
+    ],
+    "artifact_ledger": {"valid_llama_bench":3,"invalid_command_attempts":2,"complete_cache_sessions":8,"partial_cache_sessions":2,"empty_cache_sessions":6}
+  },
+  "bonsai_ledger": [
+    {"date":"2026-09-19","kind":"accepted implementation invariant","title":"Packed PQ2_0 footprint preserved","value":"6.65 GiB PQ2_0 records · 6.74 GiB XPU allocated","status":"accepted","source":"research/bonsai2-vllm-xpu/BENCHMARKS.md#phase-2-load-preflight","note":"Packed-storage audit, not a throughput result."},
+    {"date":"2026-09-19","kind":"end-to-end experimental","title":"Native packed cold prefill","value":"33.4 / 30.9 / 30.6 tok/s at p512 / p2048 / p8191","status":"experimental","source":"research/bonsai2-vllm-xpu/BENCHMARKS.md#phase-3-xe2-dpas-staged-record-prefill","note":"Cache-salted, one-token integration checks; not comparable to production GPTQ."},
+    {"date":"2026-09-19","kind":"microbenchmark","title":"Staged DPAS packed linear","value":"M=128: 1.256 ms · M=512: 2.240 ms · M=2048: 9.027 ms","status":"accepted","source":"research/bonsai2-vllm-xpu/BENCHMARKS.md#phase-3-xe2-dpas-staged-record-prefill","note":"Kernel evidence, not a server throughput claim."},
+    {"date":"2026-09-20","kind":"negative result","title":"Cyclic GDN adapter","value":"21.7 and 21.4 tok/s at cold p512","status":"rejected","source":"research/bonsai2-vllm-xpu/BENCHMARKS.md#phase-4-gdn-adapter-investigation-2026-09-20-rejected","note":"Correct but slower than the accepted reference-GDN baseline."},
+    {"date":"2026-09-20","kind":"negative result","title":"Standalone native GDN","value":"19.7 / 20.2 tok/s at cold p512","status":"rejected","source":"research/bonsai2-vllm-xpu/BENCHMARKS.md#phase-4-standalone-gdn-recurrence-2026-09-20-correctness-only","note":"Correctness reference only; disabled by default due to slower real-server prefill."}
+  ]
+}
