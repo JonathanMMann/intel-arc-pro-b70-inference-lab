@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Interactive evidence explorer for Intel Arc Pro B70 LLM inference benchmarks.">
+  <title>Arc Pro B70 · Inference Evidence Explorer</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
+  <header class="hero">
+    <div class="eyebrow">INTEL ARC PRO B70 · REPRODUCIBLE EVIDENCE</div>
+    <div class="headline-row"><div><h1>Inference<br><em>Evidence Explorer</em></h1><p class="lede">Compare benchmark evidence without flattening its context. B70 is primary; RTX controls remain visibly comparison-ineligible.</p></div><div class="orb" aria-hidden="true">B70</div></div>
+    <div class="hero-meta"><span>● Historical data, not live telemetry</span><span>◆ Raw artifacts retained</span><span>↗ Click any row for evidence</span></div>
+  </header>
+  <main>
+    <section class="intro"><div><span class="kicker">PRIMARY CONFIGURATION</span><h2>Qwen3.8-27B · vLLM XPU</h2><p>The documented p512/g128 B70 cell is a single-stream, no-prefix-cache owner measurement. It is not a multi-user promise.</p></div><div id="favoriteMetric" class="favorite-metric"></div></section>
+    <section class="metrics" id="metrics" aria-label="Filtered summary metrics"></section>
+    <section class="controls" aria-label="Benchmark filters">
+      <div class="control-head"><div><span class="kicker">EXPLORE THE RECORDS</span><h2>Filter, sort, inspect, compare.</h2></div><button id="reset" class="quiet">Reset filters</button></div>
+      <div class="filters">
+        <label>Platform<select id="platform"><option value="">All platforms</option></select></label>
+        <label>Evidence<select id="evidence"><option value="">All evidence</option></select></label>
+        <label>Scenario<select id="scenario"><option value="">All scenarios</option></select></label>
+        <label>Search<input id="search" type="search" placeholder="model, backend, source…"></label>
+        <label class="checkbox"><input id="eligible" type="checkbox"> Eligible only</label>
+      </div>
+    </section>
+    <section class="workspace">
+      <div class="table-wrap"><div class="table-note"><span id="resultCount"></span><span>Choose up to two rows to compare.</span></div><table><thead><tr><th></th><th data-sort="platform">Platform</th><th data-sort="family">Model / family</th><th data-sort="scenario">Scenario</th><th data-sort="prompt_tokens">Input ↕</th><th data-sort="prefill_tps">Prefill tok/s ↕</th><th data-sort="decode_tps">Decode tok/s ↕</th><th data-sort="ttft_s">TTFT ↕</th><th data-sort="evidence_status">Evidence</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <aside id="compare" class="compare"><span class="kicker">COMPARE</span><h2>Select two rows</h2><p>Comparable claims require matching conditions and eligible link evidence.</p></aside>
+    </section>
+    <section class="method"><span class="kicker">HOW TO READ THIS</span><div class="method-grid"><article><h3>Evidence first</h3><p>Every record links to its retained source. Unknown metadata stays unknown.</p></article><article><h3>Controls ≠ conclusions</h3><p>RTX 3080 results are reference controls only. Their PCIe link evidence is post-hoc and idle.</p></article><article><h3>Repeatable future runs</h3><p>Use <code>benchmarks/run_openai_suite.py</code> for reviewed JSONL, metadata, and a report.</p></article></div></section>
+  </main>
+  <dialog id="detail"><button id="close" aria-label="Close detail">×</button><div id="detailBody"></div></dialog>
+  <footer>Intel Arc Pro B70 Inference Lab · Dashboard data is generated from retained repository evidence.</footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>
