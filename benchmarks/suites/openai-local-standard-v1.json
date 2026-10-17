@@ -1,0 +1,12 @@
+{
+  "version": "openai-local-standard-v1",
+  "description": "Stable no-prefix-cache OpenAI-compatible cells adapted from AI Scripts/inference-bench/standard-suite.json.",
+  "cells": [
+    {"id":"chat_p512_g128_single","endpoint":"chat","prompt_tokens":512,"output_tokens":128,"concurrency":1},
+    {"id":"completions_p512_g128_single","endpoint":"completions","prompt_tokens":512,"output_tokens":128,"concurrency":1},
+    {"id":"chat_p8192_g128_single","endpoint":"chat","prompt_tokens":8192,"output_tokens":128,"concurrency":1},
+    {"id":"completions_p8192_g128_single","endpoint":"completions","prompt_tokens":8192,"output_tokens":128,"concurrency":1},
+    {"id":"chat_p512_g128_parallel4","endpoint":"chat","prompt_tokens":512,"output_tokens":128,"concurrency":4},
+    {"id":"completions_p512_g128_parallel4","endpoint":"completions","prompt_tokens":512,"output_tokens":128,"concurrency":4}
+  ]
+}

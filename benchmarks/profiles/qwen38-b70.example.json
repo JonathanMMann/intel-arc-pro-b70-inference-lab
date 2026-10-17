@@ -1,0 +1,6 @@
+{
+  "profile_version":"b70-qwen38-v1", "platform":"Intel Arc Pro B70 32 GB", "backend":"vLLM XPU",
+  "model":"REPLACE_WITH_SERVER_MODEL_ID", "model_revision":"unknown", "quantization":"unknown",
+  "context_length":"unknown", "kv_cache_format":"unknown",
+  "notes":"Publication-safe template: never commit local filesystem paths, credentials, or personal endpoints."
+}
