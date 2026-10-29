@@ -1,16 +1,30 @@
-const $ = s => document.querySelector(s); const state={records:[],raw:[],sort:"platform",direction:1};
-const fmt=(v,s="")=>v===null||v===undefined?"—":`${Number.isFinite(v)?v.toFixed(v<10?3:2).replace(/\.0+$/,""):v}${s}`;
-const text=v=>v??"unknown";
-function card(item, cls="") { return `<article class="evidence-card ${cls}"><span class="kicker">${item.status}</span><h3>${item.title}</h3><div class="card-metrics"><div><strong>${fmt(item.decode_tps)}</strong><span>decode tok/s</span></div><div><strong>${fmt(item.ttft_s," s")}</strong><span>TTFT</span></div></div><p>${item.label||item.note}</p><div class="source-label">SOURCE · ${item.source}</div></article>`; }
-function sourceRecord(platform,label,item,evidence,note="") { return {platform,label,prefill_tps:item.prefill_tps,decode_tps:item.decode_tps,ttft_s:item.ttft_s,evidence,source:item.source,note:note||item.note||"",raw:item}; }
-function b70(data) { $("#b70Cards").innerHTML=card(data.primary,"primary")+card(data.headline); $("#suiteRows").innerHTML=data.suite.rows.map(row=>`<tr><td>${row.case}</td><td class="num">${row.prompt_tokens} / ${row.completion_tokens}</td><td class="num">${fmt(row.prefill_tps)} tok/s</td><td class="num">${fmt(row.decode_tps)} tok/s</td><td class="num">${fmt(row.ttft_s," s")}</td><td class="num">${fmt(row.aggregate_decode_tps)} tok/s</td></tr>`).join(""); data.suite.rows.forEach(row=>state.records.push(sourceRecord("Intel Arc Pro B70 32 GB",row.case,row,"standard suite",data.suite.note))); state.records.push(sourceRecord("Intel Arc Pro B70 32 GB",data.primary.title,data.primary,data.primary.status));state.records.push(sourceRecord("Intel Arc Pro B70 32 GB",data.headline.title,data.headline,data.headline.status)); }
-function rtx(data) { $("#rtxWarning").textContent=data.warning; $("#rtxRows").innerHTML=data.runs.map(row=>`<tr><td>Run ${row.id}</td><td>${row.batch}</td><td class="num">${fmt(row.pp512)} tok/s</td><td class="num">${fmt(row.pp1024)} tok/s</td><td class="num">${fmt(row.tg128)} tok/s</td><td class="num">${fmt(row.tg256)} tok/s</td><td><code>${row.source}</code></td></tr>`).join("");const median=a=>[...a].sort((x,y)=>x-y)[1];$("#rtxSummary").innerHTML=`<div><strong>${fmt(median(data.runs.map(r=>r.pp512)))}</strong><span>median pp512 tok/s</span></div><div><strong>${fmt(median(data.runs.map(r=>r.tg128)))}</strong><span>median tg128 tok/s</span></div><div><strong>3</strong><span>valid llama-bench repetitions</span></div>`;$("#artifactLedger").innerHTML=Object.entries(data.artifact_ledger).map(([key,value])=>`<span><b>${value}</b> ${key.replaceAll("_"," ")}</span>`).join(""); data.runs.forEach(run=>state.records.push({platform:data.platform,label:`Bonsai 2 27B · ${run.id}`,prefill_tps:run.pp512,decode_tps:run.tg128,ttft_s:null,evidence:"RTX reference control",source:`artifacts/rtx3080-benchmarks/${run.source}`,note:data.warning,raw:run})); }
-function ledger(entries) { $("#ledger").innerHTML=entries.map(item=>`<article class="ledger-row ${item.status}"><span>${item.date}</span><div><span class="tag ${item.status}">${item.status}</span><h3>${item.title}</h3><strong>${item.value}</strong><p>${item.note}</p><div class="source-label">SOURCE · ${item.source}</div></div></article>`).join("");entries.forEach(item=>state.records.push({platform:"Intel Arc Pro B70 32 GB",label:`Bonsai · ${item.title}`,prefill_tps:null,decode_tps:null,ttft_s:null,evidence:`Bonsai ${item.status}`,source:item.source,note:`${item.value}. ${item.note}`,raw:item}));$("#toggleLedger").onclick=()=>{$("#ledger").classList.toggle("hidden");$("#toggleLedger").textContent=$("#ledger").classList.contains("hidden")?"Show ledger":"Hide ledger"}; }
-function choices(id,key){[...new Set(state.records.map(r=>r[key]))].filter(Boolean).sort().forEach(v=>$(id).append(new Option(v,v)));}
-function visible(){const q=$("#search").value.toLowerCase();return [...state.records,...($("#includeRaw").checked?state.raw:[])].filter(r=>(!$("#platform").value||r.platform===$("#platform").value)&&(!$("#evidence").value||r.evidence===$("#evidence").value)&&(!q||Object.values(r).join(" ").toLowerCase().includes(q))).sort((a,b)=>{const x=a[state.sort],y=b[state.sort];if(x==null)return 1;if(y==null)return-1;return typeof x==="number"?state.direction*(x-y):state.direction*String(x).localeCompare(String(y))});}
-function renderExplorer(){const records=visible();$("#resultCount").textContent=`${records.length} evidence records`;$("#explorerRows").innerHTML=records.map((r,i)=>`<tr data-index="${i}"><td>${r.platform}</td><td>${r.label}</td><td class="num">${fmt(r.prefill_tps)}</td><td class="num">${fmt(r.decode_tps)}</td><td class="num">${fmt(r.ttft_s," s")}</td><td><span class="tag ${r.evidence.includes("rejected")?"rejected":r.evidence.includes("reference")?"blocked":"good"}">${r.evidence}</span></td></tr>`).join("");document.querySelectorAll("#explorerRows tr").forEach((tr,i)=>tr.onclick=()=>detail(records[i]));}
-function detail(r){$("#detailBody").innerHTML=`<span class="kicker">SOURCE RECORD</span><h2>${r.label}</h2><p>${r.note}</p><div class="detail-grid"><div><span>platform</span>${r.platform}</div><div><span>status</span>${r.evidence}</div><div><span>prefill</span>${fmt(r.prefill_tps)} tok/s</div><div><span>decode</span>${fmt(r.decode_tps)} tok/s</div><div><span>TTFT</span>${fmt(r.ttft_s," s")}</div></div><div class="detail-source">SOURCE · ${r.source}</div>`;$("#detail").showModal();}
-function rawRecord(value,source,line){return{platform:"NVIDIA RTX 3080 10 GB",label:`Cache trial · ${value.scenario} · ${source.replace("bonsai2-server-cache-","").replace(".jsonl","")}`,prefill_tps:value.prompt_tps,decode_tps:value.decode_tps,ttft_s:null,evidence:"raw cache trial (not headline)",source:`artifacts/rtx3080-benchmarks/${source}:${line}`,note:"Individual raw cache observation. It is intentionally excluded from headline metrics and cannot support cross-GPU comparison.",raw:value};}
-async function loadRaw(){const sources=await fetch("data/rtx-jsonl-sources.json").then(r=>r.json());const batches=await Promise.all(sources.map(async source=>{const content=await fetch(`../artifacts/rtx3080-benchmarks/${source}`).then(r=>r.text());return content.trim().split("\n").filter(Boolean).map((line,i)=>rawRecord(JSON.parse(line),source,i+1));}));state.raw=batches.flat();}
-async function main(){const data=await fetch("data/report-data.json").then(r=>r.json());b70(data.b70);rtx(data.rtx3080);ledger(data.bonsai_ledger);choices("#platform","platform");choices("#evidence","evidence");document.querySelectorAll("select,input").forEach(el=>el.addEventListener(el.type==="search"?"input":"change",renderExplorer));document.querySelectorAll("th[data-sort]").forEach(th=>th.onclick=()=>{const k=th.dataset.sort;state.direction=state.sort===k?-state.direction:1;state.sort=k;renderExplorer()});$("#close").onclick=()=>$("#detail").close();await loadRaw();renderExplorer();}
-main().catch(error=>document.querySelector("main").innerHTML=`<p class="load-error">Could not load report data (${error}). Serve the repository root with a local web server.</p>`);
+const table = document.querySelector("#records");
+const summary = document.querySelector("#summary");
+
+const show = value => value === null || value === undefined ? "unknown" : value;
+
+fetch("../data/benchmarks.json")
+  .then(response => {
+    if (!response.ok) throw new Error(`HTTP ${response.status}`);
+    return response.json();
+  })
+  .then(data => {
+    const records = data.records;
+    summary.textContent = `${records.length} canonical records · schema ${data.schema_version}`;
+    table.innerHTML = records.map(record => `
+      <tr>
+        <td><code>${record.id}</code></td>
+        <td>${record.result_class.replaceAll("_", " ")}</td>
+        <td>${record.status}</td>
+        <td>${record.gpu.name}</td>
+        <td>${record.model.name}</td>
+        <td>${show(record.workload.prompt_tokens)} / ${show(record.workload.completion_tokens)}</td>
+        <td>${show(record.metrics.prefill_tps)}</td>
+        <td>${show(record.metrics.decode_tps)}</td>
+        <td>${show(record.metrics.ttft_seconds)}</td>
+        <td>${record.comparison_eligible ? "yes" : "no"}</td>
+      </tr>`).join("");
+  })
+  .catch(error => {
+    summary.textContent = `Could not load canonical data: ${error.message}`;
+  });

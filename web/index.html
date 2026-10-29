@@ -1,11 +1,33 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Source-backed B70, RTX 3080, and Bonsai inference evidence."><title>Arc Pro B70 · Evidence Report</title><link rel="stylesheet" href="assets/style.css"></head>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Canonical Intel Arc Pro B70 inference evidence.">
+  <title>Intel Arc Pro B70 · Canonical Evidence</title>
+  <link rel="stylesheet" href="assets/style.css">
+</head>
 <body>
-<header class="hero"><div class="eyebrow">INTEL ARC PRO B70 · EVIDENCE, NOT HYPE</div><div class="headline-row"><div><h1>Inference<br><em>Evidence Report</em></h1><p class="lede">A publication view of the B70, the RTX 3080 Bonsai reference, and the experimental work that connects them—without pretending unlike measurements are equivalent.</p></div><div class="orb">B70</div></div><div class="hero-meta"><span>● B70 is primary</span><span>◆ RTX is reference-only</span><span>↗ Every claim names its source</span></div></header>
-<main>
-<section class="verdict"><span class="kicker">WHAT IS DEFINITIVE</span><h2>One primary platform. Three evidence layers.</h2><p>Published B70 cells appear first. RTX 3080 results sit beside them for context, with comparison disabled. Bonsai development results are a ledger, not a leaderboard.</p></section>
-<section id="b70" class="panel"><div class="section-title"><div><span class="kicker">01 · PRIMARY PLATFORM</span><h2>Intel Arc Pro B70</h2></div><span class="tag good">published evidence</span></div><div id="b70Cards" class="feature-grid"></div><div class="suite-head"><div><h3>Repeatable standard-suite cells</h3><p>Different backend/config from the MTP4 + v5 headline. Internal comparison only.</p></div><div class="source-label">SOURCE · recovered OpenAI suite</div></div><div class="table-wrap"><table><thead><tr><th>Case</th><th>Input</th><th>Prefill</th><th>Decode</th><th>TTFT</th><th>Aggregate</th></tr></thead><tbody id="suiteRows"></tbody></table></div></section>
-<section class="compare-stage"><div class="section-title"><div><span class="kicker">02 · REFERENCE CONTROL</span><h2>RTX 3080 Bonsai 2</h2></div><span class="tag blocked">cross-GPU comparison disabled</span></div><div class="comparison-note" id="rtxWarning"></div><div class="rtx-summary" id="rtxSummary"></div><div class="table-wrap"><table><thead><tr><th>Valid run</th><th>Batch / ubatch</th><th>pp512</th><th>pp1024</th><th>tg128</th><th>tg256</th><th>Source</th></tr></thead><tbody id="rtxRows"></tbody></table></div><div id="artifactLedger" class="artifact-ledger"></div></section>
-<section class="ledger-section"><div class="section-title"><div><span class="kicker">03 · RESEARCH LEDGER</span><h2>Bonsai: accepted, experimental, rejected</h2></div><button id="toggleLedger" class="quiet">Show ledger</button></div><p class="section-copy">This is the answer to “what are all those runs?” Only a small, source-backed set belongs in the public story. The rest remains in raw artifacts and the negative-results ledger.</p><div id="ledger" class="ledger hidden"></div></section>
-<section class="explorer"><div class="section-title"><div><span class="kicker">DETAIL</span><h2>Explore individual source records</h2></div><label class="toggle"><input id="includeRaw" type="checkbox"> Include raw RTX cache trials</label></div><div class="filters"><label>Platform<select id="platform"><option value="">All platforms</option></select></label><label>Evidence<select id="evidence"><option value="">All evidence</option></select></label><label>Search<input id="search" type="search" placeholder="model, backend, source…"></label></div><div class="table-wrap"><div class="table-note"><span id="resultCount"></span><span>Click a row for its retained evidence.</span></div><table><thead><tr><th data-sort="platform">Platform</th><th data-sort="label">Measurement</th><th data-sort="prefill_tps">Prefill</th><th data-sort="decode_tps">Decode</th><th data-sort="ttft_s">TTFT</th><th data-sort="evidence">Status</th></tr></thead><tbody id="explorerRows"></tbody></table></div></section>
-</main><dialog id="detail"><button id="close" aria-label="Close detail">×</button><div id="detailBody"></div></dialog><footer>Intel Arc Pro B70 Inference Lab · Static report generated in your browser from repository evidence.</footer><script src="assets/app.js"></script></body></html>
+  <header class="hero">
+    <div class="eyebrow">INTEL ARC PRO B70 · REPRODUCIBLE INFERENCE</div>
+    <div class="headline-row"><div><h1>Canonical<br><em>Evidence</em></h1><p class="lede">A direct view of the repository's validated machine-readable benchmark records. Intel Arc Pro B70 is the primary platform; reference controls remain explicitly separate.</p></div><div class="orb">B70</div></div>
+    <div class="hero-meta"><span>● owner measurements labeled</span><span>◆ controls separated</span><span>↗ raw evidence linked in canonical data</span></div>
+  </header>
+  <main>
+    <section class="verdict">
+      <span class="kicker">SINGLE SOURCE OF TRUTH</span>
+      <h2>Generated from <code>data/benchmarks.json</code></h2>
+      <p id="summary">Loading canonical records…</p>
+      <p>Unknown metadata stays unknown. Experimental Bonsai and RTX 3080 controls are not cross-GPU comparisons.</p>
+    </section>
+    <section class="compare-stage">
+      <div class="table-wrap"><table>
+        <thead><tr><th>ID</th><th>Class</th><th>Status</th><th>GPU</th><th>Model / backend</th><th>Prompt / output</th><th>Prefill tok/s</th><th>Decode tok/s</th><th>TTFT s</th><th>Comparable</th></tr></thead>
+        <tbody id="records"></tbody>
+      </table></div>
+    </section>
+  </main>
+  <footer><p>Methodology and contribution paths are documented in the repository. This page contains no independent benchmark values.</p></footer>
+  <script src="assets/app.js"></script>
+</body>
+</html>

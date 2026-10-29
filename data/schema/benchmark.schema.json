@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/jonathanmann/intel-arc-pro-b70-inference-lab/data/schema/benchmark.schema.json",
+  "title": "Intel Arc Pro B70 inference benchmark dataset",
+  "type": "object",
+  "required": ["schema_version", "records"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": "1.0.0"},
+    "records": {
+      "type": "array",
+      "items": {"$ref": "#/$defs/record"}
+    }
+  },
+  "$defs": {
+    "nullableNumber": {"type": ["number", "null"]},
+    "nullableInteger": {"type": ["integer", "null"]},
+    "nullableString": {"type": ["string", "null"]},
+    "record": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id", "result_class", "status", "comparison_eligible", "date",
+        "system_id", "gpu", "model", "backend", "configuration",
+        "workload", "metrics", "provenance"
+      ],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9._-]+$"},
+        "result_class": {
+          "enum": ["owner_measurement", "external_community", "reference_control", "estimate"]
+        },
+        "status": {
+          "enum": ["accepted", "experimental", "negative_result", "superseded", "blocked"]
+        },
+        "comparison_eligible": {"type": "boolean"},
+        "date": {"type": ["string", "null"], "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$"},
+        "system_id": {"type": "string"},
+        "gpu": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "vram_bytes", "pcie_generation", "pcie_width"],
+          "properties": {
+            "name": {"type": "string"},
+            "vram_bytes": {"$ref": "#/$defs/nullableInteger"},
+            "pcie_generation": {"$ref": "#/$defs/nullableInteger"},
+            "pcie_width": {"$ref": "#/$defs/nullableInteger"}
+          }
+        },
+        "model": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "revision", "quantization"],
+          "properties": {
+            "name": {"type": "string"},
+            "revision": {"$ref": "#/$defs/nullableString"},
+            "quantization": {"type": "string"}
+          }
+        },
+        "backend": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["name", "version", "commit", "runtime_or_container"],
+          "properties": {
+            "name": {"type": "string"},
+            "version": {"$ref": "#/$defs/nullableString"},
+            "commit": {"$ref": "#/$defs/nullableString"},
+            "runtime_or_container": {"$ref": "#/$defs/nullableString"}
+          }
+        },
+        "configuration": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "context_tokens", "kv_format", "batch_size", "ubatch_size",
+            "mtp", "concurrency", "prefix_cache", "raw_command"
+          ],
+          "properties": {
+            "context_tokens": {"$ref": "#/$defs/nullableInteger"},
+            "kv_format": {"$ref": "#/$defs/nullableString"},
+            "batch_size": {"$ref": "#/$defs/nullableInteger"},
+            "ubatch_size": {"$ref": "#/$defs/nullableInteger"},
+            "mtp": {"$ref": "#/$defs/nullableString"},
+            "concurrency": {"$ref": "#/$defs/nullableInteger"},
+            "prefix_cache": {"type": ["boolean", "null"]},
+            "raw_command": {"$ref": "#/$defs/nullableString"}
+          }
+        },
+        "workload": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["scenario", "prompt_tokens", "completion_tokens", "warm_state"],
+          "properties": {
+            "scenario": {"type": "string"},
+            "prompt_tokens": {"$ref": "#/$defs/nullableInteger"},
+            "completion_tokens": {"$ref": "#/$defs/nullableInteger"},
+            "warm_state": {"enum": ["cold", "warm", "mixed", "not_recorded"]}
+          }
+        },
+        "metrics": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["prefill_tps", "decode_tps", "aggregate_decode_tps", "ttft_seconds", "vram_bytes"],
+          "properties": {
+            "prefill_tps": {"$ref": "#/$defs/nullableNumber"},
+            "decode_tps": {"$ref": "#/$defs/nullableNumber"},
+            "aggregate_decode_tps": {"$ref": "#/$defs/nullableNumber"},
+            "ttft_seconds": {"$ref": "#/$defs/nullableNumber"},
+            "vram_bytes": {"$ref": "#/$defs/nullableInteger"}
+          }
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["evidence", "verification", "notes"],
+          "properties": {
+            "evidence": {"type": "array", "minItems": 1, "items": {"type": "string"}},
+            "verification": {"type": "string"},
+            "notes": {"type": "string"}
+          }
+        }
+      }
+    }
+  }
+}

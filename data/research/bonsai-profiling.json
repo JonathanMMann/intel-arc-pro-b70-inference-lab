@@ -1,0 +1,59 @@
+{
+  "schema_version": "1.0.0",
+  "project": "Bonsai 2 vLLM/XPU experimental research",
+  "accepted_checkout": "a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c",
+  "model_storage": {
+    "format": "PQ2_0 packed 34-byte records per 128 weights",
+    "reported_device_weight_gib": 6.83,
+    "persistent_expansion_or_repack": false,
+    "evidence": "research/bonsai2-vllm-xpu/BENCHMARKS.md#refreshed-guarded-512-token-runtime-baseline-2026-09-21"
+  },
+  "real_runtime_profiles": [
+    {
+      "id": "b70-bonsai-prefill-2k-20260921",
+      "workload": "Real guarded vLLM request: 2048 repetitions of ' hello', one generated token, 3072 context, 1024-token chunking",
+      "total_synchronized_xpu_ms": 70045.0,
+      "pq2_ms": 69274.0,
+      "pq2_share_percent": 98.90,
+      "pq2_calls": 768,
+      "evidence": "research/bonsai2-vllm-xpu/BENCHMARKS.md#real-runtime-xpu-attribution-representative-2k-prefill-2026-09-21"
+    },
+    {
+      "id": "b70-bonsai-matched-decode-20260921",
+      "workload": "Difference between matched one-token and two-token real vLLM traces for 'The capital of France is'",
+      "total_incremental_xpu_ms": 67.272,
+      "pq2_ms": 50.577,
+      "pq2_share_percent": 75.18,
+      "pq2_calls": 257,
+      "measured_subtotal_ms": 60.797,
+      "measured_subtotal_share_percent": 90.37,
+      "evidence": "research/bonsai2-vllm-xpu/BENCHMARKS.md#matched-real-runtime-decode-accounting-2026-09-21"
+    }
+  ],
+  "bandwidth": {
+    "official_spec_gb_s": 608.0,
+    "measured_d2d_gb_s": 562.36,
+    "probe": "Two 512 MiB uint8 device buffers; five warmups; twenty synchronized copies",
+    "equivalent_packed_decode_payload_gb_s": 146.0,
+    "interpretation": "The accepted path is limited primarily by unpack/convert/accumulate work, packed-symbol instruction efficiency, and insufficient projection concurrency—not by PCIe or a general VRAM-bandwidth ceiling.",
+    "evidence": "research/bonsai2-vllm-xpu/BENCHMARKS.md#b70-bandwidth-ceiling-versus-packed-pq2-decode-2026-09-21"
+  },
+  "correctness_oracle": {
+    "prompt": "The capital of France is",
+    "temperature": 0,
+    "completion_tokens": 16,
+    "token_ids": [11751, 11, 279, 11, 279, 11, 279, 11, 279, 11, 279, 11, 279, 11, 279, 11],
+    "text": " Paris, the, the, the, the, the, the, the,",
+    "status": "historically passed on physical B70 by the accepted checkout; fresh rerun pending",
+    "evidence": "research/bonsai2-vllm-xpu/BENCHMARKS.md"
+  },
+  "recovery_handles": {
+    "1756709": "17567093b3ac54cb925b5de2c3e08a02865457ff",
+    "22893f6": "22893f6455455647d39c3d83f72329575d3e86a1",
+    "a3ec76c": "a3ec76cf2c73851bc7cd1471e73f359d280e8368",
+    "e81f0db": "e81f0dbbd602bacb65a72ad51d51e7835d6dab15",
+    "b570e25": "b570e2528af3ef79e6a566e9f2e549c07d1d79d8",
+    "4b4afe8": "4b4afe81712f5c95998b0e94887234e3ffed99dc",
+    "62b4be9": "62b4be9b40f3746023d73b32ebb8b4cf44cfa95d"
+  }
+}

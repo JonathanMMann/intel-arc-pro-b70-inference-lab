@@ -1,0 +1,37 @@
+{
+  "schema_version": "1.0.0",
+  "systems": [
+    {
+      "id": "jonathan-b70-ryzen7700x-2026",
+      "role": "primary",
+      "gpu": "Intel Arc Pro B70",
+      "vram_bytes": 34359738368,
+      "gpu_pci_id": "8086:e223",
+      "pcie_generation": null,
+      "pcie_width": null,
+      "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+      "ram_bytes": 32757821440,
+      "os": "Manjaro Linux",
+      "kernel": "6.18.49-1-MANJARO",
+      "gpu_driver": "xe",
+      "capture_date": "2026-10-29",
+      "evidence": "Fresh local read-only probes: uname, /etc/os-release, lspci -nnk, lscpu, and free -b. Negotiated PCIe link data was not exposed by the unprivileged capture and remains unknown. Historical runs may use earlier kernels/runtimes recorded per benchmark."
+    },
+    {
+      "id": "jonathan-rtx3080-control-2026",
+      "role": "reference_control",
+      "gpu": "NVIDIA GeForce RTX 3080",
+      "vram_bytes": 10737418240,
+      "gpu_pci_id": "10de:2206",
+      "pcie_generation": null,
+      "pcie_width": null,
+      "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+      "ram_bytes": 32757821440,
+      "os": "Manjaro Linux",
+      "kernel": "6.18.49-1-MANJARO",
+      "gpu_driver": "610.57.04 (fresh container-visible probe; historical benchmark driver unknown)",
+      "capture_date": "2026-10-29",
+      "evidence": "Historical llama.cpp output reports 9,874 MiB usable VRAM and compute capability 8.6. Fresh container-visible nvidia-smi identifies a 10,240 MiB RTX 3080 and driver 610.57.04. During a fresh, separate 512-token control request it reported P2 and negotiated PCIe Gen3 x1; this current observation is not attributed to the historical benchmark. No historical under-load negotiated PCIe capture was recovered, so all RTX records remain comparison_eligible=false."
+    }
+  ]
+}
