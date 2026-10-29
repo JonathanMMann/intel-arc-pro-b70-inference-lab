@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "bonsai-vllm-xpu-reference"
+version = "0.1.0"
+description = "Correctness-first Bonsai 2 primitives for vLLM/XPU"
+requires-python = ">=3.10"
+dependencies = ["torch", "pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

@@ -15,7 +15,7 @@ from bonsai_vllm.reference import (BonsaiLinear, dequantize_pq2_0,
                                    dequantize_ptq1_0, fwht)
 
 PROJECT = Path(__file__).resolve().parents[1]
-PRISM = PROJECT.parent / "prism-llama.cpp"
+PRISM = Path(os.environ.get("PRISM_LLAMA_CPP", PROJECT.parent / "prism-llama.cpp"))
 
 
 @pytest.fixture(scope="session")

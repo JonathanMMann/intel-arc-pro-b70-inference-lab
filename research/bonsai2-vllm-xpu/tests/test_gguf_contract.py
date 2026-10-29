@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 
 import pytest
@@ -5,7 +6,10 @@ import pytest
 from bonsai_vllm.gguf import read_bonsai_gguf
 
 
-MODEL = Path(__file__).resolve().parents[1] / "models" / "Ternary-Bonsai-2-27B-PQ2_0.gguf"
+MODEL = Path(os.environ.get(
+    "BONSAI_GGUF_PATH",
+    Path(__file__).resolve().parents[1] / "models" / "Ternary-Bonsai-2-27B-PQ2_0.gguf",
+))
 
 
 @pytest.mark.skipif(not MODEL.exists(), reason="requires isolated Bonsai 2 GGUF")

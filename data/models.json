@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0.0",
+  "scope_note": "Catalog of model/checkpoint families for which owner evidence contains an executed benchmark, correctness control, capacity attempt, or experimental kernel run. A catalog entry is not itself a performance claim.",
+  "models": [
+    {
+      "id": "qwen38-sergiio-gptq-int4-mtp-bf16",
+      "name": "SergiioB/Qwen3.8-27B-GPTQ-Int4-sym-G128-MTP-BF16",
+      "revision": "9d189a60e4c0ad7f9f47cd94bfa393ca10b3924e",
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["vLLM XPU 0.27.2-based image", "vLLM XPU 0.29.0 control"],
+      "configurations": ["MTP off and MTP1-MTP4", "BF16 draft plus mixed-split v5", "experimental S+M1 draft INT4", "prefix cache on/off", "eager/XPU graph", "single-stream and controlled C2/C5"],
+      "evidence": ["data/benchmarks.json", "artifacts/b70-benchmarks/", "artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md", "https://jonathanmann.tech/blog/qwen38-intel-arc-b70/"],
+      "status": "measured"
+    },
+    {
+      "id": "qwen38-unsloth-gguf-q4xl",
+      "name": "unsloth/Qwen3.8-27B-GGUF (Qwen3.8-27B-UD-Q4_K_XL.gguf)",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["llama.cpp Vulkan", "llama.cpp SYCL"],
+      "configurations": ["MTP off and embedded MTP depths 1-4", "q4_0 K/V cache", "131072 configured context", "parallel 1"],
+      "evidence": ["https://jonathanmann.tech/blog/qwen38-intel-arc-b70/", "artifacts/b70-benchmarks/README.md"],
+      "status": "measured"
+    },
+    {
+      "id": "qwen38-exl3",
+      "name": "Qwen3.8-27B EXL3",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["EXL3 XPU"],
+      "configurations": ["MTP3", "FP8 KV", "OpenAI local standard suite", "context-depth suite"],
+      "evidence": ["artifacts/b70-benchmarks/exl3-xpu-qwen38-27b-mtp3_20261017T014500Z.jsonl"],
+      "status": "measured_experimental"
+    },
+    {
+      "id": "qwen36-35b-a3b-q4km",
+      "name": "unsloth/Qwen3.6-35B-A3B-GGUF (UD-Q4_K_M)",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["llama.cpp Vulkan", "llama.cpp SYCL"],
+      "configurations": ["q4_0, q8_0, and f16 KV cache", "single stream", "2/4/8 slots", "ubatch 512-2048", "2K-32K context-depth suite"],
+      "evidence": ["https://jonathanmann.tech/blog/intel-arc-b70-llama-cpp-benchmarks/", "https://jonathanmann.tech/blog/intel-arc-b70-context-decay-kv-cache/"],
+      "status": "measured"
+    },
+    {
+      "id": "qwen36-35b-a3b-mtp-q4xl",
+      "name": "unsloth/Qwen3.6-35B-A3B-MTP-GGUF (UD-Q4_K_XL)",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["llama.cpp SYCL", "llama.cpp Vulkan launcher profiles"],
+      "configurations": ["embedded MTP", "f16 KV depth suite", "single stream"],
+      "evidence": ["https://jonathanmann.tech/blog/intel-arc-b70-context-decay-kv-cache/"],
+      "status": "measured"
+    },
+    {
+      "id": "qwen36-27b-q4xl",
+      "name": "Qwen3.6-27B dense Q4_K_XL",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["llama.cpp Vulkan", "llama.cpp SYCL"],
+      "configurations": ["post-Mesa single-stream tg128 dense control"],
+      "evidence": ["https://jonathanmann.tech/blog/intel-arc-b70-llama-cpp-benchmarks/#the-consolidated-numbers"],
+      "status": "measured"
+    },
+    {
+      "id": "qwen38-haberstroh-autoround",
+      "name": "HaberstrohSystems/Qwen3.8-27B-int4-g128-sym-autoround",
+      "revision": "53ea9f5a021f8b614c7fe8741c0efc795a907063",
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["vLLM XPU INC/AutoRound control"],
+      "configurations": ["MTP off deterministic target-only gate"],
+      "evidence": ["artifacts/b70-benchmarks/qwen38-checkpoint-controls-20260915.md"],
+      "status": "correctness_control_failed"
+    },
+    {
+      "id": "qwen38-cyspiegel-autoround",
+      "name": "CySpiegel/Qwen3.8-27B-Int4-AutoRound",
+      "revision": "595bfa29cb858cb3121b36844fcd70347685ec80",
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["vLLM XPU INC/AutoRound control"],
+      "configurations": ["MTP off deterministic target-only gate"],
+      "evidence": ["artifacts/b70-benchmarks/qwen38-checkpoint-controls-20260915.md"],
+      "status": "correctness_control_failed"
+    },
+    {
+      "id": "qwen38-official-fp8",
+      "name": "Qwen/Qwen3.8-27B-FP8",
+      "revision": "017b9c7af6b5689d5dd426a76e0bc077eb5ca20a",
+      "hardware": ["Intel Arc Pro B70 32 GB"],
+      "backends": ["vLLM XPU official FP8 capacity control"],
+      "configurations": ["4K and 8K startup attempts; no completion request"],
+      "evidence": ["artifacts/b70-benchmarks/qwen38-checkpoint-controls-20260915.md"],
+      "status": "not_measured_insufficient_vram_for_kv"
+    },
+    {
+      "id": "bonsai2-27b-pq2",
+      "name": "PrismML Ternary-Bonsai-2-27B-PQ2_0",
+      "revision": null,
+      "hardware": ["Intel Arc Pro B70 32 GB", "NVIDIA GeForce RTX 3080 10 GiB control (historical runtime reported 9,874 MiB usable)"],
+      "backends": ["experimental out-of-tree vLLM XPU", "Prism llama.cpp CUDA reference control"],
+      "configurations": ["packed PQ2_0", "native PQ2 linear", "FWHT", "cyclic GDN", "eager one-stream guarded server", "llama-bench CUDA control"],
+      "evidence": ["research/bonsai2-vllm-xpu/", "artifacts/rtx3080-benchmarks/"],
+      "status": "measured_experimental"
+    }
+  ]
+}
