@@ -1,8 +1,8 @@
 # Bonsai 2 → vLLM/XPU: correctness notes
 
 Status: Phase 1 reference implementation. This checkout is intentionally
-separate from both the user's production launcher and the `vllm-xpu-kernels`
-clone. No vLLM package, kernel, model, or container image has been modified.
+separate from upstream vLLM and `vllm-xpu-kernels`. The reference implementation
+does not modify upstream packages or model weights.
 
 ## Reference revisions studied
 
@@ -121,8 +121,8 @@ method with a GGUF importer:
    byte order and FP16 scale interpretation while avoiding a decoded weight
    parameter; signs and FWHT deliberately remain separate for oracle parity.
 
-This isolates unsupported GGUF/Bonsai loading from the existing production
-GPTQ stack and gives an exact fallback for correctness debugging.
+This isolates unsupported GGUF/Bonsai loading from the GPTQ path and provides
+an exact fallback for correctness debugging.
 
 ## Phase 2 artifact inventory
 
@@ -135,13 +135,10 @@ the ordinary Qwen3 loader.
 
 ### B70 load preflight
 
-At the Phase 2 probe, B70 reported 34,242,297,856 bytes total and
-4,988,088,320 bytes free. The user's existing `lsv` vLLM production container
-is serving Qwen GPTQ and occupies the balance. A packed-only Bonsai model is
-6.8 GiB on disk, so it cannot safely be loaded concurrently. This is a resource
-constraint, not a reason to alter or stop the production configuration.
+At the Phase 2 preflight, B70 reported 34,242,297,856 bytes total and
+4,988,088,320 bytes free, insufficient for the 6.8 GiB packed model.
 
-Once the user explicitly stopped `lsv`, an isolated XPU upload of all 851 GGUF
+A subsequent isolated XPU upload of all 851 GGUF
 tensors consumed 7,235,448,832 allocated bytes (7.72 GB reserved) and left
 25,344,913,408 bytes free. The upload preserved 402 PQ2_0 tensors as raw bytes;
 the only non-PQ2 tensors were 353 F32 tensors (10,582,016 bytes) and 96 F16
@@ -162,7 +159,7 @@ is enabled automatically on an XPU-capable PyTorch runtime.
 
 The isolated checkout now registers `bonsai_gguf` and `bonsai` through vLLM's
 public loader/quantization registration APIs (`sitecustomize.py` imports the
-plugin). No installed or production vLLM file is modified. The loader maps all
+plugin). The plugin does not modify upstream vLLM files. The loader maps all
 851 GGUF tensors to the pinned `Qwen3_5ForCausalLM` implementation, retaining
 all 402 PQ2_0 payloads as `uint8` packed parameters. It uses the normal vLLM
 paths for the 353 F32 and 96 F16 tensors, including GDN and full-attention
@@ -192,8 +189,7 @@ No performance optimization has been performed.
 
 ## Phase 3A isolated SYCL toolchain
 
-Native PQ2 work uses the disposable Docker image `bonsai-oneapi-xpu-dev`, not
-the production vLLM environment. It is built reproducibly from the pinned XPU
+Native PQ2 work uses the disposable Docker image `bonsai-oneapi-xpu-dev`. It is built reproducibly from the pinned XPU
 vLLM image plus Intel's `intel/oneapi:latest` image (digest
 `sha256:e9db518398753434ee5aab9740a25f1d3134396a30be1569cfad8f8b0d90740c`):
 
@@ -206,8 +202,7 @@ docker run --rm --entrypoint bash --device=/dev/dri -v /dev/dri:/dev/dri:ro \
 The verified compiler is Intel oneAPI DPC++/C++ Compiler 2026.1.0
 (`2026.1.0.20260617`). It sees the Arc Pro B70 through Level Zero and compiled
 and ran a minimal `single_task` SYCL kernel which returned `42`. The dev image
-uses PyTorch `2.13.0+xpu`; it does not install or alter host drivers, Level
-Zero, production PyTorch, or the production vLLM container.
+uses PyTorch `2.13.0+xpu`.
 
 Prism CUDA's PQ2_0 path treats a row as K/128 records of 34 bytes: a
 little-endian FP16 scale plus 32 bytes with four consecutive 2-bit codes each.
@@ -262,8 +257,7 @@ cd /work && python scripts/build_native_pq2_xpu.py
 
 The script emits the ignored local artifact
 `bonsai_vllm/native/build/bonsai_pq2_xpu/bonsai_pq2_xpu.so`; the plugin loads
-that artifact only when `BONSAI_NATIVE_PQ2=1`. Nothing is installed into the
-host Python, production vLLM, or the host Intel runtime.
+that artifact only when `BONSAI_NATIVE_PQ2=1`. The extension is built and loaded inside the experiment container.
 
 On the physical B70, the final native test command passed six cases: direct
 PQ2_0 oracle comparisons at M=1, 8, 128, 512, and 2048 plus the out-of-tree
@@ -286,8 +280,7 @@ must not be used for measurements.  The guarded launcher uses a disposable
 container with an explicit 18 GiB host-memory/swap cgroup ceiling and a
 conservative 0.75 XPU-memory-utilization ceiling by default, so an accidental
 unpacked allocation is contained to the experiment rather than risking host
-memory pressure.  It mounts the checkout read-only and touches neither the
-production vLLM container nor host driver/runtime.
+memory pressure.  It mounts the checkout read-only.
 
 The launcher also explicitly sets `max_num_seqs=1`,
 `max_num_batched_tokens=1024`, and `kv_cache_memory_bytes=4G`.  These are
@@ -301,12 +294,11 @@ bounded: XPU utilization must remain in `[0.25, 0.75]`, the host cgroup limit
 may not exceed 16 GiB (12 GiB by default), model length may not exceed 9,216,
 and the container is limited to 512 processes.  The launcher additionally
 refuses to start unless `MemAvailable` can cover the requested cgroup limit
-plus an 8 GiB host reserve.  The B70 host has no swap; this preflight prevents
-a full-model container from consuming memory required by the desktop or driver.
+plus an 8 GiB host reserve.  This preflight prevents a full-model container from consuming memory
+required by the operating system or driver.
 These are deliberately harness constraints rather than performance settings.
 They prevent an accidental return to the rejected unquantized/BF16 launch
-shape from placing unbounded allocation pressure on the host or B70.  No XPU
-experiment container is currently running.
+shape from placing unbounded allocation pressure on the host or B70.
 
 The tightened default was smoke-tested on the physical B70 on 2026-09-21.
 The accepted eager native-PQ2 configuration loaded its 6.83 GiB model in
@@ -533,9 +525,7 @@ cgroup and again matched the full deterministic Prism completion.  It shows
 that the repeated 34,816x5,120 gate/up and 5,120x17,408 down projections,
 rather than the once-per-token vocabulary head, dominate packed-PQ2 decode.
 The next PQ2 investigation must therefore target those repeated shapes while
-keeping the current 34-byte records packed.  The profiling server was stopped
-immediately after its single request; only the CPU Prism reference remains
-resident.
+keeping the current 34-byte records packed.  The trace covers a single request.
 
 The selected follow-up is a paired-code decode unpacker in
 `native/pq2_linear_xpu.cpp`.  Its only layout assumption is already guaranteed
@@ -551,9 +541,7 @@ DPAS prefill implementation without a representation change.
 This choice was made only after an 8 GiB-capped oneAPI build passed all 17
 physical-B70 native PQ2/FWHT/GDN tests, each full-model candidate/control
 completion exactly matched Prism, and a matched 12 GiB-capped real-vLLM run
-reduced the five-request mean from 1.672 s to 1.618 s.  Both servers were
-stopped after the measurements.  No production vLLM package, driver, or host
-GPU runtime was modified.
+reduced the five-request mean from 1.672 s to 1.618 s.
 
 The 512-token prefill trace subsequently added explicit boundaries around the
 already accepted loader-mapped tiled Xe2 GDN call.  It attributes most
@@ -563,8 +551,7 @@ transient DPAS SLM-expansion experiment was therefore tested.  It passed the
 full native suite and improved isolated shape timings, but the required
 real-vLLM check regressed slightly (11.900 s versus 11.804 s for an otherwise
 identical exact 512-token request).  That experiment was removed completely;
-the established direct-byte DPAS prefill remains selected.  Candidate and
-control servers were explicitly stopped and no host runtime changed.
+the established direct-byte DPAS prefill remains selected.
 
 A separate 16x32 DPAS tile was also compiled and passed the native suite.  It
 used two 16-column accumulators per subgroup to reuse A fragments, but

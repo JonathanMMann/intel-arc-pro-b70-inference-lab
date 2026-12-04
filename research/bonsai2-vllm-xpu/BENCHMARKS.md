@@ -8,15 +8,12 @@ expected to be far slower and use far more memory than a fused implementation.
 
 ## Phase 2 load preflight (2026-09-19)
 
-The isolated B70 probe reported 34,242,297,856 bytes total and only
-4,988,088,320 bytes free. The production container `lsv` is actively serving
-the existing Qwen GPTQ configuration and owns the remaining XPU allocation.
-The 6.8 GiB Bonsai GGUF therefore must **not** be uploaded while that service is
-running: even packed model bytes alone exceed currently free memory. No model
-load, generation, or performance result has been recorded under this state.
+The initial B70 preflight reported 34,242,297,856 bytes total and
+4,988,088,320 bytes free, insufficient for the 6.8 GiB packed model.
+No performance result is attributed to that preflight.
 
-After the user stopped `lsv`, a disposable B70 container uploaded all 851 GGUF
-tensors in their native on-disk dtypes, with no PQ2_0 decode:
+A subsequent isolated probe uploaded all 851 GGUF tensors in their native
+on-disk dtypes, with no PQ2_0 decode:
 
 | measurement | bytes | GiB |
 | --- | ---: | ---: |
@@ -88,7 +85,7 @@ python -m pytest -q
 
 ## Measurement template after the gate passes
 
-Record these separately; do not compare them with the user's production GPTQ
+Record these separately; do not compare them with GPTQ
 results until model quality and generation parity have been established.
 
 | device | format | shape (M,N,K) | prefill/decode | ms | tokens/s | peak XPU memory | commit |
@@ -920,8 +917,7 @@ an in-flight request. The request was exactly 2,048 repetitions of
 This cold request includes first-use `layer_norm_fwd_kernel` and
 `batch_memcpy_kernel` JIT compilation plus one decode token and HTTP, so it is
 not an isolated prefill figure. The response reported 2,048 prompt tokens,
-was finite, and exited successfully. The container was stopped immediately
-after result collection; no Bonsai model server remains running.
+was finite, and exited successfully. The result is a single-request measurement.
 
 ### Rejected overlapped-unpack DPAS prefill pipeline (2026-09-21)
 

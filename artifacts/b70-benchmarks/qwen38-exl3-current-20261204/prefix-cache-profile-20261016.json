@@ -1,6 +1,5 @@
 {
-  "source": "Owner EXL3 profile captured with the historical benchmark",
-  "private_paths_and_endpoints_omitted": true,
+  "source": "Historical benchmark configuration",
   "settings": {
     "MODEL_ID": "qwen3.8-27b-exl3",
     "MODEL_REPOSITORY": "turboderp/Qwen3.8-27B-exl3",

@@ -27,7 +27,7 @@ The patch enables XPU device guards and disk PLE; defers an unused CUDA-only imp
 
 ## Reproduction
 
-The current port is text-only. [Comparison with the saved EXL3 setup](../../docs/exl3-to-qwen4.md) records the remaining context, FP8 KV, multimodal and gateway differences.
+The current port is text-only. [EXL3 configuration comparison](../../docs/exl3-to-qwen4.md) records the remaining context, FP8 KV and multimodal differences.
 
 The commands below use the current cache-enabled serving default. To reproduce the historical cache-off server configuration, launch with `serve --no-prefix-caching` and record that option in the benchmark's `--command` metadata.
 
@@ -39,7 +39,7 @@ docker build -f configs/qwen4-vllm-xpu/Dockerfile.xpu \
   -t qwen4-xpu:kernels-0.1.18 configs/qwen4-vllm-xpu
 python3 configs/qwen4-vllm-xpu/launch.py check
 python3 configs/qwen4-vllm-xpu/launch.py download
-# Free the B70 first; the isolated launcher refuses to compete with lsv.
+# Run on an available B70; the launcher checks for conflicts.
 python3 configs/qwen4-vllm-xpu/launch.py serve
 python3 configs/qwen4-vllm-xpu/smoke-openai.py
 python3 configs/qwen4-vllm-xpu/context-check.py

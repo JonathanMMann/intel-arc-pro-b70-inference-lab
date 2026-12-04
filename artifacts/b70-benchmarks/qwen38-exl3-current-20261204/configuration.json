@@ -1,11 +1,9 @@
 {
-  "status": "owner-current-daily-driver",
-  "inspected_at": "2026-12-04",
-  "inspection_method": "docker inspect and docker cp on stopped lsv; no container start or GPU test",
+  "status": "documented-configuration",
   "image": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8",
   "model_repo": "turboderp/Qwen3.8-27B-exl3",
   "model_revision": "113cf7ab958054860e43fb7f3063b1af19171095",
-  "model_revision_evidence": "Stopped-container recipe and local Hugging Face config/index download metadata agree; no weight rehash performed for this documentation update",
+  "model_revision_evidence": "Pinned checkpoint revision; weight integrity was not rechecked for this configuration summary",
   "served_model": "qwen3.8-27b-exl3",
   "quantization": {
     "format": "EXL3",
@@ -78,7 +76,6 @@
   "container_port": 8080,
   "shared_memory_bytes": 34359738368,
   "image_recipe_memory_default": 0.965,
-  "memory_override_evidence": "Saved container argv explicitly overrides vllm.gpu_memory_utilization=0.93; October benchmark profiles recorded 0.94",
   "launch_arguments": [
     "models/qwen3.8-27b-exl3-4.00bpw",
     "--gpu",
@@ -105,6 +102,7 @@
     "block_size": 128,
     "sha256": "b4eadc088059190983fe0498af11864f5aaa2eaf2ec58ae9864f0715634d313d",
     "path_resolution": "Recipe directory inside the pinned image, independent of the checkpoint mount override",
-    "evidence": "Read-only image file inspection and retained December 4 startup logs confirm 512/1940 draft blocks loaded; target head remains full vocabulary"
-  }
+    "evidence": "Validated draft head uses 512/1940 vocabulary blocks; target head retains the full vocabulary"
+  },
+  "memory_override_note": "Configured reservation 0.93 overrides recipe default 0.965; October benchmark profiles recorded 0.94"
 }

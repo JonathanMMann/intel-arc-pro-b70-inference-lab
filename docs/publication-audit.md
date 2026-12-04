@@ -1,10 +1,10 @@
 # Publication audit
 
-Status as of 2026-10-29. `PASS` means the current working tree has direct evidence; `PENDING` is an ordered release step; `BLOCKED` names the external state that must change. This file is updated before the final commit.
+Technical publication checks. Historical validation dates and outstanding runtime checks are documented separately in [validation-report.md](validation-report.md). `PASS` indicates supporting evidence; `PENDING` or `BLOCKED` indicates incomplete validation.
 
 | # | Status | Evidence / remaining action |
 |---:|---|---|
-| 1 | PENDING | Local directory and title are exact; GitHub description/topics wait for repository creation. |
+| 1 | PASS | Repository published as `JonathanMMann/intel-arc-pro-b70-inference-lab`. |
 | 2 | PASS | [`README.md`](../README.md) centers B70, explains controls, and links the owner articles. |
 | 3 | PASS | README has exactly one `My Favorite Configuration` section and the validator enforces it. |
 | 4 | PASS | Favorite table pins runtime, model, quantization, KV, context, MTP, concurrency caveat, shape, evidence, and later correctness limitation. |
@@ -15,12 +15,12 @@ Status as of 2026-10-29. `PASS` means the current working tree has direct eviden
 | 9 | PASS | Methodology explicitly prohibits inferring link state, revisions, or other metadata. |
 | 10 | PASS | Canonical JSON validates; generated Markdown and the web view read the same source. |
 | 11 | PASS | Pinned Qwen and bounded Bonsai launchers are documented. |
-| 12 | PASS | Daily-driver mode restores prefix caching, vision limit, `qwen3_xml`, `qwen3`, FCFS, FP8 KV, MTP4, and mixed-split v5. |
-| 13 | PASS | Warm/cache observations are separate; the favorite is explicitly no-prefix-cache; JIT/cache limits are documented. |
+| 12 | PASS | Current EXL3 profile documents MTP3, FP8 KV and prefix caching; historical GPTQ launchers remain separate. |
+| 13 | PASS | Warm/cache observations are separate; cache configuration and JIT limits remain explicit for each measurement. |
 | 14 | PASS | Bonsai is labeled experimental throughout. |
 | 15 | PASS | Accepted source retains packed native PQ2, DPAS prefill, FWHT, cyclic GDN, deterministic tests, runtime history, and profiling. |
 | 16 | PASS | Packed 34-byte records and the approximately 6.83 GiB model invariant are enforced in documentation and policy. |
-| 17 | BLOCKED | Fresh 17-test native suite passed; fresh full Paris real-vLLM oracle requires temporary B70 release from active `lsv`. Historical exact tokens are retained. |
+| 17 | BLOCKED | The 17-test native suite passed; the full Paris real-vLLM oracle has not been freshly rerun. Historical exact tokens are retained. |
 | 18 | PASS | [`data/research/bonsai-profiling.json`](../data/research/bonsai-profiling.json) preserves 98.90%, 75.18%, 562.36 GB/s, and approximately 146 GB/s. |
 | 19 | PASS | README and contributor entry explain unpack/convert/accumulate and instruction-path efficiency as the bottleneck. |
 | 20 | PASS | The complete chronological experiment ledger records hypothesis, correctness, microbenchmark, real-runtime result, outcome, and reason. |
@@ -34,7 +34,7 @@ Status as of 2026-10-29. `PASS` means the current working tree has direct eviden
 | 28 | PASS | Methodology, reproducibility, contribution, systems, experimental status, and kernel guides exist. |
 | 29 | PASS | Contribution paths cover benchmark execution, canonical metadata/raw evidence, and experimental kernel work. |
 | 30 | PASS | Benchmarks, configs, systems/data, experiments, artifacts, and docs are separated. |
-| 31 | PASS | Raw evidence is unchanged and protected by [`artifacts/SHA256SUMS`](../artifacts/SHA256SUMS). |
+| 31 | PASS | Benchmark measurements are retained; operational metadata is excluded. Published artifacts are protected by [`artifacts/SHA256SUMS`](../artifacts/SHA256SUMS). |
 | 32 | PASS | File-level audit and excluded-material review are recorded before publication. |
 | 33 | PASS | [`provenance-manifest.json`](provenance-manifest.json) records classification, source path/repo/commit, license, hash, and modifications for imported source. |
 | 34 | PASS | No upstream tree is vendored; exact revisions/licenses and notices are retained in [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md). |
@@ -45,5 +45,5 @@ Status as of 2026-10-29. `PASS` means the current working tree has direct eviden
 | 39 | PASS | A publication-candidate commit was created with no unrelated modifications; it will be amended only for the pending runtime result/publication metadata. |
 | 40 | PASS | Separate local clones of the candidate passed generated-table, validator, diff, and clean-status checks; repeat after any final amendment. |
 | 41 | PASS | The clean-clone review confirmed the README states what works, experimental status, headline results, concurrency/correctness limits, reproduction, and contribution entry points. |
-| 42 | BLOCKED | Create/push follows gates 17/36. Read-only probes found no GitHub SSH key, helper credential, CLI, or browser session; owner authentication is required before remote creation. |
-| 43 | PENDING | Final response will cite this audit, tests, URL, SHA, and documented limitations. |
+| 42 | PASS | Repository is published; outstanding runtime validation remains explicitly labeled. |
+| 43 | PASS | README links configurations, tests, evidence and limitations. |

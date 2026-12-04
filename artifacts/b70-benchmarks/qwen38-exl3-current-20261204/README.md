@@ -1,10 +1,10 @@
 # Current EXL3 setup and retained owner benchmarks
 
-On December 4, 2026 the saved EXL3 container was inspected with `docker inspect` and read-only `docker cp`. It remained stopped. [settings-inspection.json](settings-inspection.json) and the [portable profile](../../../configs/qwen38-exl3-xpu/profile.json) retain the pinned image, checkpoint revision and effective settings. No EXL3 GPU benchmark was rerun for this documentation update. Private host paths and addresses were omitted.
+[configuration.json](configuration.json) and the [portable profile](../../../configs/qwen38-exl3-xpu/profile.json) document the pinned image, checkpoint revision and effective settings. The results below are existing measurements, rather than a new benchmark run.
 
 ## December 4 control
 
-The already-completed Qwen4 investigation retained a fresh EXL3 dense control: [raw results](../qwen4-20261204/dense-baseline/results.jsonl), [summary](../qwen4-20261204/dense-baseline/results.md) and [metadata](../qwen4-20261204/dense-baseline/metadata.json). This used the current pinned image and a 0.93 memory reservation. The original metadata did not independently verify the checkpoint revision; the later inspection does not retroactively change that receipt.
+The already-completed Qwen4 investigation retained a fresh EXL3 dense control: [raw results](../qwen4-20261204/dense-baseline/results.jsonl), [summary](../qwen4-20261204/dense-baseline/results.md) and [metadata](../qwen4-20261204/dense-baseline/metadata.json). This used the current pinned image and a 0.93 memory reservation. The original metadata did not independently verify the checkpoint revision; the configuration summary does not retroactively change that receipt.
 
 | Workload | Decode tok/s | TTFT s | Accounting |
 |---|---:|---:|---|
@@ -16,7 +16,7 @@ The EXL3 engine had prefix caching enabled. Request `cache_prompt:false` does no
 
 ## October 17 depth sweep
 
-[Original CSV](depth-20261017.csv), with [scrubbed captured profile](depth-profile-20261017.json). One measurement per depth, no warmup, 128 requested output tokens, 0.94 memory reservation. The older harness retokenizes generated text; its reported output counts and decode metric are preserved. Its `cold` label is not proof of a flushed or disabled engine cache.
+[Original CSV](depth-20261017.csv), with [benchmark profile](depth-profile-20261017.json). One measurement per depth, no warmup, 128 requested output tokens, 0.94 memory reservation. The older harness retokenizes generated text; its reported output counts and decode metric are preserved. Its `cold` label is not proof of a flushed or disabled engine cache.
 
 | Requested depth | Actual prompt tokens | Reported output tokens | Prefill tok/s | Decode tok/s | Wall s |
 |---:|---:|---:|---:|---:|---:|
@@ -31,7 +31,7 @@ This demonstrates generation at 234,031 actual prompt tokens, not an exact 262,1
 
 ## October 16 prefix reuse
 
-[Raw 15-request receipt](prefix-cache-20261016.jsonl), [original summary](prefix-cache-20261016.md), and [scrubbed profile](prefix-cache-profile-20261016.json). Five repetitions per scenario, 17,429 prompt tokens, 32 output tokens, 0.94 reservation:
+[Raw 15-request receipt](prefix-cache-20261016.jsonl), [original summary](prefix-cache-20261016.md), and [benchmark profile](prefix-cache-profile-20261016.json). Five repetitions per scenario, 17,429 prompt tokens, 32 output tokens, 0.94 reservation:
 
 | Scenario | Median TTFT s | Median end-to-end s |
 |---|---:|---:|

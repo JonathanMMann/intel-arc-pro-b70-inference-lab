@@ -1,6 +1,6 @@
 # Qwen4 decode at depth on one B70, 2026-12-04
 
-Fresh owner measurement: **15/15 measured trials successful**, plus 5 warmups. Driver benchmark exit: 0; original dense service restored and arithmetic control passed.
+Fresh owner measurement: **15/15 measured trials successful**, plus 5 warmups. Driver benchmark exit: 0; arithmetic control passed.
 
 The selected broader-INT4 preset was unchanged: Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency at revision `197e3a855bda4aa9eee13d2bd52ae5c3c3978297`, MTP2, XPU graphs, BF16 activations/KV, disk-backed FP8 PLE, configured context 131072, four scheduler slots, 2048 batched tokens, utilization 0.92. Prefix caching was explicitly disabled in the recorded launch arguments. This sweep used one active request.
 
@@ -20,4 +20,4 @@ Each supported depth used one warmup and three measured trials; medians exclude 
 
 This is a new synthetic prompt family and a 256-token output workload. Do not directly substitute its decode figures for the earlier p512/g128 six-cell result (146 tok/s), the historical EXL3 depth numbers, or real coding-agent performance. It does not test retrieval, answer quality, concurrent load, or an exact 131072-token context boundary. Kernel warmup and OS/file-cache warmth remain distinct from engine prefix caching.
 
-The JSONL contains exact synthetic requests, raw response events, per-content-event relative timings, generated text, usage and failures. Metadata, suite definition and SHA are retained beside the summary; launch receipt records the actual artifact/runtime. Only private paths were replaced with `$AI_SCRIPTS`, `$REPO` or `$HOME`. Original files and full server logs remain unchanged in the ignored local session. No commits or pushes were performed.
+The JSONL contains exact synthetic requests, raw response events, per-content-event relative timings, generated text, usage and failures. Metadata, suite definition and SHA are retained beside the summary; launch receipt records the actual artifact/runtime. Only private paths were replaced with `$AI_SCRIPTS`, `$REPO` or `$HOME`. Operational metadata is excluded; benchmark timings and outputs are retained.
