@@ -120,6 +120,1322 @@
       "workload": {"scenario": "llama-bench tg128", "prompt_tokens": null, "completion_tokens": 128, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": null, "decode_tps": 43.53, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
       "provenance": {"evidence": ["artifacts/rtx3080-benchmarks/bonsai2-27b-rtx3080-20260921-173355.txt"], "verification": "Raw llama-bench output retained.", "notes": "Reference/control only; comparison_eligible remains false until historical under-load PCIe generation/width evidence is recovered."}
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-chat-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 551,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 2024.6,
+        "decode_tps": 98.3,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.272147,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-completions-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 529,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 2101.1,
+        "decode_tps": 146.0,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.251773,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-chat-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 8232,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1564.1,
+        "decode_tps": 92.8,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 5.263188,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-completions-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 8210,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1578.5,
+        "decode_tps": 134.7,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 5.201104,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-chat-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 4,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 441.6,
+        "decode_tps": 68.7,
+        "aggregate_decode_tps": 153.5,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. C4 aggregate includes prefill; per-request decode is a median; total output 491 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-lowlatency-completions-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 4,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 782.9,
+        "decode_tps": 108.0,
+        "aggregate_decode_tps": 273.4,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/lowlatency/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. C4 aggregate includes prefill; per-request decode is a median; total output 512 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-chat-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 551,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1913.1,
+        "decode_tps": 90.1,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.28801,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-completions-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 529,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 2152.3,
+        "decode_tps": 125.4,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.245787,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-chat-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 8232,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1574.7,
+        "decode_tps": 82.1,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 5.227791,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-completions-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 8210,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1589.1,
+        "decode_tps": 115.9,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 5.166365,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-chat-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 4,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 1004.0,
+        "decode_tps": 67.6,
+        "aggregate_decode_tps": 201.9,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. C4 aggregate includes prefill; per-request decode is a median; total output 512 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-day0-reference-completions-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+        "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+        "quantization": "compressed-tensors INT4 symmetric group-32 routed experts; BF16 dense weights; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; day-zero source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "qwen4-xpu:kernels-0.1.18; pinned base, source and patch in recipe/launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 65536,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; graphs",
+        "concurrency": 4,
+        "prefix_cache": false,
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 811.9,
+        "decode_tps": 96.5,
+        "aggregate_decode_tps": 256.9,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/reference/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "configs/qwen4-vllm-xpu/profile-reference.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Qwen4 engine prefix cache disabled. C4 aggregate includes prefill; per-request decode is a median; total output 512 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-chat-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 1,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 540,
+        "completion_tokens": 75,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1562.9,
+        "decode_tps": 69.1,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.345503,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-completions-p512-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 1,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 529,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1554.2,
+        "decode_tps": 101.8,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.340372,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-chat-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 1,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
+        "prompt_tokens": 8221,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 2606.8,
+        "decode_tps": 64.8,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 3.153619,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-completions-p8192-g128-single-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 1,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
+        "prompt_tokens": 8210,
+        "completion_tokens": 128,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 2613.9,
+        "decode_tps": 97.2,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 3.140928,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. Actual tokenizer usage shown; chat may end before cap128. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-chat-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 4,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; chat; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 536.0,
+        "decode_tps": 58.3,
+        "aggregate_decode_tps": 154.2,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. C4 aggregate includes prefill; per-request decode is a median; total output 512 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen38-day0-dense-completions-p512-g128-parallel4-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Qwen3.8-27B EXL3",
+        "revision": null,
+        "quantization": "EXL3; path reports 4.00bpw, artifact revision not independently reverified"
+      },
+      "backend": {
+        "name": "EXL3 XPU",
+        "version": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+        "commit": null,
+        "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"
+      },
+      "configuration": {
+        "context_tokens": 262144,
+        "kv_format": "FP8",
+        "batch_size": null,
+        "ubatch_size": null,
+        "mtp": "MTP3",
+        "concurrency": 4,
+        "prefix_cache": true,
+        "raw_command": "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+      },
+      "workload": {
+        "scenario": "Historical six-cell OpenAI harness; completions; one C4 measured batch after single-request warmup",
+        "prompt_tokens": null,
+        "completion_tokens": null,
+        "warm_state": "mixed"
+      },
+      "metrics": {
+        "prefill_tps": 647.4,
+        "decode_tps": 80.9,
+        "aggregate_decode_tps": 212.2,
+        "ttft_seconds": null,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/results.jsonl",
+          "artifacts/b70-benchmarks/qwen4-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-20261204/dense-baseline/metadata.json"
+        ],
+        "verification": "Fresh owner measurement on physical B70; raw aggregate retained unchanged except path scrubbing. Exact launch/source hashes retained for Qwen4.",
+        "notes": "Experimental local port; basic controls are not a broad accuracy evaluation. Dense engine prefix cache enabled; request cache_prompt:false is not a vLLM engine toggle; not certified cache-free. C4 aggregate includes prefill; per-request decode is a median; total output 512 tokens. May include shape JIT. Different native templates and speculative stream chunking limit direct interpretation. Repository-runner 36-trial output uses different prompts and is retained separately."
+      }
+    },
+    {
+      "id": "b70-qwen4-lowlatency-depth-p512-g256-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; c427d05c source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2; pinned base/kernel/source details in launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; XPU graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "benchmarks/run_decode_depth.py --url http://127.0.0.1:8094 --model qwen4 --max-model-len 131072 --engine-prefix-cache disabled; exact full arguments in artifact metadata"
+      },
+      "workload": {
+        "scenario": "openai-decode-depth-v1 streaming completions; synthetic tokenizer-calibrated target 512; fixed 256 output; three measured repetitions after one warmup",
+        "prompt_tokens": 512,
+        "completion_tokens": 256,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1952.9702486344268,
+        "decode_tps": 90.09707306678634,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 0.26216477202251554,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.jsonl",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
+        ],
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 90.448522 tok/s; median E2E 3.084071 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
+      }
+    },
+    {
+      "id": "b70-qwen4-lowlatency-depth-p8192-g256-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; c427d05c source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2; pinned base/kernel/source details in launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; XPU graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "benchmarks/run_decode_depth.py --url http://127.0.0.1:8094 --model qwen4 --max-model-len 131072 --engine-prefix-cache disabled; exact full arguments in artifact metadata"
+      },
+      "workload": {
+        "scenario": "openai-decode-depth-v1 streaming completions; synthetic tokenizer-calibrated target 8192; fixed 256 output; three measured repetitions after one warmup",
+        "prompt_tokens": 8191,
+        "completion_tokens": 256,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1570.6899083825906,
+        "decode_tps": 107.2281357448041,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 5.214905855245888,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.jsonl",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
+        ],
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 107.646037 tok/s; median E2E 7.593070 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
+      }
+    },
+    {
+      "id": "b70-qwen4-lowlatency-depth-p32768-g256-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; c427d05c source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2; pinned base/kernel/source details in launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; XPU graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "benchmarks/run_decode_depth.py --url http://127.0.0.1:8094 --model qwen4 --max-model-len 131072 --engine-prefix-cache disabled; exact full arguments in artifact metadata"
+      },
+      "workload": {
+        "scenario": "openai-decode-depth-v1 streaming completions; synthetic tokenizer-calibrated target 32768; fixed 256 output; three measured repetitions after one warmup",
+        "prompt_tokens": 32768,
+        "completion_tokens": 256,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1348.0204783569852,
+        "decode_tps": 94.181659761095,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 24.308236058801413,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.jsonl",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
+        ],
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 94.549301 tok/s; median E2E 27.059822 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
+      }
+    },
+    {
+      "id": "b70-qwen4-lowlatency-depth-p65536-g256-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; c427d05c source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2; pinned base/kernel/source details in launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; XPU graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "benchmarks/run_decode_depth.py --url http://127.0.0.1:8094 --model qwen4 --max-model-len 131072 --engine-prefix-cache disabled; exact full arguments in artifact metadata"
+      },
+      "workload": {
+        "scenario": "openai-decode-depth-v1 streaming completions; synthetic tokenizer-calibrated target 65536; fixed 256 output; three measured repetitions after one warmup",
+        "prompt_tokens": 65535,
+        "completion_tokens": 256,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1247.2557500112327,
+        "decode_tps": 88.91337552701877,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 52.54335367819294,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.jsonl",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
+        ],
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 89.260302 tok/s; median E2E 55.411370 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
+      }
+    },
+    {
+      "id": "b70-qwen4-lowlatency-depth-p120000-g256-20261204",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-12-04",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {
+        "name": "Intel Arc Pro B70",
+        "vram_bytes": 34359738368,
+        "pcie_generation": null,
+        "pcie_width": null
+      },
+      "model": {
+        "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+        "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+        "quantization": "GPTQ INT4 symmetric group-128 experts and selected attention/shared linears; BF16 output head and MTP; FP8 PLE"
+      },
+      "backend": {
+        "name": "vLLM XPU + local Qwen4 port",
+        "version": "0.34.0+xpu distribution; c427d05c source overlay reports dev",
+        "commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+        "runtime_or_container": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2; pinned base/kernel/source details in launch receipt"
+      },
+      "configuration": {
+        "context_tokens": 131072,
+        "kv_format": "BF16",
+        "batch_size": 2048,
+        "ubatch_size": null,
+        "mtp": "MTP2; shared index selections; XPU graphs",
+        "concurrency": 1,
+        "prefix_cache": false,
+        "raw_command": "benchmarks/run_decode_depth.py --url http://127.0.0.1:8094 --model qwen4 --max-model-len 131072 --engine-prefix-cache disabled; exact full arguments in artifact metadata"
+      },
+      "workload": {
+        "scenario": "openai-decode-depth-v1 streaming completions; synthetic tokenizer-calibrated target 120000; fixed 256 output; three measured repetitions after one warmup",
+        "prompt_tokens": 120000,
+        "completion_tokens": 256,
+        "warm_state": "warm"
+      },
+      "metrics": {
+        "prefill_tps": 1130.2975501005612,
+        "decode_tps": 119.42450159294661,
+        "aggregate_decode_tps": null,
+        "ttft_seconds": 106.16673458181322,
+        "vram_bytes": null
+      },
+      "provenance": {
+        "evidence": [
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/README.md",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.jsonl",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
+          "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
+        ],
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 119.890053 tok/s; median E2E 108.303872 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
+      }
     }
   ]
 }

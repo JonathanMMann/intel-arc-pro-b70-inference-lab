@@ -19,8 +19,32 @@ The canonical schema supports GPU/VRAM, negotiated PCIe generation/width, CPU/RA
 
 ## Common suite
 
-[`benchmarks/run_openai_suite.py`](../benchmarks/run_openai_suite.py) runs the versioned no-prefix-cache suite against an already-running OpenAI-compatible endpoint. It does not start or reconfigure the server. Move a run into `artifacts/` only after reviewing paths, commands, URLs, and secrets; then add a canonical record to [`data/benchmarks.json`](../data/benchmarks.json) and regenerate tables with `python3 tools/generate_tables.py`.
+[`benchmarks/run_openai_suite.py`](../benchmarks/run_openai_suite.py) runs the versioned small suite against an already-running OpenAI-compatible endpoint. Its `cache_prompt:false` request is not a vLLM engine cache toggle; server cache state must be recorded independently. It does not start or reconfigure the server. Move a run into `artifacts/` only after reviewing paths, commands, URLs, and secrets; then add a canonical record to [`data/benchmarks.json`](../data/benchmarks.json) and regenerate tables with `python3 tools/generate_tables.py`.
 
 ## Acceptance gates
 
 An optimization must pass deterministic correctness, a relevant microbenchmark, and a real-runtime test. Bonsai changes additionally must preserve packed weights and the Paris oracle. A throughput claim requires raw output or an authoritative owner article with enough configuration detail to interpret the result.
+
+
+## Depth throughput
+
+[`run_decode_depth.py`](../benchmarks/run_decode_depth.py) runs the separate
+[`openai-decode-depth-v1`](../benchmarks/suites/openai-decode-depth-v1.json) suite.
+Prompts are calibrated by the server tokenizer and actual server usage is retained
+when available. A nominal depth is a target, not a substituted token count.
+Output space and a safety margin must fit the actual running context ceiling;
+unsupported depths are explicit skips. Engine prefix-cache state is an operator
+`disabled` / `enabled` / `unknown` declaration, not inferred from request flags.
+
+Every warmup/measured attempt retains raw request, response events, output, usage,
+status and timing. No sampled output-token counts or IDs are reconstructed from
+decoded text. Missing completion usage, abrupt streams, and unsuccessful fixed
+output lengths are failures, not throughput wins. Warmups and skipped/unattempted
+trials are excluded from measured medians.
+
+Depth decode estimates use `(completion_tokens - 1) / (last content event - first
+content event)`; a separately labeled legacy rate uses `completion_tokens /
+(response end - first content event)` for historical accounting. Content events
+may contain speculative bursts, so these are client timing estimates. Effective
+prefill `actual_prompt_tokens / TTFT` includes non-device overhead. Depth sweeps
+measure generation speed; retrieval and task correctness need separate controls.

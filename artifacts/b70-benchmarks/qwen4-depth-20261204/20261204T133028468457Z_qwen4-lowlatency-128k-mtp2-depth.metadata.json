@@ -1,0 +1,51 @@
+{
+  "schema_version": "decode-depth-run-v1",
+  "run_id": "20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth",
+  "started_at": "2026-12-04T13:30:28.468489+00:00",
+  "base_url": "http://127.0.0.1:8094",
+  "model": "qwen4",
+  "suite_version": "openai-decode-depth-v1",
+  "suite_sha256": "84a3ad4c521e931b489e9450d362e749b848d85ac3760a74651e42714511b9ab",
+  "suite": {
+    "version": "openai-decode-depth-v1",
+    "description": "Single-stream completions at tokenizer-calibrated depths; actual token counts and engine cache declaration retained. Unsupported depths are recorded as skipped.",
+    "prompt_depths": [
+      512,
+      8192,
+      32768,
+      65536,
+      120000
+    ],
+    "output_tokens": 256,
+    "repeats": 3,
+    "warmup": 1,
+    "context_margin_tokens": 32
+  },
+  "resolved_depths": [
+    512,
+    8192,
+    32768,
+    65536,
+    120000
+  ],
+  "output_tokens": 256,
+  "repeats": 3,
+  "warmup": 1,
+  "max_model_len": 131072,
+  "context_limit_source": "operator",
+  "context_margin_tokens": 32,
+  "engine_prefix_cache": "disabled",
+  "cache_state_source": "operator declaration; not independently verified",
+  "cache_prompt_request": false,
+  "allow_eos": false,
+  "backend": "vllm-xpu-qwen4-experimental",
+  "runtime": "vLLM 0.34.0+xpu base; source c427d05c39366c0dad282b195642c8a307a242e9 plus local XPU patch; Torch 2.15.0+xpu; XPU kernels 0.1.18; exact hashes in launch.json",
+  "server_command": "python3 qwen4/launch.py serve --profile-file qwen4/profile-lowlatency.json --replace",
+  "request_serialization": "json.dumps(payload, separators=(',', ':'))",
+  "prompt_family": "synthetic cyclic MoE vocabulary with request-specific leading nonce",
+  "finished_at": "2026-12-04T13:44:11.233194+00:00",
+  "tokenizer_request_style": "vllm",
+  "successful_measured_trials": 15,
+  "failed_trials": 0,
+  "skipped_trials": 0
+}

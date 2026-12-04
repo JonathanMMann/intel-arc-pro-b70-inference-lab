@@ -1,0 +1,8 @@
+/workspace/vllm/vllm/__init__.py:7: RuntimeWarning: Failed to read commit hash:
+No module named 'vllm._version'
+  from .version import __version__, __version_tuple__  # isort:skip
+device Intel(R) Arc(TM) Pro B70 Graphics
+topk: valid selection, short rows, empty rows and padding passed
+hyperconnection grouped norm: reference passed
+sparse cache stores: reference and invalid-slot guard passed
+{"status": "passed", "sparse_attention": "BF16 prefill and decode match dense reference"}

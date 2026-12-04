@@ -1,0 +1,54 @@
+{
+  "suite_name": "openai_local_standard_v1",
+  "description": "Standard local benchmark suite for OpenAI-compatible inference servers. Use the same suite across llama.cpp, vLLM, and other compatible backends.",
+  "defaults": {
+    "temperature": 0.0,
+    "warmup": 1,
+    "repeats": 3,
+    "enable_thinking": false
+  },
+  "cases": [
+    {
+      "name": "chat_p512_g128_single",
+      "endpoint": "chat",
+      "prompt_tokens": 512,
+      "gen_tokens": 128,
+      "parallel": 1
+    },
+    {
+      "name": "completions_p512_g128_single",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "gen_tokens": 128,
+      "parallel": 1
+    },
+    {
+      "name": "chat_p8192_g128_single",
+      "endpoint": "chat",
+      "prompt_tokens": 8192,
+      "gen_tokens": 128,
+      "parallel": 1
+    },
+    {
+      "name": "completions_p8192_g128_single",
+      "endpoint": "completions",
+      "prompt_tokens": 8192,
+      "gen_tokens": 128,
+      "parallel": 1
+    },
+    {
+      "name": "chat_p512_g128_parallel4",
+      "endpoint": "chat",
+      "prompt_tokens": 512,
+      "gen_tokens": 128,
+      "parallel": 4
+    },
+    {
+      "name": "completions_p512_g128_parallel4",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "gen_tokens": 128,
+      "parallel": 4
+    }
+  ]
+}

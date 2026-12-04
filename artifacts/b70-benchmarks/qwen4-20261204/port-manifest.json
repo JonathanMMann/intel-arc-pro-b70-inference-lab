@@ -1,0 +1,16 @@
+{
+  "source_commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+  "patch_sha256": "e38d44646b598674f41c899633cd6f491b505e623489fefdc17023ec6250aca6",
+  "changed_files": [
+    "vllm/config/engram.py",
+    "vllm/model_executor/layers/fused_moe/experts/xpu_moe.py",
+    "vllm/models/qwen4_exp/__init__.py",
+    "vllm/models/qwen4_exp/common/ngram_embedding.py",
+    "vllm/models/qwen4_exp/nvidia/model.py",
+    "vllm/models/qwen4_exp/nvidia/mtp.py",
+    "vllm/models/qwen4_exp/nvidia/ngram_embedding.py",
+    "vllm/models/qwen4_exp/nvidia/ops/qsa.py",
+    "vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py",
+    "vllm/models/qwen4_exp/nvidia/qsa_indexer.py"
+  ]
+}

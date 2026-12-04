@@ -1,0 +1,6 @@
+{"prompt": "What is 17 * 23? Reply with just the integer.", "content": "391", "passed": true}
+{"prompt": "What is the capital of Australia? Reply with just the city name.", "content": "Canberra", "passed": true}
+{"prompt": "Return only JSON with keys sum and product for the numbers 7 and 8.", "content": "```json\n{\"sum\": 15, \"product\": 56}\n```", "passed": true}
+repeated greedy outputs stable: True
+greedy coding output matches reference: True
+native tool parsing: True

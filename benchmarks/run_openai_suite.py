@@ -93,7 +93,7 @@ def hardware() -> dict[str, Any]:
 def report(path: Path, meta: dict[str, Any], records: list[dict[str, Any]]) -> None:
     groups: dict[str, list[dict[str, Any]]] = defaultdict(list)
     for row in records: groups[row["cell"]].append(row)
-    lines = ["# OpenAI-compatible benchmark run", "", f"- Run ID: `{meta['run_id']}`", f"- UTC: `{meta['started_at']}`", f"- Endpoint: `{meta['base_url']}`", f"- Model: `{meta['model']}`", "- Prefix cache: disabled (`cache_prompt: false`)", "", "| Cell | Trials | Successes | Median TTFT (s) | Median decode tok/s | Errors |", "|---|---:|---:|---:|---:|---:|"]
+    lines = ["# OpenAI-compatible benchmark run", "", f"- Run ID: `{meta['run_id']}`", f"- UTC: `{meta['started_at']}`", f"- Endpoint: `{meta['base_url']}`", f"- Model: `{meta['model']}`", "- Request cache flag: `cache_prompt:false`; engine prefix-cache state is unverified.", "", "| Cell | Trials | Successes | Median TTFT (s) | Median decode tok/s | Errors |", "|---|---:|---:|---:|---:|---:|"]
     for cell, rows in groups.items():
         good = [r for r in rows if not r["error"]]
         ttft = [r["ttft_s"] for r in good if r["ttft_s"] is not None]

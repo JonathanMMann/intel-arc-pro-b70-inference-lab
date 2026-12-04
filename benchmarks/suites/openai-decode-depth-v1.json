@@ -1,0 +1,9 @@
+{
+  "version": "openai-decode-depth-v1",
+  "description": "Single-stream completions at tokenizer-calibrated depths; actual token counts and engine cache declaration retained. Unsupported depths are recorded as skipped.",
+  "prompt_depths": [512, 8192, 32768, 65536, 120000],
+  "output_tokens": 256,
+  "repeats": 3,
+  "warmup": 1,
+  "context_margin_tokens": 32
+}

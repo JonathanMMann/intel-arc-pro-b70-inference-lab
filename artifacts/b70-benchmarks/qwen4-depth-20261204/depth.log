@@ -1,0 +1,21 @@
+{"target_prompt_tokens": 512, "phase": "warmup", "repeat": 1, "status": "ok", "prompt_tokens": 512, "completion_tokens": 256, "ttft_s": 0.46169331204146147, "decode_tps": 121.40906960889146, "error": null}
+{"target_prompt_tokens": 512, "phase": "measured", "repeat": 1, "status": "ok", "prompt_tokens": 512, "completion_tokens": 256, "ttft_s": 0.26216477202251554, "decode_tps": 119.30310391636476, "error": null}
+{"target_prompt_tokens": 512, "phase": "measured", "repeat": 2, "status": "ok", "prompt_tokens": 512, "completion_tokens": 256, "ttft_s": 0.26817874098196626, "decode_tps": 89.84893745000373, "error": null}
+{"target_prompt_tokens": 512, "phase": "measured", "repeat": 3, "status": "ok", "prompt_tokens": 512, "completion_tokens": 256, "ttft_s": 0.25373126519843936, "decode_tps": 90.09707306678634, "error": null}
+{"target_prompt_tokens": 8192, "phase": "warmup", "repeat": 1, "status": "ok", "prompt_tokens": 8192, "completion_tokens": 256, "ttft_s": 5.206214066129178, "decode_tps": 117.70774997045754, "error": null}
+{"target_prompt_tokens": 8192, "phase": "measured", "repeat": 1, "status": "ok", "prompt_tokens": 8191, "completion_tokens": 256, "ttft_s": 5.218129809014499, "decode_tps": 103.5305646344959, "error": null}
+{"target_prompt_tokens": 8192, "phase": "measured", "repeat": 2, "status": "ok", "prompt_tokens": 8191, "completion_tokens": 256, "ttft_s": 5.207648073323071, "decode_tps": 120.11492246357194, "error": null}
+{"target_prompt_tokens": 8192, "phase": "measured", "repeat": 3, "status": "ok", "prompt_tokens": 8191, "completion_tokens": 256, "ttft_s": 5.214905855245888, "decode_tps": 107.2281357448041, "error": null}
+{"target_prompt_tokens": 32768, "phase": "warmup", "repeat": 1, "status": "ok", "prompt_tokens": 32768, "completion_tokens": 256, "ttft_s": 24.25125678628683, "decode_tps": 115.08750189703917, "error": null}
+{"target_prompt_tokens": 32768, "phase": "measured", "repeat": 1, "status": "ok", "prompt_tokens": 32768, "completion_tokens": 256, "ttft_s": 24.308236058801413, "decode_tps": 98.54856403065777, "error": null}
+{"target_prompt_tokens": 32768, "phase": "measured", "repeat": 2, "status": "ok", "prompt_tokens": 32768, "completion_tokens": 256, "ttft_s": 24.249268024694175, "decode_tps": 88.228718500542, "error": null}
+{"target_prompt_tokens": 32768, "phase": "measured", "repeat": 3, "status": "ok", "prompt_tokens": 32768, "completion_tokens": 256, "ttft_s": 24.352239495143294, "decode_tps": 94.181659761095, "error": null}
+{"target_prompt_tokens": 65536, "phase": "warmup", "repeat": 1, "status": "ok", "prompt_tokens": 65536, "completion_tokens": 256, "ttft_s": 52.456193127669394, "decode_tps": 102.30217073865292, "error": null}
+{"target_prompt_tokens": 65536, "phase": "measured", "repeat": 1, "status": "ok", "prompt_tokens": 65535, "completion_tokens": 256, "ttft_s": 52.58168146107346, "decode_tps": 88.90793256433432, "error": null}
+{"target_prompt_tokens": 65536, "phase": "measured", "repeat": 2, "status": "ok", "prompt_tokens": 65535, "completion_tokens": 256, "ttft_s": 52.5212471568957, "decode_tps": 104.7463279060666, "error": null}
+{"target_prompt_tokens": 65536, "phase": "measured", "repeat": 3, "status": "ok", "prompt_tokens": 65535, "completion_tokens": 256, "ttft_s": 52.54335367819294, "decode_tps": 88.91337552701877, "error": null}
+{"target_prompt_tokens": 120000, "phase": "warmup", "repeat": 1, "status": "ok", "prompt_tokens": 120000, "completion_tokens": 256, "ttft_s": 106.12096980772913, "decode_tps": 119.36880196474903, "error": null}
+{"target_prompt_tokens": 120000, "phase": "measured", "repeat": 1, "status": "ok", "prompt_tokens": 120000, "completion_tokens": 256, "ttft_s": 106.16673458181322, "decode_tps": 114.28146273175369, "error": null}
+{"target_prompt_tokens": 120000, "phase": "measured", "repeat": 2, "status": "ok", "prompt_tokens": 120000, "completion_tokens": 256, "ttft_s": 106.16858253907412, "decode_tps": 119.42450159294661, "error": null}
+{"target_prompt_tokens": 120000, "phase": "measured", "repeat": 3, "status": "ok", "prompt_tokens": 120000, "completion_tokens": 256, "ttft_s": 106.15784760657698, "decode_tps": 119.6454680444543, "error": null}
+$REPO/benchmarks/runs/qwen4-depth/session-20261204T132821Z/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.md

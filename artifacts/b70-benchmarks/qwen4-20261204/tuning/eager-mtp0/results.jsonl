@@ -1,0 +1,2 @@
+{"case": "chat_p512_g128_single", "kind": "single_stream", "endpoint": "chat", "prompt_tokens": 551, "completion_tokens": 128, "ttft_s": 0.30005, "e2e_s": 6.954974, "prefill_tps": 1836.4, "decode_tps": 19.2}
+{"case": "completions_p512_g128_single", "kind": "single_stream", "endpoint": "completions", "prompt_tokens": 529, "completion_tokens": 128, "ttft_s": 0.279152, "e2e_s": 6.912807, "prefill_tps": 1895.0, "decode_tps": 19.3}

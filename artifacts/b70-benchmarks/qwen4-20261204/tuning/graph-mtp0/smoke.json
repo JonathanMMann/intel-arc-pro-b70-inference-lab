@@ -1,0 +1,200 @@
+{
+  "basic_checks": [
+    {
+      "prompt": "What is 17 * 23? Reply with just the integer.",
+      "response": {
+        "id": "chatcmpl-815f94e0709685d8",
+        "object": "chat.completion",
+        "created": 1796386218,
+        "model": "qwen4",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "391",
+              "refusal": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null,
+            "weight_versions": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": "vllm-dev-ce9eb164",
+        "usage": {
+          "prompt_tokens": 39,
+          "total_tokens": 43,
+          "completion_tokens": 4,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "passed": true
+    },
+    {
+      "prompt": "What is the capital of Australia? Reply with just the city name.",
+      "response": {
+        "id": "chatcmpl-97c1c92404639c62",
+        "object": "chat.completion",
+        "created": 1796386220,
+        "model": "qwen4",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Canberra",
+              "refusal": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null,
+            "weight_versions": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": "vllm-dev-ce9eb164",
+        "usage": {
+          "prompt_tokens": 37,
+          "total_tokens": 40,
+          "completion_tokens": 3,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "passed": true
+    },
+    {
+      "prompt": "Return only JSON with keys sum and product for the numbers 7 and 8.",
+      "response": {
+        "id": "chatcmpl-8e1f1f3e319ab401",
+        "object": "chat.completion",
+        "created": 1796386220,
+        "model": "qwen4",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "```json\n{\"sum\": 15, \"product\": 56}\n```",
+              "refusal": null,
+              "audio": null,
+              "function_call": null,
+              "reasoning": null
+            },
+            "logprobs": null,
+            "finish_reason": "stop",
+            "stop_reason": null,
+            "token_ids": null,
+            "routed_experts": null,
+            "weight_versions": null
+          }
+        ],
+        "service_tier": null,
+        "system_fingerprint": "vllm-dev-ce9eb164",
+        "usage": {
+          "prompt_tokens": 40,
+          "total_tokens": 60,
+          "completion_tokens": 20,
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "prompt_logprobs": null,
+        "prompt_token_ids": null,
+        "prompt_text": null,
+        "kv_transfer_params": null,
+        "ec_transfer_params": null,
+        "metrics": null
+      },
+      "passed": true
+    }
+  ],
+  "repeated_outputs": [
+    "```python\ndef square(x):\n    return x ** 2\n```",
+    "```python\ndef square(x):\n    return x ** 2\n```",
+    "```python\ndef square(x):\n    return x ** 2\n```",
+    "```python\ndef square(x):\n    return x ** 2\n```",
+    "```python\ndef square(x):\n    return x ** 2\n```"
+  ],
+  "greedy_text_stable": true,
+  "tool_response": {
+    "id": "chatcmpl-8a53b74095e4f788",
+    "object": "chat.completion",
+    "created": 1796386223,
+    "model": "qwen4",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "refusal": null,
+          "audio": null,
+          "function_call": null,
+          "tool_calls": [
+            {
+              "id": "chatcmpl-tool-8baefa3e33029b59",
+              "type": "function",
+              "function": {
+                "name": "get_weather",
+                "arguments": "{\"city\": \"Tokyo\", \"unit\": \"celsius\"}"
+              }
+            }
+          ],
+          "reasoning": null
+        },
+        "logprobs": null,
+        "finish_reason": "tool_calls",
+        "stop_reason": null,
+        "token_ids": null,
+        "routed_experts": null,
+        "weight_versions": null
+      }
+    ],
+    "service_tier": null,
+    "system_fingerprint": "vllm-dev-ce9eb164",
+    "usage": {
+      "prompt_tokens": 208,
+      "total_tokens": 248,
+      "completion_tokens": 40,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "prompt_logprobs": null,
+    "prompt_token_ids": null,
+    "prompt_text": null,
+    "kv_transfer_params": null,
+    "ec_transfer_params": null,
+    "metrics": null
+  },
+  "tool_check": true,
+  "all_passed": true
+}
