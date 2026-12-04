@@ -103,6 +103,7 @@ def validate_publication_claims() -> None:
         "Intel Arc Pro B70 32 GB", "Qwen3.8-27B EXL3", "262,144", "FP8 KV",
         "MTP3", "Prefix caching is enabled", "0.93", "single-stream", "jonathanmann.tech",
         "configs/qwen38-exl3-xpu/README.md", "Historical GPTQ configuration",
+        "My current daily driver", "My measurements",
     )
     for claim in required_readme:
         if claim not in readme:

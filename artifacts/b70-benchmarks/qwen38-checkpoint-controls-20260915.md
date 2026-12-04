@@ -1,6 +1,6 @@
 # Qwen3.8 checkpoint controls — 2026-09-15
 
-This is a scrubbed evidence extract from the owner lab's `BENCHMARKS.md` and determinism audit. It intentionally omits machine-local model paths and does not convert failed controls or capacity attempts into throughput measurements.
+These are my checkpoint-control and determinism results. Failed controls and capacity attempts are not presented as throughput measurements.
 
 Common runtime for these controls: Intel Arc Pro B70, pinned `f01e24…` vLLM XPU image, direct greedy completions, FP8 KV where a server reached readiness.
 

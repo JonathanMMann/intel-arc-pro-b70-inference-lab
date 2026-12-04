@@ -1,4 +1,4 @@
-# Qwen4 B70 owner measurements, December 4, 2026
+# My Qwen4 B70 measurements, December 4, 2026
 
 Experimental one-card source port; [portable recipe](../../../configs/qwen4-vllm-xpu/README.md). The selected broader-INT4 profile uses MTP2, graphs, BF16 KV, disk PLE, 128K configured context, four slots, batch budget 2048 and utilization 0.92. Exact checkpoint revision, image ID, effective arguments and Python source hashes are in `lowlatency/launch.json`. The source overlay is upstream c427d05c39366c0dad282b195642c8a307a242e9 plus the retained ten-file patch; it is not stock XPU vLLM support.
 

@@ -1,6 +1,6 @@
 # B70 benchmark evidence
 
-These are unmodified owner measurement artifacts copied from the source locations below. They are imported so the static report can cite repository-local evidence.
+These are my benchmark results, retained as repository-local evidence for the static report.
 
 | Repository artifact | Source location | Meaning |
 |---|---|---|

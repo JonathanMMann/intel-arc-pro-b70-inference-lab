@@ -57,7 +57,7 @@ A temporary loopback server returned HTTP 200 for `web/`, `data/benchmarks.json`
 
 The full 6.83 GiB Bonsai real-vLLM load and deterministic 16-token Paris oracle have not been freshly rerun. Historical accepted-checkout token IDs and text remain retained but are not mislabeled as freshly rerun.
 
-## Clean-clone/new-owner review
+## Clean-clone/new-reader review
 
 The publication candidate was cloned into new temporary directories without local object sharing. In those clones:
 
@@ -65,6 +65,6 @@ The publication candidate was cloned into new temporary directories without loca
 - `python3 tools/validate_repo.py` passed;
 - `git diff --check` passed;
 - `git status --porcelain` was empty;
-- README discovery, reproduction, limitations, and contribution links were reviewed from a new-owner perspective.
+- README discovery, reproduction, limitations, and contribution links were reviewed from a new-reader perspective.
 
 This check must be repeated if the candidate is amended after the real-runtime gate.

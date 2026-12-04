@@ -24,7 +24,7 @@ The bottleneck is therefore unpack/convert/accumulate work, packed-symbol instru
 
 ## Accepted state and recovery anchors
 
-The source was imported from owner-controlled checkout `vllm-bonsai-xpu` at full commit `a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c`. Important recovery handles are:
+I retain the Bonsai implementation from `vllm-bonsai-xpu` at commit `a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c`. Important recovery handles are:
 
 | Handle | Full commit | Meaning |
 |---|---|---|

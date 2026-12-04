@@ -2,6 +2,8 @@ const table = document.querySelector("#records");
 const summary = document.querySelector("#summary");
 
 const show = value => value === null || value === undefined ? "unknown" : value;
+const evidenceLabel = value => value === "owner_measurement"
+  ? "my measurement" : value.replaceAll("_", " ");
 
 fetch("../data/benchmarks.json")
   .then(response => {
@@ -14,7 +16,7 @@ fetch("../data/benchmarks.json")
     table.innerHTML = records.map(record => `
       <tr>
         <td><code>${record.id}</code></td>
-        <td>${record.result_class.replaceAll("_", " ")}</td>
+        <td>${evidenceLabel(record.result_class)}</td>
         <td>${record.status}</td>
         <td>${record.gpu.name}</td>
         <td>${record.model.name}</td>

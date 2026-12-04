@@ -1,10 +1,10 @@
 # Intel Arc Pro B70 Inference Lab
 
-Reproducible local-LLM configurations, benchmark evidence, and kernel research centered on the **Intel Arc Pro B70 32 GB**. The B70 is the primary platform. NVIDIA hardware may appear only as a clearly labeled reference/control, never as an implied apples-to-apples result.
+This is my lab for local-LLM configurations, benchmarks, and kernel research on the **Intel Arc Pro B70 32 GB**. I focus on the B70 and label NVIDIA runs as reference controls, with their comparison limits stated explicitly.
 
-This repository answers three practical questions: what works on a B70, how to reproduce it, and where the remaining performance work actually is. Canonical results live in [`data/benchmarks.json`](data/benchmarks.json), the complete model/configuration catalog is generated in [`docs/generated/model-catalog.md`](docs/generated/model-catalog.md), and raw reviewed artifacts stay under [`artifacts/`](artifacts).
+I use this repository to answer three practical questions: what works on a B70, how to reproduce it, and where the remaining performance work actually is. Canonical results live in [`data/benchmarks.json`](data/benchmarks.json), the complete model/configuration catalog is generated in [`docs/generated/model-catalog.md`](docs/generated/model-catalog.md), and raw reviewed artifacts stay under [`artifacts/`](artifacts).
 
-Related owner articles:
+My related articles:
 
 - [How Well Does Qwen3.8-27B Run on the Intel Arc Pro B70?](https://jonathanmann.tech/blog/qwen38-intel-arc-b70/)
 - [Don't trust your old benchmarks: a weekend of testing on the Intel Arc B70](https://jonathanmann.tech/blog/intel-arc-b70-llama-cpp-benchmarks/)
@@ -33,7 +33,7 @@ Related owner articles:
 
 The [EXL3 recipe and settings](configs/qwen38-exl3-xpu/README.md) document this setup. Sixteen configured slots are capacity, not a guarantee that sixteen maximum-length requests fit simultaneously. Benchmarks remain experimental evidence rather than model-wide correctness certification.
 
-Existing owner measurements, with separate workloads and dates:
+My measurements, with separate workloads and dates:
 
 | Measurement | Result | Evidence / interpretation |
 |---|---:|---|
@@ -47,14 +47,14 @@ Existing owner measurements, with separate workloads and dates:
 
 ## Historical GPTQ configuration
 
-The older Qwen3.8-27B GPTQ MTP4 configuration used a 131,072-token context and FP8 KV. Its published no-prefix-cache p512/g128 cell measured **84.56 tok/s** and **0.352 s** TTFT. [Historical launchers](configs/qwen38-vllm-xpu/README.md), the [owner article](https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result), and [correctness follow-up](artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md) remain available. Those measurements and MTP observations belong to that GPTQ stack, rather than the current EXL3 recipe.
+The older Qwen3.8-27B GPTQ MTP4 configuration used a 131,072-token context and FP8 KV. Its published no-prefix-cache p512/g128 cell measured **84.56 tok/s** and **0.352 s** TTFT. [Historical launchers](configs/qwen38-vllm-xpu/README.md), [my article](https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result), and [correctness follow-up](artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md) remain available. Those measurements and MTP observations belong to that GPTQ stack, rather than the current EXL3 recipe.
 
 ## What works today
 
-- Qwen3.8-27B EXL3-XPU is the owner's current daily-driver setup: MTP3, prefix caching, FP8 KV and 262,144 configured context. The pinned recipe and owner benchmark evidence are linked above.
+- Qwen3.8-27B EXL3-XPU is my current daily-driver setup: MTP3, prefix caching, FP8 KV and 262,144 configured context. The pinned recipe and my benchmark evidence are linked above.
 - Qwen4-35B-A3B is an [experimental local XPU port](configs/qwen4-vllm-xpu/README.md). The broader INT4/MTP2 preset has a 131,072-token ceiling and completed generation at 120,000 actual prompt tokens. Its [depth results](artifacts/b70-benchmarks/qwen4-depth-20261204/README.md) and [EXL3-to-Qwen4 settings comparison](docs/exl3-to-qwen4.md) describe the current limits.
 - Reproducible Vulkan/SYCL llama.cpp results cover Qwen3.6 and Qwen3.8 across KV formats, context depths, and concurrency. See the generated [model catalog](docs/generated/model-catalog.md) and [benchmark table](docs/generated/benchmarks.md).
-- Another B70 owner can run the common OpenAI-compatible suite using [`benchmarks/run_openai_suite.py`](benchmarks/run_openai_suite.py), then contribute canonical metadata plus raw evidence.
+- Anyone with a B70 can run the common OpenAI-compatible suite using [`benchmarks/run_openai_suite.py`](benchmarks/run_openai_suite.py), then contribute canonical metadata plus raw evidence.
 
 Single-stream and concurrent measurements are separate. The old GPTQ MTP4 stack had overlap and nondeterminism investigations; their results do not certify the different EXL3 or Qwen4 runtimes. Configured context ceilings likewise remain distinct from tested prompt depths.
 

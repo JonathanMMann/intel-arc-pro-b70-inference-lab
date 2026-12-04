@@ -5,11 +5,11 @@ Technical publication checks. Historical validation dates and outstanding runtim
 | # | Status | Evidence / remaining action |
 |---:|---|---|
 | 1 | PASS | Repository published as `JonathanMMann/intel-arc-pro-b70-inference-lab`. |
-| 2 | PASS | [`README.md`](../README.md) centers B70, explains controls, and links the owner articles. |
+| 2 | PASS | [`README.md`](../README.md) centers B70, explains controls, and links my articles. |
 | 3 | PASS | README has exactly one `My Favorite Configuration` section and the validator enforces it. |
 | 4 | PASS | Favorite table pins runtime, model, quantization, KV, context, MTP, concurrency caveat, shape, evidence, and later correctness limitation. |
-| 5 | PASS | [`data/models.json`](../data/models.json) and the generated catalog cover every discovered owner-tested model/checkpoint family. |
-| 6 | PASS | Canonical benchmark records link raw artifacts or authoritative owner articles and carry evidence classes. |
+| 5 | PASS | [`data/models.json`](../data/models.json) and the generated catalog cover every model/checkpoint family I have tested. |
+| 6 | PASS | Canonical benchmark records link raw artifacts or my published articles and carry evidence classes. |
 | 7 | PASS | No estimate has populated metrics; superseded/failed work is confined to clearly labeled research history. |
 | 8 | PASS | The benchmark schema and records support the requested hardware/runtime/model/launch/metric fields; unavailable values are null. |
 | 9 | PASS | Methodology explicitly prohibits inferring link state, revisions, or other metadata. |

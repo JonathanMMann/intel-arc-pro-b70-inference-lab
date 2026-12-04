@@ -4,7 +4,7 @@ Repository-original documentation, data, wrappers, and tooling are MIT licensed.
 
 The concise upstream notice index is [`THIRD_PARTY_NOTICES.md`](../THIRD_PARTY_NOTICES.md).
 
-The Bonsai implementation comes from the owner-controlled `vllm-bonsai-xpu` checkout at `a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c`. Every commit in that checkout is authored by Jonathan Mann. Public-layout changes are limited to externalizing model/upstream paths, recovering the runnable package layout, pinning the recovered image digest, and preserving safety limits. The accepted implementation bytes are otherwise matched against the source checkout and hashed in the manifest.
+I wrote the Bonsai implementation recorded at commit `a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c` in `vllm-bonsai-xpu`, including every commit in that history. Public-layout changes are limited to externalizing model/upstream paths, recovering the runnable package layout, pinning the recovered image digest, and preserving safety limits. The accepted implementation bytes are otherwise matched against the source checkout and hashed in the manifest.
 
 The implementation is informed by, but does not vendor source trees from:
 

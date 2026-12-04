@@ -2,7 +2,7 @@
 
 This scrubbed extract records a limitation discovered after the published favorite throughput cell. It does not invalidate the measured throughput; it limits what the configuration can be claimed to guarantee.
 
-The owner lab used a fixed approximately 2K real TypeScript prompt, direct `/v1/completions`, `temperature=0`, `top_p=1`, `top_k=-1`, seed 7, no penalties or stops, and a forced 128-token output. On the pinned `f01e24…` vLLM XPU stack:
+I used a fixed approximately 2K real TypeScript prompt, direct `/v1/completions`, `temperature=0`, `top_p=1`, `top_k=-1`, seed 7, no penalties or stops, and a forced 128-token output. On the pinned `f01e24…` vLLM XPU stack:
 
 - MTP1, MTP2, MTP3, and MTP4 each produced two distinct completion hashes across repeated identical requests.
 - MTP4 still branched with XPU graph disabled and prefix caching disabled.

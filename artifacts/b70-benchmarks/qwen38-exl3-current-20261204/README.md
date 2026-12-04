@@ -1,4 +1,4 @@
-# Current EXL3 setup and retained owner benchmarks
+# My EXL3 setup and benchmark results
 
 [configuration.json](configuration.json) and the [portable profile](../../../configs/qwen38-exl3-xpu/profile.json) document the pinned image, checkpoint revision and effective settings. The results below are existing measurements, rather than a new benchmark run.
 

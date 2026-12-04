@@ -17,14 +17,14 @@ Every run emits a `.jsonl` with one raw record per worker/repeat/cell, a `.metad
 
 Runs are ignored by Git until reviewed. Move only selected, scrubbed artifacts into `artifacts/`, then add curated measurements to `data/benchmarks.json`.
 
-This is adapted from owner-authored `AI Scripts/inference-bench`: `benchmark-suite-openai.py` supplied the fixed suite/output convention, `benchmark-openai.py` the streaming approach, and `orchestrate-benchmarks.py` the metadata contract. Process-management logic is intentionally excluded.
+This is adapted from my earlier benchmark harness: `benchmark-suite-openai.py` supplied the fixed suite/output convention, `benchmark-openai.py` the streaming approach, and `orchestrate-benchmarks.py` the metadata contract. Process-management logic is intentionally excluded.
 
 Synthetic word counts are stable inputs, not tokenizer-verified prompt token counts. `requested_prompt_tokens` means the cell size; completion throughput is reported only when the server supplies streamed usage.
 
 
 ## Decode at depth
 
-[`run_decode_depth.py`](run_decode_depth.py) ports the owner's deeper context-sweep
+[`run_decode_depth.py`](run_decode_depth.py) ports my deeper context-sweep
 workflow into a separate portable runner. It leaves the existing six-cell v1 suite
 unchanged. [`suites/openai-decode-depth-v1.json`](suites/openai-decode-depth-v1.json)
 defines single-stream **completion** requests at 512, 8192, 32768, 65536 and
