@@ -15,7 +15,7 @@ def post(base, path, payload):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--url", default="http://127.0.0.1:8094")
+    parser.add_argument("--url", default="http://127.0.0.1:8000")
     parser.add_argument("--depths", default="32768,120000")
     parser.add_argument("--out", type=Path, default=Path(__file__).parent / "research/context-check.json")
     args = parser.parse_args()

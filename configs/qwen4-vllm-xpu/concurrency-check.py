@@ -12,7 +12,7 @@ def trial(spec):
     payload = {"model": "qwen4", "messages": [{"role": "user", "content": prompt}],
                "temperature": 0, "max_tokens": 64,
                "chat_template_kwargs": {"enable_thinking": False}}
-    req = urllib.request.Request("http://127.0.0.1:8094/v1/chat/completions",
+    req = urllib.request.Request("http://127.0.0.1:8000/v1/chat/completions",
                                  data=json.dumps(payload).encode(),
                                  headers={"Content-Type": "application/json"})
     start = time.perf_counter()

@@ -36,5 +36,14 @@ A row is a measurement only when `Class` says owner measurement or reference con
 | `b70-qwen4-lowlatency-depth-p32768-g256-20261204` | owner measurement | experimental | Intel Arc Pro B70 | Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency / vLLM XPU + local Qwen4 port | p32768/g256 | 1348.02 | 94.18 | 24.308 | no |
 | `b70-qwen4-lowlatency-depth-p65536-g256-20261204` | owner measurement | experimental | Intel Arc Pro B70 | Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency / vLLM XPU + local Qwen4 port | p65535/g256 | 1247.26 | 88.91 | 52.543 | no |
 | `b70-qwen4-lowlatency-depth-p120000-g256-20261204` | owner measurement | experimental | Intel Arc Pro B70 | Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency / vLLM XPU + local Qwen4 port | p120000/g256 | 1130.3 | 119.42 | 106.167 | no |
+| `b70-qwen38-exl3-depth-p512-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p479/g128 | 1388.1 | 60.2 | unknown | no |
+| `b70-qwen38-exl3-depth-p8192-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p7319/g128 | 2259.5 | 57.4 | unknown | no |
+| `b70-qwen38-exl3-depth-p32768-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p29214/g128 | 1973.9 | 47.7 | unknown | no |
+| `b70-qwen38-exl3-depth-p65536-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p58278/g128 | 1646.8 | 48.1 | unknown | no |
+| `b70-qwen38-exl3-depth-p131072-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p116867/g126 | 1365.3 | 46.9 | unknown | no |
+| `b70-qwen38-exl3-depth-p262144-20261017` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p234031/g126 | 940.2 | 31.6 | unknown | no |
+| `b70-qwen38-exl3-prefix-cold-20261016` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 8.224 | no |
+| `b70-qwen38-exl3-prefix-populate-20261016` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 1.562 | no |
+| `b70-qwen38-exl3-prefix-cached-20261016` | owner measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 1.591 | no |
 
 Canonical source: [`data/benchmarks.json`](../../data/benchmarks.json).

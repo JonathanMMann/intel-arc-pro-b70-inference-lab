@@ -24,12 +24,25 @@
     },
     {
       "id": "qwen38-exl3",
-      "name": "Qwen3.8-27B EXL3",
-      "revision": null,
-      "hardware": ["Intel Arc Pro B70 32 GB"],
-      "backends": ["EXL3 XPU"],
-      "configurations": ["MTP3", "FP8 KV", "OpenAI local standard suite", "context-depth suite"],
-      "evidence": ["artifacts/b70-benchmarks/exl3-xpu-qwen38-27b-mtp3_20261017T014500Z.jsonl"],
+      "name": "turboderp/Qwen3.8-27B-exl3",
+      "revision": "113cf7ab958054860e43fb7f3063b1af19171095",
+      "hardware": [
+        "Intel Arc Pro B70 32 GB"
+      ],
+      "backends": [
+        "EXL3 XPU"
+      ],
+      "configurations": [
+        "Current saved daily driver: EXL3 4 bpw, MTP3, FP8 KV, prefix cache enabled",
+        "262144 configured context; historical generation at 234031 actual prompt tokens",
+        "16 sequence slots / 4096 batched tokens; current GPU reservation 0.93",
+        "Historical October profile 0.94; standard, depth and prefix-reuse suites"
+      ],
+      "evidence": [
+        "artifacts/b70-benchmarks/exl3-xpu-qwen38-27b-mtp3_20261017T014500Z.jsonl",
+        "configs/qwen38-exl3-xpu/profile.json",
+        "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md"
+      ],
       "status": "measured_experimental"
     },
     {

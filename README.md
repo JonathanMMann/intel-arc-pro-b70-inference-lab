@@ -13,32 +13,50 @@ Related owner articles:
 
 ## My Favorite Configuration
 
-**Qwen3.8-27B on Intel Arc Pro B70 with vLLM XPU.** The validated historical p512/g128 cell used one active request, no prefix cache, MTP4, and BF16 draft layers. Five measured runs produced **84.56 tok/s median client-side post-first-token decode** and **0.352 s median TTFT**. It is a prompt-specific single-stream result, not a concurrency guarantee.
+**My current daily driver is Qwen3.8-27B EXL3 4.00 bpw on one Intel Arc Pro B70 32 GB**, using the EXL3-XPU vLLM plugin, **MTP3, FP8 KV and a 262,144-token configured context window**. Prefix caching is enabled. The saved container settings were inspected on December 4 without starting it; a separate Qwen4 experiment may temporarily occupy the GPU.
 
-| Setting | Validated value |
+| Setting | Current saved configuration |
 |---|---|
 | GPU | Intel Arc Pro B70 32 GB |
-| Model | `SergiioB/Qwen3.8-27B-GPTQ-Int4-sym-G128-MTP-BF16` |
-| Quantization | GPTQ INT4 symmetric group-128 target; unquantized BF16 MTP draft layers |
-| Container | `vllm/vllm-openai-xpu@sha256:f01e24f6c7ff01f1e0662234255a1372297d1dbd89d003cf13c8fad3eab1ba4f` |
-| Runtime | vLLM XPU `0.27.2rc1.dev77+gac7509e2b.xpu` |
-| Context / KV | 131,072 configured tokens / FP8 KV |
-| MTP | four speculative tokens; audited environment-gated BF16 draft patch |
-| Benchmark | p512/g128, warmup then five measured streaming runs, prefix cache off |
-| Safe endpoint policy | `--max-num-seqs 1`; historical run configured 64 slots but kept one request active |
-| Primary evidence | [owner article with exact samples and configuration](https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result) |
+| Model / revision | `turboderp/Qwen3.8-27B-exl3` / `113cf7ab958054860e43fb7f3063b1af19171095` |
+| Quantization | EXL3 `mul1`: main linears and MTP 4 bits, output head 6 bits; selected components remain BF16 |
+| Container | `ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8` |
+| Runtime | vLLM XPU `0.26.1.dev0+g568afb3a1.d20260907.xpu`, Torch `2.12.0+xpu` |
+| Context / KV | **262,144 configured tokens / FP8 KV**; historical generation measured at 234,031 actual prompt tokens |
+| MTP / graphs | Three draft tokens; XPU decode graphs |
+| Scheduling | 16 sequence slots, 4,096 batched tokens, aligned GDN state cache |
+| Prefix cache | **Enabled** |
+| Memory reservation | **0.93**, explicitly overriding the image recipe's 0.965 default |
+| Prefill | EXL3 INT8 prefill linears and oneDNN attention enabled |
+| Inputs / parsing | Image/video enabled; `qwen3_coder` tool parser and `qwen3` reasoning parser |
+| API model ID | `qwen3.8-27b-exl3`; saved direct backend port 8080 |
 
-The no-prefix-cache reproduction wrapper is [`configs/qwen38-vllm-xpu/launch.sh`](configs/qwen38-vllm-xpu/launch.sh). The separate daily-driver wrapper, [`launch-daily-driver.sh`](configs/qwen38-vllm-xpu/launch-daily-driver.sh), enables prefix caching, image input, Qwen XML tool parsing, and the Qwen reasoning parser. Cached/warm measurements are not substituted for the published no-cache cell.
+The [EXL3 recipe and settings](configs/qwen38-exl3-xpu/README.md) document this setup. Sixteen configured slots are capacity, not a guarantee that sixteen maximum-length requests fit simultaneously. Benchmarks remain experimental evidence rather than model-wide correctness certification.
 
-**Correctness limitation:** later fixed-prompt testing found two distinct greedy outputs under every tested MTP depth (1–4), including MTP4 with XPU graphs and prefix caching disabled. MTP-off was deterministic in the local controls. The favorite remains an honestly measured performance configuration, but it is not a correctness-certified choice for coding-agent or bit-reproducible work. See the [scrubbed follow-up evidence](artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md).
+Existing owner measurements, with separate workloads and dates:
+
+| Measurement | Result | Evidence / interpretation |
+|---|---:|---|
+| Short completions, December 4 | **101.8 tok/s**, 0.340 s TTFT | Three measured single-stream repetitions after warmup; 529 prompt / 128 output tokens |
+| 8K completions, December 4 | **97.2 tok/s**, 3.141 s TTFT | 8,210 prompt / 128 output tokens |
+| Four concurrent short completions, December 4 | **212.2 aggregate tok/s** | One four-request batch; includes prefill |
+| Long-context generation, October 17 | **31.6 tok/s** at **234,031 prompt tokens** | Historical synthetic depth sweep; 126 reported output tokens, one measurement at this depth |
+| Prefix reuse, October 16 | **8.225 s → 1.591 s TTFT** | 17,429-token shared context; five repetitions per scenario |
+
+[Full evidence and limitations](artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md) retain the date and accounting of each run. The EXL3 engine had prefix caching enabled: a request's `cache_prompt:false` does not disable vLLM caching, so the throughput/depth results are not certified cache-free. The October profile recorded a 0.94 reservation; the saved current container and December control used 0.93. None of these were rerun for this page update.
+
+## Historical GPTQ configuration
+
+The older Qwen3.8-27B GPTQ MTP4 configuration used a 131,072-token context and FP8 KV. Its published no-prefix-cache p512/g128 cell measured **84.56 tok/s** and **0.352 s** TTFT. [Historical launchers](configs/qwen38-vllm-xpu/README.md), the [owner article](https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result), and [correctness follow-up](artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md) remain available. Those measurements and MTP observations belong to that GPTQ stack, rather than the current EXL3 recipe.
 
 ## What works today
 
-- Qwen3.8-27B GPTQ on the pinned vLLM XPU stack is the documented historical B70 daily-driver family. A later mixed-split-v5 run has five retained raw repetitions at 86.1 tok/s, but it remains an experimental canonical record rather than replacing the 84.56 tok/s article result. Use MTP-off when the local evidence requires deterministic greedy output.
+- Qwen3.8-27B EXL3-XPU is the owner's current daily-driver setup: MTP3, prefix caching, FP8 KV and 262,144 configured context. The pinned recipe and owner benchmark evidence are linked above.
+- Qwen4-35B-A3B is an [experimental local XPU port](configs/qwen4-vllm-xpu/README.md). The broader INT4/MTP2 preset has a 131,072-token ceiling and completed generation at 120,000 actual prompt tokens. Its [depth results](artifacts/b70-benchmarks/qwen4-depth-20261204/README.md) and [EXL3-to-Qwen4 settings comparison](docs/exl3-to-qwen4.md) describe the current limits.
 - Reproducible Vulkan/SYCL llama.cpp results cover Qwen3.6 and Qwen3.8 across KV formats, context depths, and concurrency. See the generated [model catalog](docs/generated/model-catalog.md) and [benchmark table](docs/generated/benchmarks.md).
 - Another B70 owner can run the common OpenAI-compatible suite using [`benchmarks/run_openai_suite.py`](benchmarks/run_openai_suite.py), then contribute canonical metadata plus raw evidence.
 
-Single-stream limits matter. The original MTP4 stack could fail when speculative decode overlapped another request's prompt. Later mixed-split-v5 tests improved controlled C2/C5 behavior, but that does not retroactively turn the favorite historical cell into a multi-user guarantee. Exact 131,072-token boundary correctness was also not established by that cell.
+Single-stream and concurrent measurements are separate. The old GPTQ MTP4 stack had overlap and nondeterminism investigations; their results do not certify the different EXL3 or Qwen4 runtimes. Configured context ceilings likewise remain distinct from tested prompt depths.
 
 ## Experimental Bonsai 2 research
 

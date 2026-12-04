@@ -1,0 +1,110 @@
+{
+  "status": "owner-current-daily-driver",
+  "inspected_at": "2026-12-04",
+  "inspection_method": "docker inspect and docker cp on stopped lsv; no container start or GPU test",
+  "image": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8",
+  "model_repo": "turboderp/Qwen3.8-27B-exl3",
+  "model_revision": "113cf7ab958054860e43fb7f3063b1af19171095",
+  "model_revision_evidence": "Stopped-container recipe and local Hugging Face config/index download metadata agree; no weight rehash performed for this documentation update",
+  "served_model": "qwen3.8-27b-exl3",
+  "quantization": {
+    "format": "EXL3",
+    "version": "1.4.2",
+    "main_linear_bits": 4,
+    "mtp_bits": 4,
+    "lm_head_bits": 6,
+    "codebook": "mul1",
+    "unquantized": "BF16 norms, GDN in_proj_a/b, embeddings and vision tower"
+  },
+  "runtime": {
+    "vllm": "0.26.1.dev0+g568afb3a1.d20260907.xpu",
+    "torch": "2.12.0+xpu",
+    "version_evidence": "Retained December 4 control metadata for the same pinned image"
+  },
+  "vllm": {
+    "dtype": "float16",
+    "max_model_len": 262144,
+    "kv_cache_dtype": "fp8",
+    "gpu_memory_utilization": 0.93,
+    "max_num_seqs": 16,
+    "max_num_batched_tokens": 4096,
+    "enable_prefix_caching": true,
+    "mamba_cache_mode": "align",
+    "speculative_config": {
+      "method": "qwen3_5_mtp",
+      "num_speculative_tokens": 3
+    },
+    "limit_mm_per_prompt": {
+      "image": 32,
+      "video": 4
+    },
+    "mm_processor_kwargs": {
+      "size": {
+        "longest_edge": 4194304,
+        "shortest_edge": 65536
+      }
+    },
+    "compilation_config": {
+      "cudagraph_mode": "FULL_DECODE_ONLY",
+      "cudagraph_capture_sizes": [
+        1,
+        2,
+        4,
+        8,
+        12,
+        16,
+        24,
+        32,
+        40,
+        48,
+        56,
+        64
+      ]
+    },
+    "enable_auto_tool_choice": true,
+    "tool_call_parser": "qwen3_coder",
+    "reasoning_parser": "qwen3",
+    "trust_remote_code": true
+  },
+  "environment": {
+    "VLLM_XPU_ENABLE_XPU_GRAPH": "1",
+    "EXL3_DRAFT_VOCAB": "{model_dir}/draft_vocab.json",
+    "EXL3_KV_BLOCK_EXACT": "1",
+    "VLLM_WORKER_MULTIPROC_METHOD": "spawn",
+    "EXL3_ONEDNN_ATTN": "1",
+    "EXL3_INT8_PREFILL": "1"
+  },
+  "host_port": 8080,
+  "container_port": 8080,
+  "shared_memory_bytes": 34359738368,
+  "image_recipe_memory_default": 0.965,
+  "memory_override_evidence": "Saved container argv explicitly overrides vllm.gpu_memory_utilization=0.93; October benchmark profiles recorded 0.94",
+  "launch_arguments": [
+    "models/qwen3.8-27b-exl3-4.00bpw",
+    "--gpu",
+    "0",
+    "--port",
+    "8080",
+    "--model-path",
+    "/models",
+    "--set",
+    "vllm.gpu_memory_utilization=0.93",
+    "--",
+    "--enable-prefix-caching",
+    "--enable-auto-tool-choice",
+    "--tool-call-parser",
+    "qwen3_coder",
+    "--reasoning-parser",
+    "qwen3"
+  ],
+  "draft_vocabulary": {
+    "tokens": 65536,
+    "full_vocabulary_tokens": 248077,
+    "blocks": 512,
+    "total_padded_head_blocks": 1940,
+    "block_size": 128,
+    "sha256": "b4eadc088059190983fe0498af11864f5aaa2eaf2ec58ae9864f0715634d313d",
+    "path_resolution": "Recipe directory inside the pinned image, independent of the checkpoint mount override",
+    "evidence": "Read-only image file inspection and retained December 4 startup logs confirm 512/1940 draft blocks loaded; target head remains full vocabulary"
+  }
+}
