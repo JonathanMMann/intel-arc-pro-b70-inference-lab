@@ -1,6 +1,6 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "https://github.com/jonathanmann/intel-arc-pro-b70-inference-lab/data/schema/benchmark.schema.json",
+  "$id": "https://github.com/JonathanMMann/intel-arc-pro-b70-inference-lab/data/schema/benchmark.schema.json",
   "title": "Intel Arc Pro B70 inference benchmark dataset",
   "type": "object",
   "required": ["schema_version", "records"],

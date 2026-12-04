@@ -1,0 +1,47 @@
+{
+  "purpose": "Functional prefix-reuse check, not a throughput benchmark",
+  "profile": "profile-lowlatency.json; prefix caching enabled; port 8000",
+  "before": {
+    "vllm:prefix_cache_queries_total": 0.0,
+    "vllm:prefix_cache_hits_total": 0.0
+  },
+  "requests": [
+    {
+      "response": "391",
+      "usage": {
+        "prompt_tokens": 4173,
+        "total_tokens": 4177,
+        "completion_tokens": 4,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "elapsed_s": 2.9068485349416733,
+      "counters_after": {
+        "vllm:prefix_cache_queries_total": 4173.0,
+        "vllm:prefix_cache_hits_total": 0.0
+      }
+    },
+    {
+      "response": "391",
+      "usage": {
+        "prompt_tokens": 4173,
+        "total_tokens": 4177,
+        "completion_tokens": 4,
+        "completion_tokens_details": {
+          "reasoning_tokens": 0
+        }
+      },
+      "elapsed_s": 1.7287745317444205,
+      "counters_after": {
+        "vllm:prefix_cache_queries_total": 8346.0,
+        "vllm:prefix_cache_hits_total": 3264.0
+      }
+    }
+  ],
+  "after": {
+    "vllm:prefix_cache_queries_total": 8346.0,
+    "vllm:prefix_cache_hits_total": 3264.0
+  },
+  "cache_hits_increased": true
+}

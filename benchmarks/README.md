@@ -35,19 +35,24 @@ Example for an already-running Qwen4 server configured with a 131072-token ceili
 
 ```bash
 python3 benchmarks/run_decode_depth.py \
-  --url http://127.0.0.1:8094 --model qwen4 \
-  --max-model-len 131072 --engine-prefix-cache disabled \
+  --url http://127.0.0.1:8000 --model qwen4 \
+  --max-model-len 131072 --engine-prefix-cache enabled \
   --backend vllm-xpu-qwen4-experimental \
   --runtime 'pinned source/image/patch identifiers from the launch receipt' \
   --command 'configs/qwen4-vllm-xpu/launch.py serve' \
   --out-dir benchmarks/runs/qwen4-depth --run-name qwen4-depth
 ```
 
-`--engine-prefix-cache disabled` **declares an independently configured server
+`--engine-prefix-cache enabled` **declares an independently configured server
 setting**; the runner does not change or verify it. The default declaration is
 `unknown`. A unique leading request nonce limits prefix reuse but does not prove
 cold engine state. The runner never starts/stops a server, flushes its cache or
 changes its configuration.
+
+The Qwen4 serving presets now enable prefix caching. The published December 4
+depth run used it disabled: reproducing that setting requires launching with
+`serve --no-prefix-caching`, declaring `--engine-prefix-cache disabled`, and
+retaining the launch option in `--command` metadata.
 
 The running context ceiling comes from `--max-model-len` or `/v1/models`; an
 unknown ceiling requires the explicit argument. Targets that cannot fit output

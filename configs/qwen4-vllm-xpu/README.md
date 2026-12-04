@@ -15,7 +15,7 @@ The release is **Qwen4-35B-A3B**. The [official vLLM announcement](https://vllm.
 | `profile.json`, `profile-lowlatency.json` | [Twu31 LowLatency](https://huggingface.co/Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency) | group-128 GPTQ experts plus selected attention/shared projections; BF16 head/MTP; FP8 PLE | 131072 |
 | `profile-reference.json` | [Tech2wild W4A16 FP8PLE](https://huggingface.co/Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE) | group-32 INT4 experts; BF16 dense weights; FP8 PLE | 65536 |
 
-Both use BF16 KV/activations, disk-backed PLE, MTP2 with shared index selection, XPU graphs, four scheduler slots, 2048 batched tokens, utilization 0.92, and prefix caching disabled. Exact artifact revisions are in the JSON profiles; all 63/34 safetensors shards respectively were SHA-256 verified. Broader INT4 target weights occupied 18.94 GiB and experts-only 22.29 GiB before MTP/cache. They download approximately 43.32/45.76 GB including the large PLE table. Four slots do not imply four simultaneous maximum-context requests.
+Both use BF16 KV/activations, disk-backed PLE, MTP2 with shared index selection, XPU graphs, four scheduler slots, 2048 batched tokens and utilization 0.92. **Serving defaults now enable prefix caching on port 8000**; the earlier throughput and depth measurements used it disabled. A [live repeated-prompt check](../../artifacts/b70-benchmarks/qwen4-serving-20261204/README.md) confirmed actual cached-token hits. Exact artifact revisions are in the JSON profiles; all 63/34 safetensors shards respectively were SHA-256 verified. Broader INT4 target weights occupied 18.94 GiB and experts-only 22.29 GiB before MTP/cache. They download approximately 43.32/45.76 GB including the large PLE table. Four slots do not imply four simultaneous maximum-context requests.
 
 The broader quantization author reports lower reference agreement and unresolved repetition variation on their stack. Local basic controls passed, but no broad accuracy suite has been run. Keep the experts-only alternative for evaluation.
 
@@ -26,6 +26,10 @@ Stock image `vllm/vllm-openai-xpu@sha256:cb55d8cffeb1851c552c4b002a5e8be21daa99a
 The patch enables XPU device guards and disk PLE; defers an unused CUDA-only import; initializes XPU buffers; dispatches native XPU rotary; supplies masked torch top-k with valid selections before padding; and tolerates kernel weight-packing API differences. Core scheduling is unchanged. Sparse attention/GDN use existing Triton/SYCL paths. The pinned upstream archive is Apache-2.0; upstream source is fetched during preparation rather than vendored. The patch includes upstream context and retains Apache-2.0 provenance. Checkpoint licensing is governed by the linked model cards. The archive lacks generated version metadata, so the source reports `dev` even though the base distribution metadata reports 0.34.0+xpu.
 
 ## Reproduction
+
+The current port is text-only. [Comparison with the saved EXL3 setup](../../docs/exl3-to-qwen4.md) records the remaining context, FP8 KV, multimodal and gateway differences.
+
+The commands below use the current cache-enabled serving default. To reproduce the historical cache-off server configuration, launch with `serve --no-prefix-caching` and record that option in the benchmark's `--command` metadata.
 
 From repository root, with Docker GPU access and `hf` installed:
 
@@ -41,7 +45,7 @@ python3 configs/qwen4-vllm-xpu/smoke-openai.py
 python3 configs/qwen4-vllm-xpu/context-check.py
 python3 benchmarks/run_openai_suite.py \
   --suite benchmarks/suites/openai-local-standard-v1.json \
-  --url http://127.0.0.1:8094 --model qwen4 \
+  --url http://127.0.0.1:8000 --model qwen4 \
   --backend vllm-xpu-qwen4-experimental \
   --runtime 'c427d05c + local XPU patch + kernels 0.1.18' \
   --command 'configs/qwen4-vllm-xpu/launch.py serve' \

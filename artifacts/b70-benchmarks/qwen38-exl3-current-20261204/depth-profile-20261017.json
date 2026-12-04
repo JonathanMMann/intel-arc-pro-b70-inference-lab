@@ -1,0 +1,19 @@
+{
+  "source": "Owner EXL3 profile captured with the historical benchmark",
+  "private_paths_and_endpoints_omitted": true,
+  "settings": {
+    "MODEL_ID": "qwen3.8-27b-exl3",
+    "MODEL_REPOSITORY": "turboderp/Qwen3.8-27B-exl3",
+    "MODEL_REVISION": "113cf7ab958054860e43fb7f3063b1af19171095",
+    "IMAGE": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8",
+    "LITELLM_MODEL": "qwen38",
+    "MAX_MODEL_LEN": "262144",
+    "GPU_MEMORY_UTILIZATION": "0.94",
+    "KV_CACHE_DTYPE": "fp8",
+    "MTP_TOKENS": "3",
+    "MAX_NUM_SEQS": "16",
+    "MAX_NUM_BATCHED_TOKENS": "4096",
+    "PREFIX_CACHING": "1",
+    "MAMBA_CACHE_MODE": "align"
+  }
+}

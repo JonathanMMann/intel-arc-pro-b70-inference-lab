@@ -1,0 +1,15 @@
+{"scenario": "cold", "run": 1, "cache_prompt": false, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 8.102061, "e2e_s": 8.597506}
+{"scenario": "populate", "run": 1, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.572611, "e2e_s": 2.066421}
+{"scenario": "cached", "run": 1, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.573208, "e2e_s": 2.020487}
+{"scenario": "cold", "run": 2, "cache_prompt": false, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 8.201066, "e2e_s": 8.700555}
+{"scenario": "populate", "run": 2, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.553541, "e2e_s": 2.051222}
+{"scenario": "cached", "run": 2, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.591099, "e2e_s": 2.042449}
+{"scenario": "cold", "run": 3, "cache_prompt": false, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 8.224482, "e2e_s": 8.724261}
+{"scenario": "populate", "run": 3, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.56188, "e2e_s": 2.063253}
+{"scenario": "cached", "run": 3, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 13, "ttft_s": 1.591123, "e2e_s": 1.793311}
+{"scenario": "cold", "run": 4, "cache_prompt": false, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 8.244953, "e2e_s": 8.746499}
+{"scenario": "populate", "run": 4, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.569104, "e2e_s": 2.068174}
+{"scenario": "cached", "run": 4, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.598872, "e2e_s": 2.049851}
+{"scenario": "cold", "run": 5, "cache_prompt": false, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 8.252078, "e2e_s": 8.754098}
+{"scenario": "populate", "run": 5, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 32, "ttft_s": 1.560512, "e2e_s": 2.062054}
+{"scenario": "cached", "run": 5, "cache_prompt": true, "prompt_tokens": 17429, "completion_tokens": 13, "ttft_s": 1.595312, "e2e_s": 1.799903}

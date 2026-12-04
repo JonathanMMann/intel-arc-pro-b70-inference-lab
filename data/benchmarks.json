@@ -14,7 +14,7 @@
       "configuration": {"context_tokens": 131072, "kv_format": "fp8", "batch_size": 8192, "ubatch_size": null, "mtp": "MTP4; audited environment-gated BF16 draft patch", "concurrency": 1, "prefix_cache": false, "raw_command": "configs/qwen38-vllm-xpu/launch.sh"},
       "workload": {"scenario": "direct streaming completions, five measured runs after warmup", "prompt_tokens": 512, "completion_tokens": 128, "warm_state": "warm"},
       "metrics": {"prefill_tps": null, "decode_tps": 84.56, "aggregate_decode_tps": null, "ttft_seconds": 0.352, "vram_bytes": null},
-      "provenance": {"evidence": ["https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result", "README.md#my-favorite-configuration", "artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md"], "verification": "Reconciled against the owner-authored article containing the exact five samples, runtime digest, vLLM version, workload, and limitations. The original raw client file was not recovered.", "notes": "Prompt-specific single-stream throughput result. Later fixed real-code testing found nondeterministic greedy MTP1-MTP4 output, so this measured cell is not a correctness guarantee. Configured max-num-seqs was 64 during the historical run, but only one request was active; the reproducible launcher caps it at one because mixed speculative/non-speculative overlap was unsafe in that stack."}
+      "provenance": {"evidence": ["https://jonathanmann.tech/blog/qwen38-intel-arc-b70/#the-final-vllm-mtp4-result", "README.md#historical-gptq-configuration", "artifacts/b70-benchmarks/qwen38-mtp-correctness-20260915.md"], "verification": "Reconciled against the owner-authored article containing the exact five samples, runtime digest, vLLM version, workload, and limitations. The original raw client file was not recovered.", "notes": "Prompt-specific single-stream throughput result. Later fixed real-code testing found nondeterministic greedy MTP1-MTP4 output, so this measured cell is not a correctness guarantee. Configured max-num-seqs was 64 during the historical run, but only one request was active; the reproducible launcher caps it at one because mixed speculative/non-speculative overlap was unsafe in that stack."}
     },
     {
       "id": "b70-qwen38-vllm-mtp4-v5-p512-g128-20260914",
@@ -153,7 +153,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
@@ -210,7 +210,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
@@ -267,7 +267,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
@@ -324,7 +324,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
@@ -381,7 +381,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 4,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; one C4 measured batch after single-request warmup",
@@ -438,7 +438,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 4,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-lowlatency.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; one C4 measured batch after single-request warmup",
@@ -495,7 +495,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
@@ -552,7 +552,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
@@ -609,7 +609,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; three measured repetitions after one warmup",
@@ -666,7 +666,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 1,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; three measured repetitions after one warmup",
@@ -723,7 +723,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 4,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; chat; one C4 measured batch after single-request warmup",
@@ -780,7 +780,7 @@
         "mtp": "MTP2; shared index selections; graphs",
         "concurrency": 4,
         "prefix_cache": false,
-        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json"
+        "raw_command": "configs/qwen4-vllm-xpu/launch.py serve --profile-file configs/qwen4-vllm-xpu/profile-reference.json --no-prefix-caching"
       },
       "workload": {
         "scenario": "Historical six-cell OpenAI harness; completions; one C4 measured batch after single-request warmup",
@@ -1436,6 +1436,141 @@
         "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 119.890053 tok/s; median E2E 108.303872 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p512-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 512; one repetition, no warmup; original label cold", "prompt_tokens": 479, "completion_tokens": 128, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 1388.1, "decode_tps": 60.2, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 2.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p8192-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 8192; one repetition, no warmup; original label cold", "prompt_tokens": 7319, "completion_tokens": 128, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 2259.5, "decode_tps": 57.4, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 5.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p32768-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 32768; one repetition, no warmup; original label cold", "prompt_tokens": 29214, "completion_tokens": 128, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 1973.9, "decode_tps": 47.7, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 17.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p65536-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 65536; one repetition, no warmup; original label cold", "prompt_tokens": 58278, "completion_tokens": 128, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 1646.8, "decode_tps": 48.1, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 38.0 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p131072-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 131072; one repetition, no warmup; original label cold", "prompt_tokens": 116867, "completion_tokens": 126, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 1365.3, "decode_tps": 46.9, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 88.3 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-depth-p262144-20261017",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-17",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical synthetic depth sweep; requested depth 262144; one repetition, no warmup; original label cold", "prompt_tokens": 234031, "completion_tokens": 126, "warm_state": "not_recorded"},
+      "metrics": {"prefill_tps": 940.2, "decode_tps": 31.6, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 252.9 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+    },
+    {
+      "id": "b70-qwen38-exl3-prefix-cold-20261016",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-16",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical server prefix-cache scenario cold; five repetitions; scenario labels are not direct hit-counter measurements", "prompt_tokens": 17429, "completion_tokens": 32, "warm_state": "mixed"},
+      "metrics": {"prefill_tps": null, "decode_tps": null, "aggregate_decode_tps": null, "ttft_seconds": 8.224482, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-20261016.jsonl", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-profile-20261016.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94. Engine prefix caching enabled; request cache_prompt:false does not disable vLLM caching. Median E2E 8.724261 s. Latency is consistent with reuse; no direct per-request cached-token count retained. Different workload from throughput/depth sweeps."}
+    },
+    {
+      "id": "b70-qwen38-exl3-prefix-populate-20261016",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-16",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical server prefix-cache scenario populate; five repetitions; scenario labels are not direct hit-counter measurements", "prompt_tokens": 17429, "completion_tokens": 32, "warm_state": "mixed"},
+      "metrics": {"prefill_tps": null, "decode_tps": null, "aggregate_decode_tps": null, "ttft_seconds": 1.56188, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-20261016.jsonl", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-profile-20261016.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94. Engine prefix caching enabled; request cache_prompt:false does not disable vLLM caching. Median E2E 2.063253 s. Latency is consistent with reuse; no direct per-request cached-token count retained. Different workload from throughput/depth sweeps."}
+    },
+    {
+      "id": "b70-qwen38-exl3-prefix-cached-20261016",
+      "result_class": "owner_measurement",
+      "status": "experimental",
+      "comparison_eligible": false,
+      "date": "2026-10-16",
+      "system_id": "jonathan-b70-ryzen7700x-2026",
+      "gpu": {"name": "Intel Arc Pro B70", "vram_bytes": 34359738368, "pcie_generation": null, "pcie_width": null},
+      "model": {"name": "turboderp/Qwen3.8-27B-exl3", "revision": "113cf7ab958054860e43fb7f3063b1af19171095", "quantization": "EXL3 4 bpw main linears/MTP; 6 bpw output head"},
+      "backend": {"name": "EXL3 XPU vLLM plugin", "version": null, "commit": null, "runtime_or_container": "ghcr.io/0xsero/exl3xpu@sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8"},
+      "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
+      "workload": {"scenario": "Historical server prefix-cache scenario cached; five repetitions; scenario labels are not direct hit-counter measurements", "prompt_tokens": 17429, "completion_tokens": 32, "warm_state": "mixed"},
+      "metrics": {"prefill_tps": null, "decode_tps": null, "aggregate_decode_tps": null, "ttft_seconds": 1.591123, "vram_bytes": null},
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-20261016.jsonl", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/prefix-cache-profile-20261016.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94. Engine prefix caching enabled; request cache_prompt:false does not disable vLLM caching. Median E2E 2.020487 s. Latency is consistent with reuse; no direct per-request cached-token count retained. Different workload from throughput/depth sweeps."}
     }
   ]
 }

@@ -100,8 +100,9 @@ def validate_publication_claims() -> None:
         if prohibited in readme.lower():
             error(f"README contains prohibited artificial favorite category: {prohibited}")
     required_readme = (
-        "Intel Arc Pro B70 32 GB", "Qwen3.8-27B", "84.56 tok/s", "0.352 s",
-        "131,072", "FP8 KV", "MTP4", "single-stream", "jonathanmann.tech",
+        "Intel Arc Pro B70 32 GB", "Qwen3.8-27B EXL3", "262,144", "FP8 KV",
+        "MTP3", "Prefix caching is enabled", "0.93", "single-stream", "jonathanmann.tech",
+        "configs/qwen38-exl3-xpu/README.md", "Historical GPTQ configuration",
     )
     for claim in required_readme:
         if claim not in readme:
@@ -243,6 +244,9 @@ def validate_provenance_hashes() -> None:
     manifest = load_json("docs/provenance-manifest.json")
     if manifest is None:
         return
+    for item in manifest.get("excluded_from_public_tree", []):
+        if "path" in item or not {"path_class", "reason"} <= item.keys():
+            error("provenance exclusions must describe excluded classes, not included file hashes")
     for item in manifest.get("files", []):
         required = {"path", "sha256", "classification", "source_repository", "source_path", "source_commit", "license", "local_modifications"}
         missing = required - item.keys()

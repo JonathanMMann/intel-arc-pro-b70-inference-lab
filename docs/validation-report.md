@@ -1,5 +1,15 @@
 # Validation report
 
+## December 4 setup and serving update
+
+The current EXL3 recipe was collected with read-only inspection of its stopped container and retained logs. No EXL3 GPU benchmark was rerun. The imported October depth/prefix-cache receipts retain their dates, actual prompt counts, cache-state limitations and 0.94 reservation; the current saved container uses 0.93.
+
+Qwen4 was restarted with prefix caching enabled on port 8000 after the owner stopped their other benchmark. Two repeated 4,173-token prompts returned the expected result and increased the engine's prefix-hit counter by 3,264 tokens. [Functional receipt](../artifacts/b70-benchmarks/qwen4-serving-20261204/README.md). Earlier full benchmark results remain cache-off measurements.
+
+Offline checks cover the publication export, generated tables, eight depth-runner unit checks, checksums, provenance and private-information scanning. The local menu launcher is syntax-checked and its Qwen4 argument routing is checked with a mock executable, without starting a service. Qwen4 defaults to its own container and port 8000; the saved EXL3 container remains stopped and preserved.
+
+## Historical October 29 validation
+
 Date: 2026-10-29. Runtime image for Bonsai tests: `bonsai-oneapi-xpu-dev@sha256:e8b4bda2c96c9068e1413711685cf96b0cf85b33d1c6840b2cb5995435f45a71`.
 
 ## Offline publication gate

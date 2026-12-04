@@ -35,7 +35,7 @@ def main():
     parser.add_argument("--model-dir", type=Path, default=ROOT / PROFILE.get("model_dirname", "model"))
     parser.add_argument("--artifact-repo", default=PROFILE["model_repo"])
     parser.add_argument("--revision", default=PROFILE["model_revision"])
-    parser.add_argument("--port", type=int, default=8094)
+    parser.add_argument("--port", type=int, default=8000)
     parser.add_argument("--container", default="qwen4-xpu-experiment")
     parser.add_argument("--replace", action="store_true", help="replace only the named container after preflight")
     parser.add_argument("--bind", action="append", help="host IP to publish; defaults to localhost")
