@@ -1,0 +1,4 @@
+{"case": "chat_p512_g128_single", "kind": "single_stream", "endpoint": "chat", "prompt_tokens": 551, "completion_tokens": 128, "ttft_s": 0.272564, "e2e_s": 1.572319, "prefill_tps": 2021.5, "decode_tps": 98.5}
+{"case": "completions_p512_g128_single", "kind": "single_stream", "endpoint": "completions", "prompt_tokens": 529, "completion_tokens": 128, "ttft_s": 0.254834, "e2e_s": 1.127428, "prefill_tps": 2075.9, "decode_tps": 146.5}
+{"case": "chat_p8192_g128_single", "kind": "single_stream", "endpoint": "chat", "prompt_tokens": 8232, "completion_tokens": 128, "ttft_s": 4.958918, "e2e_s": 6.295859, "prefill_tps": 1660.0, "decode_tps": 95.9}
+{"case": "completions_p8192_g128_single", "kind": "single_stream", "endpoint": "completions", "prompt_tokens": 8210, "completion_tokens": 128, "ttft_s": 4.885776, "e2e_s": 5.834103, "prefill_tps": 1680.4, "decode_tps": 135.0}

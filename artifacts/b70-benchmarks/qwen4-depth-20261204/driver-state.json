@@ -1,0 +1,61 @@
+{
+  "started_at": "2026-12-04T13:28:21.464541+00:00",
+  "session": "$REPO/benchmarks/runs/qwen4-depth/session-20261204T132821Z",
+  "benchmark_exit": 0,
+  "restored": true,
+  "original_dense": {
+    "id": "<container-03>",
+    "image": "sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8",
+    "running": true,
+    "status": "running"
+  },
+  "experiment_before": {
+    "id": "<container-04>",
+    "image": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2",
+    "running": false,
+    "status": "exited"
+  },
+  "launch.log_exit": 0,
+  "ready_at": "2026-12-04T13:30:22.537444+00:00",
+  "experiment": {
+    "id": "<container-02>",
+    "image": "sha256:646e3bd5a1c061ac7bb9f57b1c6579df312373a7aa05e9bbd12041d5da35a9e2",
+    "running": true,
+    "status": "running"
+  },
+  "smoke.log_exit": 0,
+  "benchmark_argv": [
+    "python3",
+    "$REPO/benchmarks/run_decode_depth.py",
+    "--url",
+    "http://127.0.0.1:8094",
+    "--model",
+    "qwen4",
+    "--max-model-len",
+    "131072",
+    "--engine-prefix-cache",
+    "disabled",
+    "--backend",
+    "vllm-xpu-qwen4-experimental",
+    "--runtime",
+    "vLLM 0.34.0+xpu base; source c427d05c39366c0dad282b195642c8a307a242e9 plus local XPU patch; Torch 2.15.0+xpu; XPU kernels 0.1.18; exact hashes in launch.json",
+    "--command",
+    "python3 qwen4/launch.py serve --profile-file qwen4/profile-lowlatency.json --replace",
+    "--out-dir",
+    "$REPO/benchmarks/runs/qwen4-depth/session-20261204T132821Z",
+    "--run-name",
+    "qwen4-lowlatency-128k-mtp2-depth"
+  ],
+  "depth.log_exit": 0,
+  "restored_dense": {
+    "id": "<container-03>",
+    "image": "sha256:21412bdd7535e9c653eeb3d099dce3bc79a83d440def2cd9556111c79c870fa8",
+    "running": true,
+    "status": "running"
+  },
+  "restored_models": [
+    "qwen3.8-27b-exl3"
+  ],
+  "restored_generation": "391",
+  "finished_at": "2026-12-04T13:45:19.488074+00:00"
+}

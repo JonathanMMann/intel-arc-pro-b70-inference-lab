@@ -1,0 +1,17 @@
+{
+  "settings": {
+    "context_tokens": 131072,
+    "batch_tokens": 8192,
+    "gpu_memory_utilization": 0.94,
+    "mtp": 2
+  },
+  "checkpoint": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+  "result": "rejected for 128K default",
+  "trigger": "119942-token long-prompt retrieval after short benchmarks and mixed concurrency checks",
+  "error": "torch.OutOfMemoryError in scores.topk: requested 640 MiB; 615.03 MiB free",
+  "selected_instead": {
+    "batch_tokens": 2048,
+    "gpu_memory_utilization": 0.92
+  },
+  "note": "8K batch passed short benchmark and eight semantic concurrent requests, but long context failed. No final full-suite claim for this setting."
+}

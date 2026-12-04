@@ -1,0 +1,161 @@
+--- a/vllm/config/engram.py
++++ b/vllm/config/engram.py
+@@ -166,8 +166,10 @@
+         if self.disk_offload:
+             from vllm.platforms import current_platform
+ 
+-            if field != "ple_layer_ids" or not current_platform.is_cuda():
+-                raise ValueError("disk_offload requires a Qwen4Exp model on CUDA")
++            if field != "ple_layer_ids" or not (
++                current_platform.is_cuda() or current_platform.is_xpu()
++            ):
++                raise ValueError("disk_offload requires Qwen4Exp on CUDA or XPU")
+         if self.peer_group_size and field not in _PEER_GROUP_FIELDS:
+             raise ValueError(
+                 "peer_group_size requires a model with Engram pool support"
+--- a/vllm/model_executor/layers/fused_moe/experts/xpu_moe.py
++++ b/vllm/model_executor/layers/fused_moe/experts/xpu_moe.py
+@@ -186,7 +186,10 @@
+             self._layer.expert_map,
+         )
+         assert self.fused_moe_impl is not None
+-        if not is_weights_pre_processed():
++        # Older kernel packages pack in the constructor instead.
++        if not is_weights_pre_processed() and hasattr(
++            self.fused_moe_impl, "prepack_weights"
++        ):
+             self.fused_moe_impl.prepack_weights()
+ 
+     def apply(
+--- a/vllm/models/qwen4_exp/__init__.py
++++ b/vllm/models/qwen4_exp/__init__.py
+@@ -27,8 +27,8 @@
+     }:
+         from vllm.platforms import current_platform
+ 
+-        if current_platform.is_xpu() or current_platform.is_tpu():
+-            raise NotImplementedError("Qwen4Exp currently supports CUDA and ROCm only")
++        if current_platform.is_tpu():
++            raise NotImplementedError("Qwen4Exp does not support TPU")
+         if current_platform.is_rocm():
+             from .amd.model import (
+                 Qwen4ExpForCausalLM,
+--- a/vllm/models/qwen4_exp/common/ngram_embedding.py
++++ b/vllm/models/qwen4_exp/common/ngram_embedding.py
+@@ -54,7 +54,6 @@
+     PerTensorScaleParameter,
+ )
+ from vllm.model_executor.utils import is_weights_pre_processed, set_weight_attrs
+-from vllm.models.deepseek_v41.common.engram import DPSharedEngramStorage
+ from vllm.triton_utils import tl, triton
+ from vllm.utils.platform_utils import is_uva_available
+ from vllm.utils.torch_utils import get_accelerator_view_from_cpu_tensor
+@@ -908,6 +907,8 @@
+         embedding_dim: int,
+         dtype: torch.dtype,
+     ) -> torch.Tensor:
++        from vllm.models.deepseek_v41.common.engram import DPSharedEngramStorage
++
+         if torch.get_default_device().type == "meta":
+             return super().allocate_embedding_weight(
+                 num_embeddings, embedding_dim, dtype
+--- a/vllm/models/qwen4_exp/nvidia/model.py
++++ b/vllm/models/qwen4_exp/nvidia/model.py
+@@ -597,7 +597,10 @@
+         if all(buffer is None or not buffer.is_meta for buffer in buffers):
+             return
+         # A PP stage may have no resident weights. Pinned PLE tables live on CPU.
+-        device = next((p.device for p in self.parameters() if p.is_cuda), None)
++        device = next(
++            (p.device for p in self.parameters() if p.device.type in ("cuda", "xpu")),
++            None,
++        )
+         if device is None:
+             return
+         for buffer in buffers:
+--- a/vllm/models/qwen4_exp/nvidia/mtp.py
++++ b/vllm/models/qwen4_exp/nvidia/mtp.py
+@@ -317,7 +317,10 @@
+         buffers = (self.topk_indices_buffer, self.topk_positions_buffer)
+         if all(buffer is None or not buffer.is_meta for buffer in buffers):
+             return
+-        device = next((p.device for p in self.parameters() if p.is_cuda), None)
++        device = next(
++            (p.device for p in self.parameters() if p.device.type in ("cuda", "xpu")),
++            None,
++        )
+         if device is None:
+             return
+         for buffer in buffers:
+--- a/vllm/models/qwen4_exp/nvidia/ngram_embedding.py
++++ b/vllm/models/qwen4_exp/nvidia/ngram_embedding.py
+@@ -553,7 +553,7 @@
+         num_reqs = query_start_loc.numel() - 1
+         num_tokens = input_ids.shape[0]
+ 
+-        if input_ids.is_cuda:
++        if input_ids.device.type in ("cuda", "xpu"):
+             return ple_ngram_ids(
+                 input_ids=input_ids,
+                 query_start_loc=query_start_loc,
+--- a/vllm/models/qwen4_exp/nvidia/ops/qsa.py
++++ b/vllm/models/qwen4_exp/nvidia/ops/qsa.py
+@@ -1163,8 +1163,8 @@
+     rows: torch.Tensor,
+ ) -> None:
+     """Store fixed-width rows in a QSA cache without boolean indexing."""
+-    if not cache.is_cuda or not HAS_TRITON:
+-        raise RuntimeError("QSA CUDA cache stores require Triton")
++    if cache.device.type not in ("cuda", "xpu") or not HAS_TRITON:
++        raise RuntimeError("QSA accelerator cache stores require Triton")
+     if cache.ndim != 4 or cache.shape[2] != 1:
+         raise ValueError("QSA cache must be [pages, page_size, 1, width]")
+     if not all(cache.shape):
+@@ -1208,8 +1208,8 @@
+     rope_cache: torch.Tensor | None = None,
+ ) -> tuple[torch.Tensor, torch.Tensor]:
+     """Pool completed groups from the compressor-state ring and raw token rows."""
+-    if not raw_keys.is_cuda or not HAS_TRITON:
+-        raise RuntimeError("QSA CUDA compression requires Triton")
++    if raw_keys.device.type not in ("cuda", "xpu") or not HAS_TRITON:
++        raise RuntimeError("QSA accelerator compression requires Triton")
+     rows = token_to_req.numel()
+     if compress_ratio <= 0:
+         raise ValueError("QSA compression ratio must be positive")
+--- a/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/ops/qsa_indexer.py
+@@ -581,6 +581,18 @@
+ ) -> None:
+     # gvr_2 where it can run, else the cooperative/persistent chain.
+     block_topk = token_topk // compress_ratio
++    if logits.device.type == "xpu":
++        width = logits.shape[1]
++        columns = torch.arange(width, device=logits.device)
++        scores = logits.masked_fill(
++            columns[None, :] >= visible_blocks[:, None], -torch.inf
++        )
++        count = min(block_topk, width)
++        indices = scores.topk(count, dim=-1, sorted=True).indices
++        indices = indices.masked_fill(indices >= visible_blocks[:, None], -1)
++        block_indices.fill_(-1)
++        block_indices[:, :count].copy_(indices)
++        return
+     if use_gvr2_topk(topk_backend, block_topk, logits.shape[1]):
+         _gvr2_topk(logits, visible_blocks, block_topk, block_indices, prefill)
+         return
+--- a/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
++++ b/vllm/models/qwen4_exp/nvidia/qsa_indexer.py
+@@ -53,7 +53,12 @@
+         )
+         return tensor.reshape(shape)
+ 
+-    rotated = rotary_emb.apply_rotary_emb.forward_cuda(
++    apply_rotary = (
++        rotary_emb.apply_rotary_emb.forward_xpu
++        if tensor.device.type == "xpu"
++        else rotary_emb.apply_rotary_emb.forward_cuda
++    )
++    rotated = apply_rotary(
+         tensor[..., :rotary_dim],
+         cos,
+         sin,

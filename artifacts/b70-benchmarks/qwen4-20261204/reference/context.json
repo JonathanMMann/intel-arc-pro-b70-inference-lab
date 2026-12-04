@@ -1,0 +1,18 @@
+[
+  {
+    "requested_depth": 60000,
+    "raw_prompt_tokens": 59919,
+    "prompt_sha256": "a2655b197dd4aba091e283a25bc31f0c9a4dd843b4cccba9e78f71fc33abaf32",
+    "elapsed_s": 63.10067815100774,
+    "usage": {
+      "prompt_tokens": 59942,
+      "total_tokens": 59952,
+      "completion_tokens": 10,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "content": "ZXQ-734918",
+    "passed": true
+  }
+]

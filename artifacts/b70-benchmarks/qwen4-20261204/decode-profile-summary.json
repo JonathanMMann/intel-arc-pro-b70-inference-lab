@@ -1,0 +1,106 @@
+{
+  "trace": "dp0_pp0_tp0_pcp0_dcp0_ep0_rank0.1796387608425422997.pt.trace.json.gz",
+  "gpu_total_ms": 512.6358749999987,
+  "top_kernels": [
+    {
+      "name": "gemm_kernel",
+      "milliseconds": 270.8287359999976,
+      "percent": 52.83062485628776
+    },
+    {
+      "name": "MoE::GemmCuteName<cutlass::bfloat16_t, unsigned char, cutlass::bfloat16_t, cutlass::bfloat16_t, (char)82, (char)67, MoE::w4a16_policy_m_8, (MoE::A_DTYPE)0, (MoE::B_DTYPE)1>",
+      "milliseconds": 113.65653000000098,
+      "percent": 22.171005882099312
+    },
+    {
+      "name": "_qsa_sparse_paged_gqa_splitk_kernel",
+      "milliseconds": 14.093406999999988,
+      "percent": 2.7492041987892524
+    },
+    {
+      "name": "MoE::GemmCuteName<cutlass::bfloat16_t, cutlass::bfloat16_t, cutlass::bfloat16_t, cutlass::bfloat16_t, (char)82, (char)82, MoE::w16a16_policy_m_16, (MoE::A_DTYPE)0, (MoE::B_DTYPE)0>",
+      "milliseconds": 10.532871000000002,
+      "percent": 2.0546496087500756
+    },
+    {
+      "name": "vllm::moe::TopKGating<8, 256, 4, 16, 32, sycl::_V1::ext::oneapi::bfloat16, int, (vllm::moe::ScoringFunc)0>",
+      "milliseconds": 8.978121000000007,
+      "percent": 1.7513641627207672
+    },
+    {
+      "name": "at::native::xpu::SegmentedRadixSortPairsDownsweepFunctor<at::native::xpu::GroupRadixSort<float, 512, 32, 4, true, long, unsigned short, unsigned int, 4>, float, long>",
+      "milliseconds": 8.031445000000124,
+      "percent": 1.5666958540504299
+    },
+    {
+      "name": "gdn::gated_delta_rule_spec_kernel<sycl::_V1::ext::oneapi::bfloat16, float, 4>",
+      "milliseconds": 8.015911000000026,
+      "percent": 1.563665633038274
+    },
+    {
+      "name": "_hc_combine_norm_kernel",
+      "milliseconds": 5.3210480000000935,
+      "percent": 1.0379780775194687
+    },
+    {
+      "name": "gdn::causal_conv1d_spec_kernel<sycl::_V1::ext::oneapi::bfloat16, 4, true>",
+      "milliseconds": 5.298091000000017,
+      "percent": 1.0334998501616826
+    },
+    {
+      "name": "vllm::moe::RemapHiddenStatesFused<unsigned short, float, 8>",
+      "milliseconds": 4.8811769999999886,
+      "percent": 0.9521723386994718
+    },
+    {
+      "name": "gdn::ChunkComputeAKernel<cutlass::bfloat16_t, float>",
+      "milliseconds": 4.4855139999999984,
+      "percent": 0.8749902647761454
+    },
+    {
+      "name": "vllm::act_and_mul_vec_kernel<sycl::_V1::ext::oneapi::bfloat16, &(sycl::_V1::ext::oneapi::bfloat16 vllm::silu_kernel<sycl::_V1::ext::oneapi::bfloat16>(sycl::_V1::ext::oneapi::bfloat16 const&)), true, 8>",
+      "milliseconds": 4.28852199999998,
+      "percent": 0.8365629892757682
+    },
+    {
+      "name": "gdn::ChunkComputeWUKernel<cutlass::bfloat16_t, float>",
+      "milliseconds": 4.015515999999999,
+      "percent": 0.7833076450219192
+    },
+    {
+      "name": "at::native::xpu::SegmentedRadixSortPairsUpsweepFunctor<at::native::xpu::RadixSortUpsweep<float, 512, 32, 4, true, long, unsigned char, unsigned int, 4>, float, long>",
+      "milliseconds": 3.3777379999999346,
+      "percent": 0.6588961414376127
+    },
+    {
+      "name": "vllm::moe::MoeGather<sycl::_V1::ext::oneapi::bfloat16, 8, 8>",
+      "milliseconds": 3.117997000000003,
+      "percent": 0.6082284038353755
+    },
+    {
+      "name": "_qsa_merge_splitk_kernel",
+      "milliseconds": 3.074961999999998,
+      "percent": 0.5998335563229955
+    },
+    {
+      "name": "_qsa_mqa_paged_uniform_kernel",
+      "milliseconds": 2.964153999999996,
+      "percent": 0.578218213854035
+    },
+    {
+      "name": "at::native::xpu::ElementwiseGroupRangeKernel<4, at::native::xpu::LegacyKernelWithCastScalarFunctor<bool, 3, OffsetCalculator<3, unsigned int, false>, at::native::xpu::CompareFunctor<long> > >",
+      "milliseconds": 2.791214999999997,
+      "percent": 0.544482962687698
+    },
+    {
+      "name": "at::native::xpu::SegmentedRadixSortPairsScanFunctor<at::native::xpu::RadixSortScanBins<512, 4, 32> >",
+      "milliseconds": 2.5569070000000136,
+      "percent": 0.4987764463421566
+    },
+    {
+      "name": "at::native::xpu::ElementwiseGlobalRangeKernel<at::native::xpu::LegacyKernelScalarFunctor<c10::BFloat16, 2, OffsetCalculator<2, unsigned int, false>, at::native::xpu::CopyScalarFunc<c10::BFloat16> > >",
+      "milliseconds": 2.514128999999988,
+      "percent": 0.4904317318798639
+    }
+  ]
+}

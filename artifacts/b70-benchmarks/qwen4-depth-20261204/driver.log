@@ -1,0 +1,8 @@
+2026-12-04T13:28:21.481720+00:00 Temporarily stopping preserved original dense service
+2026-12-04T13:28:25.549921+00:00 Running launch.log
+2026-12-04T13:30:22.545697+00:00 Qwen4 selected 128K preset is ready
+2026-12-04T13:30:22.545739+00:00 Running smoke.log
+2026-12-04T13:30:28.326540+00:00 Running depth.log
+2026-12-04T13:44:11.245337+00:00 Saving experiment logs and restoring original dense service
+2026-12-04T13:45:19.488044+00:00 Original dense server restored and generated 391
+2026-12-04T13:45:19.488942+00:00 Completed background benchmark driver: $REPO/benchmarks/runs/qwen4-depth/session-20261204T132821Z

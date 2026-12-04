@@ -50,7 +50,7 @@
     {"path":"research/bonsai2-vllm-xpu/scripts/run_bonsai_vllm_safe.sh","sha256":"77ba16889812e30fbf058a4010c4d5568e410c8f6d2c0bea2da51bc345d509bb","classification":"adapted","source_repository":"bonsai-owner-checkout","source_path":"scripts/run_bonsai_vllm_safe.sh","source_commit":"a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c","license":"MIT","local_modifications":"externalized model/config/Prism paths, pinned recovered local image digest, bound an unoccupied port to loopback, preserved safety bounds and accepted feature flags, initialized oneAPI/icpx, and build the extension in disposable container storage so the checkout stays binary-free"},
     {"path":"research/bonsai2-vllm-xpu/sitecustomize.py","sha256":"89837e2c418e49b7e08518f1cd45ba182597f3a50ba3f1f767e6c0d683c4a94b","classification":"original","source_repository":"bonsai-owner-checkout","source_path":"sitecustomize.py","source_commit":"a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c","license":"MIT","local_modifications":"none"},
     {"path":"research/bonsai2-vllm-xpu/pyproject.toml","sha256":"b1cdab8a099456a896da82e7f93bc4eeb99d70558de34f9e4bcd31fc341ef67c","classification":"original","source_repository":"bonsai-owner-checkout","source_path":"pyproject.toml","source_commit":"a80bafe1ef99b2a9938ec6726fd519a8fd01ce0c","license":"MIT","local_modifications":"none"},
-    {"path":"benchmarks/run_openai_suite.py","sha256":"bc33c50b4bb6852132320577488e95b17bde18a8b87d8b5062083c83e29db73f","classification":"adapted","source_repository":"owner-lab","source_path":"inference-bench/benchmark-suite-openai.py plus benchmark-openai.py","source_commit":"working-tree source audited 2026-10-29","license":"MIT","local_modifications":"standard-library-only public harness; server process management removed"},
+    {"path":"benchmarks/run_openai_suite.py","sha256":"86a036f314c1465c3d2db4b1cd5115e2672e73a9fad36b116ffc5d38d89ae891","classification":"adapted","source_repository":"owner-lab","source_path":"inference-bench/benchmark-suite-openai.py plus benchmark-openai.py","source_commit":"working-tree source audited 2026-10-29","license":"MIT","local_modifications":"standard-library-only public harness; server process management removed; corrected request-vs-engine cache report wording 2026-12-04"},
     {"path":"configs/qwen38-vllm-xpu/launch.sh","sha256":"ad1fffff125c298a701d555705bdee4d09bf0db59a0d762b75beed1a065261d3","classification":"original","source_repository":"baseline","source_path":"configs/qwen38-vllm-xpu/launch.sh","source_commit":"e5e5d69","license":"MIT","local_modifications":"reduced to the benchmark-mode wrapper for the audited shared launcher"},
     {"path":"configs/qwen38-vllm-xpu/launch-daily-driver.sh","sha256":"705c8c990cc4067c0428d5b03359b0a61f8ec853a7d8e0d21140a4b6709a2433","classification":"original","source_repository":"baseline","source_path":"configs/qwen38-vllm-xpu/launch-daily-driver.sh","source_commit":"e5e5d69","license":"MIT","local_modifications":"reduced to the daily-driver-mode wrapper for the audited shared launcher"},
     {"path":"configs/qwen38-vllm-xpu/serve.sh","sha256":"5e57deea0a98313fdaaf1b54b35e36bea9b322e41fdac683f07f0a4ccb3a90af","classification":"adapted","source_repository":"owner-lab","source_path":"Qwen3-27b/launch-qwen38-27b-vllm.sh and Qwen3-27b/launch-qwen38-27b-vllm-daily.sh","source_commit":"working-tree source audited 2026-10-29","license":"MIT","local_modifications":"combined benchmark and daily-driver launch modes; pinned image, model revision, and patch hashes; loopback binding and refusal to replace an existing container added"},
@@ -65,6 +65,206 @@
     {"path_class":"model-config assets embedded by unreachable owner-checkout commit b8cd8cc43db1cadec2229211f50842043d2568f8","reason":"the unreachable integration snapshot contains tokenizer/config assets approaching one million lines; it is not the accepted implementation, adds no needed source state, and redistribution rights were not established"},
     {"path_class":"generated native extensions and container layers","reason":"unreviewed binaries are reproducibly built locally and are not source"},
     {"path_class":"full upstream Prism, vLLM, vLLM XPU kernels, and llama.cpp checkouts","reason":"not needed; exact upstream revisions are documented and no source tree is vendored"},
-    {"path_class":"unreviewed owner lab logs/config captures","reason":"may contain private paths or incomplete provenance; only individually audited artifacts are imported"}
+    {"path_class":"unreviewed owner lab logs/config captures","reason":"may contain private paths or incomplete provenance; only individually audited artifacts are imported"},
+    {
+      "path": "configs/qwen4-vllm-xpu/.dockerignore",
+      "sha256": "04c3807987f1a641c9c861d07daa9d6163c0556854df7659c94cfe7954dc8da6",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/.dockerignore",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/.gitignore",
+      "sha256": "14ef400d56fa735d6a581c339204f90e507583eed0d1a2f84ea1ca9dc4b1ad66",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/.gitignore",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/Dockerfile.xpu",
+      "sha256": "562b4582a2a0ae9dc99398b6be8d53edebc9a4f57c13d484bf598e39792db130",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/Dockerfile.xpu",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/LICENSE.upstream",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "classification": "adapted",
+      "source_repository": "https://github.com/vllm-project/vllm",
+      "source_path": "qwen4/LICENSE.upstream",
+      "source_commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+      "license": "Apache-2.0",
+      "local_modifications": "Local XPU integration patch; see port-manifest.json"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/README.md",
+      "sha256": "34a49e832111d92810c1d755a957dc008c2962e0222a39837f2f77280d526e76",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/README.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/check-runtime.py",
+      "sha256": "4bbb7098ff7c777bdeb73d787738ae6ee6492c9afc7c2093513e7879850fcce9",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/check-runtime.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/concurrency-check.py",
+      "sha256": "3c38475f016cc35f4e2103863a37093e5605406e576585636d7355ba46b35bc5",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/concurrency-check.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/context-check.py",
+      "sha256": "071b31c8c8b64154b6dfd18236863cc5d2b1e7d96fff7e1b59af18954372a730",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/context-check.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/launch.py",
+      "sha256": "05fd6e6b0a2cbb176c35b2a1d26e71d8bb5f89005e603722a769e5258ca5bb6f",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/launch.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/prepare-runtime.py",
+      "sha256": "bb60f4f9646713bf8cef4b36d2db3947dc253c67fbe7242b24d9db680284d149",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/prepare-runtime.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/profile-lowlatency.json",
+      "sha256": "d7d417d06cc4fa7e8ec0f4b6ad2c3aa918a8ea57fd498266824563fec5095041",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/profile-lowlatency.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/profile-reference.json",
+      "sha256": "97fe02cc87a43877f0670ef122b9d3d4c4cc12e012b7bf4d719124266277f970",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/profile-reference.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/profile.json",
+      "sha256": "d7d417d06cc4fa7e8ec0f4b6ad2c3aa918a8ea57fd498266824563fec5095041",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/profile.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/smoke-openai.py",
+      "sha256": "7084ae16c48a7bd56f7799eddac2daafd12552ea3a06e4e365c9d008fad30e90",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/smoke-openai.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/xpu-kernel-check.py",
+      "sha256": "3ac63ae8f0afd2cd3126d96b35ae5955395dec980b0c17d18f4a734dc51d2430",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/xpu-kernel-check.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/xpu-port.patch",
+      "sha256": "e38d44646b598674f41c899633cd6f491b505e623489fefdc17023ec6250aca6",
+      "classification": "adapted",
+      "source_repository": "https://github.com/vllm-project/vllm",
+      "source_path": "vllm/ (ten-file local XPU patch)",
+      "source_commit": "c427d05c39366c0dad282b195642c8a307a242e9",
+      "license": "Apache-2.0",
+      "local_modifications": "Local XPU integration patch; see port-manifest.json"
+    },
+    {
+      "path": "configs/qwen4-vllm-xpu/xpu-rotary-check.py",
+      "sha256": "feeb70dfcec518b5683c5b2f47d5f0ad7f450f872214a18c7755de1c7dc97caa",
+      "classification": "original",
+      "source_repository": "owner-controlled AI Scripts working tree",
+      "source_path": "qwen4/xpu-rotary-check.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Portable copy of owner-authorized local integration"
+    },
+    {
+      "path": "benchmarks/run_decode_depth.py",
+      "sha256": "12fd4375487f35540e3ac4e17b964ffe1f8f5ab6e035939249ae3f5d059fca18",
+      "classification": "adapted",
+      "source_repository": "owner-lab",
+      "source_path": "vllm-depth-bench.py and qwen3.8/exl3-xpu-mtp3-fp8kv/benchmark-depth-qwen38.sh",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Standard-library portable port; actual token calibration, raw trial evidence, explicit cache declarations, output/context budgets and error handling; uncommitted owner-authorized work 2026-12-04"
+    },
+    {
+      "path": "benchmarks/suites/openai-decode-depth-v1.json",
+      "sha256": "84a3ad4c521e931b489e9450d362e749b848d85ac3760a74651e42714511b9ab",
+      "classification": "original",
+      "source_repository": "owner-lab",
+      "source_path": "new owner-authorized depth suite",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "New versioned workload definition; preserves existing six-cell v1; uncommitted owner-authorized work 2026-12-04"
+    },
+    {
+      "path": "benchmarks/tests/test_decode_depth.py",
+      "sha256": "493e1dc73fcbecbe96297f77921015f309404b2af2f6e40b4ef5c8584e520b59",
+      "classification": "original",
+      "source_repository": "owner-lab",
+      "source_path": "new owner-authorized depth test controls",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Offline tokenizer, stream accounting, failure, skip and output-identity controls; uncommitted owner-authorized work 2026-12-04"
+    }
   ]
 }

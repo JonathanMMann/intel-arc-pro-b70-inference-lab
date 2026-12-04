@@ -1,0 +1,9 @@
+/workspace/vllm/vllm/__init__.py:7: RuntimeWarning: Failed to read commit hash:
+No module named 'vllm._version'
+  from .version import __version__, __version_tuple__  # isort:skip
+{"vllm": "0.34.0+xpu", "torch": "2.15.0+xpu", "devices": ["Intel(R) Arc(TM) Pro B70 Graphics"], "requested_architecture": "Qwen4MoeForConditionalGeneration", "registered_qwen4_architectures": ["Qwen4ExpForCausalLM", "Qwen4ExpForConditionalGeneration", "Qwen4ExpMTP", "Qwen4MoeForConditionalGeneration"]}
+Architecture import passed. Weight loading, kernels and correctness still require validation.
+qwen4-xpu-experiment
+1c2b08f0da19f4cff97be4e407fd2a8f5409a7b1e187785625d3686c35d61d33
+Waiting for Qwen4 at http://127.0.0.1:8094/v1/models
+Ready: http://127.0.0.1:8094/v1/models

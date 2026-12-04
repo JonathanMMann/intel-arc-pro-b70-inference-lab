@@ -15,5 +15,7 @@ Catalog of model/checkpoint families for which owner evidence contains an execut
 | CySpiegel/Qwen3.8-27B-Int4-AutoRound | Intel Arc Pro B70 32 GB | vLLM XPU INC/AutoRound control | MTP off deterministic target-only gate | correctness control failed |
 | Qwen/Qwen3.8-27B-FP8 | Intel Arc Pro B70 32 GB | vLLM XPU official FP8 capacity control | 4K and 8K startup attempts; no completion request | not measured insufficient vram for kv |
 | PrismML Ternary-Bonsai-2-27B-PQ2_0 | Intel Arc Pro B70 32 GB; NVIDIA GeForce RTX 3080 10 GiB control (historical runtime reported 9,874 MiB usable) | experimental out-of-tree vLLM XPU; Prism llama.cpp CUDA reference control | packed PQ2_0<br>native PQ2 linear<br>FWHT<br>cyclic GDN<br>eager one-stream guarded server<br>llama-bench CUDA control | measured experimental |
+| Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency | Intel Arc Pro B70 32 GB | vLLM XPU pinned 0.34.0 distribution + c427d05c source + local XPU patch | MTP0/MTP2<br>graphs<br>131072 configured context<br>BF16 KV; disk PLE; 2048 token budget; four slots | measured experimental |
+| Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE | Intel Arc Pro B70 32 GB | vLLM XPU pinned 0.34.0 distribution + c427d05c source + local XPU patch | MTP0/MTP2<br>graphs<br>65536 configured context<br>BF16 KV; disk PLE; 2048 token budget; four slots | measured experimental |
 
 Canonical source: [`data/models.json`](../../data/models.json).

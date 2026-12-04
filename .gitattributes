@@ -1,0 +1,2 @@
+# Unified-diff context lines intentionally contain a leading space.
+configs/qwen4-vllm-xpu/xpu-port.patch -whitespace

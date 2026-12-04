@@ -1,0 +1,34 @@
+[
+  {
+    "requested_depth": 32768,
+    "raw_prompt_tokens": 32687,
+    "prompt_sha256": "367e395f2ce3c5f9b516898d424912573c759979cb727c793e322a6b5e26312d",
+    "elapsed_s": 26.891200445592403,
+    "usage": {
+      "prompt_tokens": 32710,
+      "total_tokens": 32720,
+      "completion_tokens": 10,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "content": "ZXQ-734918",
+    "passed": true
+  },
+  {
+    "requested_depth": 120000,
+    "raw_prompt_tokens": 119919,
+    "prompt_sha256": "2f9b22a52e0400da8571af30239e2c7d83f32cfd31bb8cfcfe8b58a2bcbebcaa",
+    "elapsed_s": 100.40028719138354,
+    "usage": {
+      "prompt_tokens": 119942,
+      "total_tokens": 119952,
+      "completion_tokens": 10,
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "content": "ZXQ-734918",
+    "passed": true
+  }
+]

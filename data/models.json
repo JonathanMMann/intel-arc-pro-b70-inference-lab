@@ -101,6 +101,50 @@
       "configurations": ["packed PQ2_0", "native PQ2 linear", "FWHT", "cyclic GDN", "eager one-stream guarded server", "llama-bench CUDA control"],
       "evidence": ["research/bonsai2-vllm-xpu/", "artifacts/rtx3080-benchmarks/"],
       "status": "measured_experimental"
+    },
+    {
+      "id": "qwen4-35b-lowlatency",
+      "name": "Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency",
+      "revision": "197e3a855bda4aa9eee13d2bd52ae5c3c3978297",
+      "hardware": [
+        "Intel Arc Pro B70 32 GB"
+      ],
+      "backends": [
+        "vLLM XPU pinned 0.34.0 distribution + c427d05c source + local XPU patch"
+      ],
+      "configurations": [
+        "MTP0/MTP2",
+        "graphs",
+        "131072 configured context",
+        "BF16 KV; disk PLE; 2048 token budget; four slots"
+      ],
+      "evidence": [
+        "configs/qwen4-vllm-xpu/README.md",
+        "artifacts/b70-benchmarks/qwen4-20261204/README.md"
+      ],
+      "status": "measured_experimental"
+    },
+    {
+      "id": "qwen4-35b-reference",
+      "name": "Tech2wild/Qwen4-35B-A3B-W4A16-FP8PLE",
+      "revision": "ee8dacf40c7a45f43a4ede1843499e99cbfb09b1",
+      "hardware": [
+        "Intel Arc Pro B70 32 GB"
+      ],
+      "backends": [
+        "vLLM XPU pinned 0.34.0 distribution + c427d05c source + local XPU patch"
+      ],
+      "configurations": [
+        "MTP0/MTP2",
+        "graphs",
+        "65536 configured context",
+        "BF16 KV; disk PLE; 2048 token budget; four slots"
+      ],
+      "evidence": [
+        "configs/qwen4-vllm-xpu/README.md",
+        "artifacts/b70-benchmarks/qwen4-20261204/README.md"
+      ],
+      "status": "measured_experimental"
     }
   ]
 }
