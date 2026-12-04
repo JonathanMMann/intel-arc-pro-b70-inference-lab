@@ -217,6 +217,10 @@ def validate_safety() -> None:
         r"BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY"
     )
     private_path = re.compile(r"/(?:home|Users)/[^/\s]+/")
+    private_narrative = re.compile(
+        r"\b(?:collected|gathered) from (?:the )?(?:stopped |saved |local )+container\b|"
+        r'"(?:inspection_method|inspected_at)"\s*:', re.IGNORECASE,
+    )
     forbidden_suffixes = {".so", ".o", ".pyc", ".dll", ".bin", ".gguf", ".safetensors"}
     for path in ROOT.rglob("*"):
         if not path.is_file() or ".git" in path.parts:
@@ -234,6 +238,8 @@ def validate_safety() -> None:
             error(f"possible credential: {relative}")
         if private_path.search(text):
             error(f"private path: {relative}")
+        if private_narrative.search(text):
+            error(f"operational collection details: {relative}")
 
 
 def validate_provenance_hashes() -> None:

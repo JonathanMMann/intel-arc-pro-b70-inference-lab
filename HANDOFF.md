@@ -1,13 +1,9 @@
-# Publication handoff
+# Project status
 
-The baseline history is preserved and the public tree has been reconciled against owner articles, raw artifacts, the accepted Bonsai checkout, and its Git history. Canonical records, generated tables, the runnable Bonsai package layout, hardened Qwen launchers, file-level provenance, and offline publication checks are present.
+The repository contains reproducible B70 configurations, canonical benchmark records, generated tables, experimental Bonsai kernels and reviewed evidence.
 
-Publication is not yet authorized by the gates: the final accepted Bonsai real-vLLM Paris oracle and guarded runtime requests have not been rerun in this review because the production `lsv` service currently owns the B70. That service must not be stopped implicitly. Historical accepted-checkout evidence remains labeled historical rather than freshly verified.
+The EXL3 configuration and Qwen4 experiment are documented separately. Historical measurements retain their original configurations and limitations. The Bonsai real-vLLM oracle has not been freshly rerun; retained historical results are not presented as new validation.
 
-The RTX 3080 is identified as a physical 10 GiB card. A fresh separate control request observed a negotiated Gen3 x1 link, but no historical under-load PCIe capture exists for the retained September benchmark. RTX records therefore remain reference/control-only and `comparison_eligible: false`.
+RTX 3080 records remain reference controls with `comparison_eligible: false` because the historical PCIe link state is unknown.
 
-The publication candidate passed a clean-clone/new-owner offline review. After the B70 runtime gate, update the retained result, regenerate/check tables, amend the final commit, repeat the clean-clone check, and only then create and push the public GitHub repository.
-
-The configured local Git author is present, but the publication transport is not authenticated: GitHub SSH returned `Permission denied (publickey)`, the configured credential helper returned no GitHub credential, `gh` is not installed, and no authenticated browser surface is available. Publishing requires the owner to establish a GitHub session or credential; no secret should be committed or pasted into repository files.
-
-The requirement-by-requirement state is maintained in [`docs/publication-audit.md`](docs/publication-audit.md).
+See [research status](docs/research-status.md), [validation results](docs/validation-report.md) and [publication audit](docs/publication-audit.md).

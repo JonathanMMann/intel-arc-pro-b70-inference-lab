@@ -16,7 +16,7 @@ Experimental one-card source port; [portable recipe](../../../configs/qwen4-vllm
 - `decode-profile-summary.json`: short MTP2 broader-INT4 workload; approximately 53% generic GEMM, 22% INT4 MoE, 2.7% sparse attention kernel time. Full local trace is not included; this is not a long-prefill profile.
 - `port-manifest.json`, official config copies, weight verification receipts, and isolated kernel/rotary check logs record source/artifact/correctness evidence. Final patch reproduces all ten changed Python files with zero fuzz. One post-run change shortened only the Engram validator error message; measured launch hashes preserve the earlier spelling.
 
-Only private paths in retained text copies are replaced with `$AI_SCRIPTS`, `$REPO` or `$HOME`; numerical measurements, request outputs and source hashes are unchanged. Original local files remain under ignored `benchmarks/runs/` and the owner checkout. No model weights, environment dumps, binary caches or container layers are included. Artifact SHA-256 values are in the parent manifest.
+Only private paths in retained text copies are replaced with `$AI_SCRIPTS`, `$REPO` or `$HOME`; numerical measurements, request outputs and source hashes are unchanged. No model weights, environment dumps, binary caches or container layers are included. Artifact SHA-256 values are in the parent manifest.
 
 ## Matched historical-harness comparison
 

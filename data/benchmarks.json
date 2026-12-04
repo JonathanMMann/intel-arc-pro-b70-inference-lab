@@ -1201,7 +1201,7 @@
           "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
           "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
         ],
-        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 90.448522 tok/s; median E2E 3.084071 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
     },
@@ -1259,7 +1259,7 @@
           "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
           "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
         ],
-        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 107.646037 tok/s; median E2E 7.593070 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
     },
@@ -1317,7 +1317,7 @@
           "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
           "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
         ],
-        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 94.549301 tok/s; median E2E 27.059822 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
     },
@@ -1375,7 +1375,7 @@
           "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
           "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
         ],
-        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 89.260302 tok/s; median E2E 55.411370 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
     },
@@ -1433,7 +1433,7 @@
           "artifacts/b70-benchmarks/qwen4-depth-20261204/20261204T133028468457Z_qwen4-lowlatency-128k-mtp2-depth.metadata.json",
           "artifacts/b70-benchmarks/qwen4-depth-20261204/launch.json"
         ],
-        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained. Original dense service restored with same container/image identity and successful generation.",
+        "verification": "Fresh physical-B70 owner measurement; streamed server usage, exact synthetic requests, content event timings and all raw responses retained.",
         "notes": "Experimental source port; no broad quality or concurrency conclusion. Engine prefix cache explicitly disabled; OS/disk-page-cache warmth not reset. New decode is (N-1)/(last-first content event); speculative chunking limits precision. Median legacy decode 119.890053 tok/s; median E2E 108.303872 s. Prompt family/output length differ from prior six-cell and historical depth reports; not a matched speedup claim."
       }
     },
@@ -1450,7 +1450,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 512; one repetition, no warmup; original label cold", "prompt_tokens": 479, "completion_tokens": 128, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 1388.1, "decode_tps": 60.2, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 2.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 2.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-depth-p8192-20261017",
@@ -1465,7 +1465,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 8192; one repetition, no warmup; original label cold", "prompt_tokens": 7319, "completion_tokens": 128, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 2259.5, "decode_tps": 57.4, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 5.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 5.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-depth-p32768-20261017",
@@ -1480,7 +1480,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 32768; one repetition, no warmup; original label cold", "prompt_tokens": 29214, "completion_tokens": 128, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 1973.9, "decode_tps": 47.7, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 17.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 17.5 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-depth-p65536-20261017",
@@ -1495,7 +1495,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 65536; one repetition, no warmup; original label cold", "prompt_tokens": 58278, "completion_tokens": 128, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 1646.8, "decode_tps": 48.1, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 38.0 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 38.0 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-depth-p131072-20261017",
@@ -1510,7 +1510,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 131072; one repetition, no warmup; original label cold", "prompt_tokens": 116867, "completion_tokens": 126, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 1365.3, "decode_tps": 46.9, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 88.3 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 88.3 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-depth-p262144-20261017",
@@ -1525,7 +1525,7 @@
       "configuration": {"context_tokens": 262144, "kv_format": "FP8", "batch_size": 4096, "ubatch_size": null, "mtp": "MTP3; XPU graphs; aligned state cache", "concurrency": 1, "prefix_cache": true, "raw_command": null},
       "workload": {"scenario": "Historical synthetic depth sweep; requested depth 262144; one repetition, no warmup; original label cold", "prompt_tokens": 234031, "completion_tokens": 126, "warm_state": "not_recorded"},
       "metrics": {"prefill_tps": 940.2, "decode_tps": 31.6, "aggregate_decode_tps": null, "ttft_seconds": null, "vram_bytes": null},
-      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not current saved 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 252.9 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
+      "provenance": {"evidence": ["artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-20261017.csv", "artifacts/b70-benchmarks/qwen38-exl3-current-20261204/depth-profile-20261017.json"], "verification": "Historical owner measurement; reviewed raw receipt and captured profile imported on December 4 without a new GPU run.", "notes": "Captured profile GPU reservation 0.94, not the documented EXL3 profile's 0.93. Engine prefix cache enabled; original cold label does not verify cold engine state. Older harness retokenizes output and uses its original decode metric. Wall time 252.9 s; direct TTFT unavailable. Configured limit is not exact tested prompt depth. Different prompts/accounting from Qwen4 depth suite; no matched speedup claim."}
     },
     {
       "id": "b70-qwen38-exl3-prefix-cold-20261016",

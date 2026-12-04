@@ -33,7 +33,7 @@
         "EXL3 XPU"
       ],
       "configurations": [
-        "Current saved daily driver: EXL3 4 bpw, MTP3, FP8 KV, prefix cache enabled",
+        "EXL3 profile: EXL3 4 bpw, MTP3, FP8 KV, prefix cache enabled",
         "262144 configured context; historical generation at 234031 actual prompt tokens",
         "16 sequence slots / 4096 batched tokens; current GPU reservation 0.93",
         "Historical October profile 0.94; standard, depth and prefix-reuse suites"

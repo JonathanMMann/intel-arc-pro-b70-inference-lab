@@ -13,9 +13,9 @@ Related owner articles:
 
 ## My Favorite Configuration
 
-**My current daily driver is Qwen3.8-27B EXL3 4.00 bpw on one Intel Arc Pro B70 32 GB**, using the EXL3-XPU vLLM plugin, **MTP3, FP8 KV and a 262,144-token configured context window**. Prefix caching is enabled. The saved container settings were inspected on December 4 without starting it; a separate Qwen4 experiment may temporarily occupy the GPU.
+**My current daily driver is Qwen3.8-27B EXL3 4.00 bpw on one Intel Arc Pro B70 32 GB**, using the EXL3-XPU vLLM plugin, **MTP3, FP8 KV and a 262,144-token configured context window**. Prefix caching is enabled.
 
-| Setting | Current saved configuration |
+| Setting | Configuration |
 |---|---|
 | GPU | Intel Arc Pro B70 32 GB |
 | Model / revision | `turboderp/Qwen3.8-27B-exl3` / `113cf7ab958054860e43fb7f3063b1af19171095` |
@@ -29,7 +29,7 @@ Related owner articles:
 | Memory reservation | **0.93**, explicitly overriding the image recipe's 0.965 default |
 | Prefill | EXL3 INT8 prefill linears and oneDNN attention enabled |
 | Inputs / parsing | Image/video enabled; `qwen3_coder` tool parser and `qwen3` reasoning parser |
-| API model ID | `qwen3.8-27b-exl3`; saved direct backend port 8080 |
+| API model ID | `qwen3.8-27b-exl3`; example backend port 8080 |
 
 The [EXL3 recipe and settings](configs/qwen38-exl3-xpu/README.md) document this setup. Sixteen configured slots are capacity, not a guarantee that sixteen maximum-length requests fit simultaneously. Benchmarks remain experimental evidence rather than model-wide correctness certification.
 
@@ -43,7 +43,7 @@ Existing owner measurements, with separate workloads and dates:
 | Long-context generation, October 17 | **31.6 tok/s** at **234,031 prompt tokens** | Historical synthetic depth sweep; 126 reported output tokens, one measurement at this depth |
 | Prefix reuse, October 16 | **8.225 s → 1.591 s TTFT** | 17,429-token shared context; five repetitions per scenario |
 
-[Full evidence and limitations](artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md) retain the date and accounting of each run. The EXL3 engine had prefix caching enabled: a request's `cache_prompt:false` does not disable vLLM caching, so the throughput/depth results are not certified cache-free. The October profile recorded a 0.94 reservation; the saved current container and December control used 0.93. None of these were rerun for this page update.
+[Full evidence and limitations](artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md) retain the date and accounting of each run. The EXL3 engine had prefix caching enabled: a request's `cache_prompt:false` does not disable vLLM caching, so the throughput/depth results are not certified cache-free. The October profile recorded a 0.94 reservation; the EXL3 profile and December control use 0.93. These are existing measurements, rather than a new performance run.
 
 ## Historical GPTQ configuration
 

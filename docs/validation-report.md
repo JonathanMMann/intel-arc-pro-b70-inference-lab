@@ -2,11 +2,11 @@
 
 ## December 4 setup and serving update
 
-The current EXL3 recipe was collected with read-only inspection of its stopped container and retained logs. No EXL3 GPU benchmark was rerun. The imported October depth/prefix-cache receipts retain their dates, actual prompt counts, cache-state limitations and 0.94 reservation; the current saved container uses 0.93.
+The EXL3 recipe documents configuration settings separately from performance results. The imported October depth/prefix-cache receipts retain their dates, actual prompt counts, cache-state limitations and 0.94 reservation; the EXL3 profile uses 0.93.
 
-Qwen4 was restarted with prefix caching enabled on port 8000 after the owner stopped their other benchmark. Two repeated 4,173-token prompts returned the expected result and increased the engine's prefix-hit counter by 3,264 tokens. [Functional receipt](../artifacts/b70-benchmarks/qwen4-serving-20261204/README.md). Earlier full benchmark results remain cache-off measurements.
+The Qwen4 functional check used prefix caching enabled. Two repeated 4,173-token prompts returned the expected result and increased the engine's prefix-hit counter by 3,264 tokens. [Functional receipt](../artifacts/b70-benchmarks/qwen4-serving-20261204/README.md). Earlier full benchmark results remain cache-off measurements.
 
-Offline checks cover the publication export, generated tables, eight depth-runner unit checks, checksums, provenance and private-information scanning. The local menu launcher is syntax-checked and its Qwen4 argument routing is checked with a mock executable, without starting a service. Qwen4 defaults to its own container and port 8000; the saved EXL3 container remains stopped and preserved.
+Offline checks cover the publication export, generated tables, eight depth-runner unit checks, checksums, provenance and private-information scanning. The local menu launcher is syntax-checked and its Qwen4 argument routing is checked with a mock executable, without starting a service. Qwen4 uses port 8000 in the documented serving defaults.
 
 ## Historical October 29 validation
 
@@ -49,15 +49,13 @@ python -m pytest -ra \
 
 Result: **17 passed in 1.75 seconds** on the physical Intel Arc Pro B70. This covers the packed PQ2 shapes, row mapping, accepted FWHT paths, and native cyclic-GDN primitives. The build emitted only the documented compiler-compatibility and deprecated-SYCL-accessor warnings. The first bootstrap attempt used the shell's default GCC and correctly failed on `-fsycl`; the public launcher was then fixed to initialize oneAPI and select `icpx`, after which the unchanged source built and all tests passed.
 
-The active `lsv` service remained running throughout these small-tensor tests.
-
 ## Web view
 
 A temporary loopback server returned HTTP 200 for `web/`, `data/benchmarks.json`, and `web/assets/app.js`. The JSON parsed successfully and Node syntax checking passed. The page reads canonical benchmark JSON directly.
 
 ## Pending real-runtime gate
 
-The full 6.83 GiB Bonsai real-vLLM load and deterministic 16-token Paris oracle cannot coexist with the active B70 `lsv` allocation. It remains pending explicit authority for a stop-test-restart interruption. Historical accepted-checkout token IDs and text remain retained but are not mislabeled as freshly rerun.
+The full 6.83 GiB Bonsai real-vLLM load and deterministic 16-token Paris oracle have not been freshly rerun. Historical accepted-checkout token IDs and text remain retained but are not mislabeled as freshly rerun.
 
 ## Clean-clone/new-owner review
 
