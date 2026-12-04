@@ -1,6 +1,6 @@
 # Historical Qwen3.8-27B GPTQ vLLM XPU configuration
 
-These GPTQ MTP4 launchers preserve the earlier setup. The owner's current daily driver uses the separate [EXL3-XPU MTP3 recipe](../qwen38-exl3-xpu/README.md), FP8 KV and a 262,144-token configured context.
+These GPTQ MTP4 launchers preserve the earlier setup. My current daily driver uses the separate [EXL3-XPU MTP3 recipe](../qwen38-exl3-xpu/README.md), FP8 KV and a 262,144-token configured context.
 
 Both launchers pin the base container, model revision, patch hashes, GPTQ target, FP8 KV, 131,072-token configured context, MTP4, XPU graphs, and one B70. They patch only the disposable container filesystem at startup.
 

@@ -3,7 +3,7 @@
 | Area | Status |
 |---|---|
 | Current Qwen3.8 EXL3 daily driver | pinned 4 bpw/MTP3/FP8 KV/262144-context recipe and existing benchmarks documented; no new EXL3 GPU run |
-| Historical Qwen3.8 GPTQ MTP4 | owner measurements and pinned launchers retained separately from current EXL3 |
+| Historical Qwen3.8 GPTQ MTP4 | my measurements and pinned launchers retained separately from current EXL3 |
 | Qwen4 experimental XPU port | both quantizations completed standard suites; broader INT4 depth sweep completed through 120000 actual prompt tokens; serving now defaults to prefix cache enabled on port 8000 with a direct hit-counter check |
 | Bonsai packed PQ2_0 implementation | accepted checkout `a80bafe1…` imported in runnable package layout; packed 34-byte records preserved |
 | Bonsai native correctness | 17 native PQ2/row-map/FWHT/GDN tests passed on the physical B70 in a fresh process after building the extension in a writable temporary copy |

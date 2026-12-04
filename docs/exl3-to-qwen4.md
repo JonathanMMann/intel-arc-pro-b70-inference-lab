@@ -1,6 +1,6 @@
 # EXL3 configuration compared with Qwen4
 
-See the EXL3 [full profile](../configs/qwen38-exl3-xpu/profile.json) and [owner evidence](../artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md). The Qwen4 column describes the current broader-INT4 serving preset; earlier Qwen4 throughput and depth runs had prefix caching disabled.
+See the EXL3 [full profile](../configs/qwen38-exl3-xpu/profile.json) and [my evidence](../artifacts/b70-benchmarks/qwen38-exl3-current-20261204/README.md). The Qwen4 column describes the current broader-INT4 serving preset; earlier Qwen4 throughput and depth runs had prefix caching disabled.
 
 | Item | EXL3 profile | Current Qwen4 preset | Follow-up |
 |---|---|---|---|

@@ -12,4 +12,4 @@ A kernel contribution must provide:
 - profiling showing which full-runtime cost changed; and
 - an entry in the negative-results ledger if the candidate is rejected.
 
-Do not weaken tolerances or bypass the real-runtime gate to promote a candidate. If hardware is unavailable, mark the result blocked and retain the source evidence needed for another B70 owner to rerun it.
+Do not weaken tolerances or bypass the real-runtime gate to promote a candidate. If hardware is unavailable, mark the result blocked and retain the source evidence needed for another B70 user to rerun it.

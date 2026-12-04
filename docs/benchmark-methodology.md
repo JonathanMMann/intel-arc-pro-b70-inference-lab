@@ -2,7 +2,7 @@
 
 ## Evidence classes
 
-Every canonical record has one of four classes: `owner_measurement`, `external_community`, `reference_control`, or `estimate`. Estimates are never rendered as measured results. RTX 3080 Bonsai runs are reference controls only. Experimental Bonsai measurements are not comparable with the daily-driver Qwen configuration.
+I label my runs `owner_measurement`. The other canonical evidence classes are `external_community`, `reference_control`, and `estimate`. Estimates are never rendered as measured results. RTX 3080 Bonsai runs are reference controls only. Experimental Bonsai measurements are not comparable with the daily-driver Qwen configuration.
 
 ## Timing rules
 
@@ -23,7 +23,7 @@ The canonical schema supports GPU/VRAM, negotiated PCIe generation/width, CPU/RA
 
 ## Acceptance gates
 
-An optimization must pass deterministic correctness, a relevant microbenchmark, and a real-runtime test. Bonsai changes additionally must preserve packed weights and the Paris oracle. A throughput claim requires raw output or an authoritative owner article with enough configuration detail to interpret the result.
+An optimization must pass deterministic correctness, a relevant microbenchmark, and a real-runtime test. Bonsai changes additionally must preserve packed weights and the Paris oracle. A throughput claim requires raw output or one of my articles with enough configuration detail to interpret the result.
 
 
 ## Depth throughput

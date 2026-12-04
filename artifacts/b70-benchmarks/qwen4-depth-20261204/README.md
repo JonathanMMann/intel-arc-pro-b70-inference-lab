@@ -1,6 +1,6 @@
 # Qwen4 decode at depth on one B70, 2026-12-04
 
-Fresh owner measurement: **15/15 measured trials successful**, plus 5 warmups. Driver benchmark exit: 0; arithmetic control passed.
+My depth run: **15/15 measured trials successful**, plus 5 warmups. Driver benchmark exit: 0; arithmetic control passed.
 
 The selected broader-INT4 preset was unchanged: Twu31/Qwen4-35B-A3B-INT4-W4A16-LowLatency at revision `197e3a855bda4aa9eee13d2bd52ae5c3c3978297`, MTP2, XPU graphs, BF16 activations/KV, disk-backed FP8 PLE, configured context 131072, four scheduler slots, 2048 batched tokens, utilization 0.92. Prefix caching was explicitly disabled in the recorded launch arguments. This sweep used one active request.
 

@@ -1,6 +1,6 @@
 # Bonsai 2 experiment and negative-results ledger
 
-This ledger prevents failed ideas from being rediscovered as undocumented folklore. It includes the tiling and scale-once families explicitly and is distilled from the accepted checkout's commit history and the full chronological measurements in [`BENCHMARKS.md`](BENCHMARKS.md). “Unknown” means that gate was not run; it is not a pass. All commit identifiers below are full object IDs from the owner checkout. Removed candidates are described by their retained commits and measurements; their source is intentionally not reconstructed.
+This ledger prevents failed ideas from being rediscovered as undocumented folklore. It includes the tiling and scale-once families explicitly and is distilled from the accepted checkout's commit history and the full chronological measurements in [`BENCHMARKS.md`](BENCHMARKS.md). “Unknown” means that gate was not run; it is not a pass. All commit identifiers below are full object IDs from my Bonsai implementation history. Removed candidates are described by their retained commits and measurements; their source is intentionally not reconstructed.
 
 | Date / commit | Hypothesis and path | Correctness result | Microbenchmark result | Real-vLLM result | Outcome and rejection reason |
 |---|---|---|---|---|---|

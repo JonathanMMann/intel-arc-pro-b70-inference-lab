@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0.0",
-  "scope_note": "Catalog of model/checkpoint families for which owner evidence contains an executed benchmark, correctness control, capacity attempt, or experimental kernel run. A catalog entry is not itself a performance claim.",
+  "scope_note": "Models and checkpoint families I have benchmarked, tested for correctness, checked for capacity, or used in experimental kernel work. A catalog entry is not itself a performance claim.",
   "models": [
     {
       "id": "qwen38-sergiio-gptq-int4-mtp-bf16",
