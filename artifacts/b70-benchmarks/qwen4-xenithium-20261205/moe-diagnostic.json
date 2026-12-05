@@ -1,0 +1,138 @@
+{
+  "status": "diagnostic complete; original gate remains failed; no tolerance or production code changes",
+  "scope": {
+    "small_rotated_rows": [
+      37
+    ],
+    "qwen4_dimension_rows": [
+      1,
+      37,
+      300
+    ],
+    "total_rows": 375,
+    "gpu_cards": 1,
+    "seed_preserved": true,
+    "production_kernels_unchanged": true,
+    "original_assertions_unchanged": true
+  },
+  "original_assertion_failure_count": 4,
+  "routing": {
+    "rows_with_ordered_expert_id_changes": 0,
+    "rows_with_selected_expert_set_changes": 0,
+    "rows_with_weight_drift_over_1e_minus_5": 1,
+    "weight_drift": {
+      "case": "Qwen4 dimensions M300",
+      "row": 39,
+      "expert": 66,
+      "decode_raw_logit": 2.14843822,
+      "prefill_raw_logit": 2.14843726,
+      "bf16_midpoint": 2.1484375,
+      "decode_bf16_logit": 2.15625,
+      "prefill_bf16_logit": 2.140625,
+      "decode_weight": 0.0782016814,
+      "prefill_weight": 0.0770827308,
+      "max_absolute_weight_drift": 0.00111895055,
+      "top8_top9_bf16_gap": 0.0703125,
+      "interpretation": "Observed tiny FP32 logit difference crosses a BF16 rounding midpoint; same experts/order but different rounded logit and softmax weights. No selection-boundary tie at this failing row."
+    },
+    "stable_selection_ties": [
+      "Qwen4 M1 row0 has BF16 top8/top9 tie, but identical selected experts and weights",
+      "Qwen4 M300 row205 has BF16 top8/top9 tie, but identical selected experts and weights"
+    ]
+  },
+  "output_gate": {
+    "normalized_error_limit": 0.0078125,
+    "different_bf16_element_fraction_limit": 0.01,
+    "count_clause_means": "Any unequal BF16 element is counted, even when its error is within the magnitude bound. The assertion aggregates across the whole M-row case, not independently per row.",
+    "cases": [
+      {
+        "case": "small rotated M37",
+        "maximum_normalized_error": 0.0108420903,
+        "different_bf16_elements": 59,
+        "elements": 18944,
+        "routing_equal": true,
+        "worst_row": 6,
+        "worst_column": 122,
+        "decode_output": 0.625,
+        "prefill_output": 0.61328125,
+        "bf16_steps": 3,
+        "failure_clause": "magnitude"
+      },
+      {
+        "case": "Qwen4 M1",
+        "maximum_normalized_error": 0.00595238095,
+        "different_bf16_elements": 42,
+        "elements": 2048,
+        "routing_equal": true,
+        "failure_clause": "count (2.051 percent; magnitude passes)"
+      },
+      {
+        "case": "Qwen4 M37",
+        "maximum_normalized_error_rounded_by_original_log": 0.00735,
+        "different_bf16_elements": 7,
+        "elements": 75776,
+        "routing_equal": true,
+        "failure_clause": null
+      },
+      {
+        "case": "Qwen4 M300",
+        "maximum_normalized_error": 0.0103268129,
+        "different_bf16_elements": 1501,
+        "elements": 614400,
+        "worst_row": 282,
+        "worst_column": 82,
+        "worst_row_routing_equal": true,
+        "decode_output": -5.46875,
+        "prefill_output": -5.53125,
+        "bf16_steps": 2,
+        "failure_clause": "magnitude (whole-case count passes)"
+      }
+    ]
+  },
+  "interpretation": [
+    "Routing weight assertion explained by an observed BF16 midpoint crossing, with raw FP32 difference below 1e-6 for expert66. Source has different router reduction schedules (decode split-K16 versus prefill split-K1 for the Qwen4 synthetic shape), consistent with the observed roundoff.",
+    "Other output failures persist with identical router IDs and weights; the diagnostic localizes them beyond routing, but does not isolate gate_up, SwiGLU, down projection or final summation as the sole cause.",
+    "The synthetic test explicitly forces down_bf16=true; the Qwen38 model option defaults moe_down_bf16=false. The router rounding mechanism still exists in the production path.",
+    "Deterministic same-path/fused/staged/reference-quantizer checks passed in this targeted test; this supports reproducible cross-path numerical non-equivalence, but does not certify model quality or justify removing the failed gate."
+  ],
+  "evidence": {
+    "summaries": [
+      {
+        "line": 39,
+        "text": "[DIAG-SUMMARY] small, moe_rows, rotated M=37 rows_with_ordered_id_changes=0 rows_with_selected_set_changes=0 rows_with_rank_weight_drift=0 rows_with_aligned_weight_drift=0 rows_exceeding_original_output_clauses=1"
+      },
+      {
+        "line": 97,
+        "text": "[DIAG-SUMMARY] qwen4 dims, moe_rows M=1 rows_with_ordered_id_changes=0 rows_with_selected_set_changes=0 rows_with_rank_weight_drift=0 rows_with_aligned_weight_drift=0 rows_exceeding_original_output_clauses=1"
+      },
+      {
+        "line": 107,
+        "text": "[DIAG-SUMMARY] qwen4 dims, moe_rows M=37 rows_with_ordered_id_changes=0 rows_with_selected_set_changes=0 rows_with_rank_weight_drift=0 rows_with_aligned_weight_drift=0 rows_exceeding_original_output_clauses=0"
+      },
+      {
+        "line": 541,
+        "text": "[DIAG-SUMMARY] qwen4 dims, moe_rows M=300 rows_with_ordered_id_changes=0 rows_with_selected_set_changes=0 rows_with_rank_weight_drift=1 rows_with_aligned_weight_drift=1 rows_exceeding_original_output_clauses=9"
+      }
+    ],
+    "assertion_failures": [
+      {
+        "line": 44,
+        "text": "[FAIL] small, moe_rows, rotated rows 37: out vs the decode path on 4-row slices worst 1.08e-02 of max(|ref|, rms), 59 / 18944 differ (0.311 %)"
+      },
+      {
+        "line": 101,
+        "text": "[FAIL] qwen4 dims, moe_rows rows 1: out vs the decode path on 4-row slices worst 5.95e-03 of max(|ref|, rms), 42 / 2048 differ (2.051 %)"
+      },
+      {
+        "line": 544,
+        "text": "[FAIL] qwen4 dims, moe_rows rows 300 (1 card): routing == the decode path's (ids exact, weights 1e-5)"
+      },
+      {
+        "line": 545,
+        "text": "[FAIL] qwen4 dims, moe_rows rows 300: out vs the decode path on 4-row slices worst 1.03e-02 of max(|ref|, rms), 1501 / 614400 differ (0.244 %)"
+      }
+    ],
+    "row39_logit_start_line": 118,
+    "row282_output_line": 525
+  }
+}

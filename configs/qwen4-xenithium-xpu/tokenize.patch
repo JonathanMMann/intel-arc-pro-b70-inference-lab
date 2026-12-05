@@ -1,0 +1,94 @@
+diff --git a/src/server/server.cpp b/src/server/server.cpp
+index c8df21c..22611a6 100644
+--- a/src/server/server.cpp
++++ b/src/server/server.cpp
+@@ -883,13 +883,32 @@ struct Server::Impl final : core::EventSink {
+       mark_dirty(c);
+       return;
+     }
+-    if (!cfg.api_key.empty() && p.rfind("/v1/", 0) == 0 && !authorized(req)) {
++    if (!cfg.api_key.empty() && (p.rfind("/v1/", 0) == 0 || p == "/tokenize") && !authorized(req)) {
+       static const std::string body401 = "{\"error\":\"Unauthorized\"}";
+       http::write_head(c->out, 401, "application/json", body401.size(), ka, cors());
+       c->out += body401;
+       mark_dirty(c);
+       return;
+     }
++    if (p == "/tokenize") {
++      if (!post) return send_error(c, {405, "Method Not Allowed", "MethodNotAllowed"}, ka);
++      Value body;
++      std::string err;
++      if (!json::parse(req.body, body, &err) || !body.is_object())
++        return send_error(c, {400, "request body must be a JSON object"}, ka);
++      Prepared prepared;
++      prepared.chat = body.get("messages") != nullptr;
++      prepared.body = req.body;
++      if (!prepare(prepared, true)) return send_error(c, prepared.err, ka);
++      Value result = Value::object(), tokens = Value::array();
++      for (int32_t t : prepared.prompt) tokens.push(Value::integer(t));
++      result.set("count", Value::integer(prepared.prompt.size()));
++      result.set("max_model_len", Value::integer(engine.model().max_model_len));
++      result.set("tokens", std::move(tokens));
++      std::string out;
++      json::write(result, out);
++      return send_json(c, 200, out, ka);
++    }
+     if (p == "/v1/chat/completions" || p == "/v1/completions") {
+       if (!post) return send_error(c, {405, "Method Not Allowed", "MethodNotAllowed"}, ka);
+       return start_generation(c, req, p == "/v1/chat/completions");
+@@ -1337,7 +1356,7 @@ struct Server::Impl final : core::EventSink {
+   // Everything about a request that needs neither the connection nor the loop's state: JSON parse,
+   // checks, chat template, tokenizer, grammar. Runs on a prepare thread, or
+   // inline with prepare_threads 0. False: p.err is the answer.
+-  bool prepare(Prepared& p) {
++  bool prepare(Prepared& p, bool count_only = false) {
+     const auto t_prep = std::chrono::steady_clock::now();
+     const bool chat = p.chat;
+     auto send_error = [&p](const ApiError& e) {
+@@ -1450,6 +1469,8 @@ struct Server::Impl final : core::EventSink {
+             if (url) (video ? video_urls : image_urls).push_back(url);
+           }
+         }
++      if (count_only && (!image_urls.empty() || !video_urls.empty()))
++        return send_error({400, "token counting supports text requests only", "BadRequestError", "messages"});
+       if ((!image_urls.empty() || !video_urls.empty()) && !cfg.media)
+         return send_error({400, std::string(image_urls.empty() ? "video" : "image") +
+                                     " input is off on this server: start it with --vision on (XEN_VISION=1) on a model with a vision tower",
+@@ -1608,6 +1629,7 @@ struct Server::Impl final : core::EventSink {
+       }
+     }
+     if (prompt.empty()) return send_error({400, "the prompt is empty", "BadRequestError", "prompt"});
++    if (count_only) return true;
+ 
+     core::SamplingParams& sp = p.sp;
+     std::vector<std::string>& stops = p.stops;
+diff --git a/tests/test_server.cpp b/tests/test_server.cpp
+index 02bb9d5..173be66 100644
+--- a/tests/test_server.cpp
++++ b/tests/test_server.cpp
+@@ -4075,6 +4075,25 @@ void test_server(const std::string &tokdir) {
+   {
+     const auto h = xenithium::http::request("GET", r.base + "/health", "", 10);
+     expect(h.status == 200, "server: /health 200");
++    {
++      const auto before = stub.stats().requests_finished;
++      int status = 0;
++      const auto raw = post(r.base + "/tokenize", R"({"model":"test-model","prompt":"hello"})", &status);
++      expect(status == 200 && raw.get("count") && raw.get("count")->num == tok.encode("hello").size() && raw.get_array("tokens"),
++             "server: /tokenize returns native raw token ids and count");
++      const std::string request = R"({"model":"test-model","messages":[{"role":"user","content":"hello"}],"chat_template_kwargs":{"enable_thinking":false},"max_tokens":1})";
++      const auto counted = post(r.base + "/tokenize", request, &status);
++      expect(status == 200 && counted.get("count") && counted.get("count")->num > 0 && stub.stats().requests_finished == before &&
++                 stub.stats().running == 0 && stub.stats().waiting == 0,
++             "server: /tokenize prepares chat without submitting generation");
++      const auto generated = post(r.base + "/v1/chat/completions", request, &status);
++      const auto *usage = generated.get_object("usage");
++      expect(status == 200 && usage && usage->get("prompt_tokens") && counted.get("count") &&
++                 usage->get("prompt_tokens")->num == counted.get("count")->num,
++             "server: /tokenize chat count equals generated prompt usage");
++      post(r.base + "/tokenize", R"({"model":"absent","prompt":"hello"})", &status);
++      expect(status == 404, "server: /tokenize rejects an unknown model");
++    }
+     json::Value m;
+     json::parse(xenithium::http::request("GET", r.base + "/v1/models", "", 10).body, m);
+     const json::Value *d = m.get_array("data");

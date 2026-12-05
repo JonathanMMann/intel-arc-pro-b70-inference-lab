@@ -37,13 +37,15 @@ def model_for(base: str, supplied: str | None, timeout: float) -> str:
     return str(models[0]["id"])
 
 
-def trial(base: str, model: str, cell: dict[str, Any], timeout: float) -> dict[str, Any]:
+def trial(base: str, model: str, cell: dict[str, Any], timeout: float, chat_template_kwargs: dict[str, Any] | None = None) -> dict[str, Any]:
     endpoint = str(cell.get("endpoint", "completions"))
     prompt_size, output_size = int(cell["prompt_tokens"]), int(cell["output_tokens"])
     prompt = ("benchmark " * prompt_size).strip()
     if endpoint == "chat":
         path = "/v1/chat/completions"
         payload: dict[str, Any] = {"model": model, "messages": [{"role": "user", "content": prompt}], "max_tokens": output_size}
+        if chat_template_kwargs is not None:
+            payload["chat_template_kwargs"] = chat_template_kwargs
     elif endpoint == "completions":
         path = "/v1/completions"
         payload = {"model": model, "prompt": prompt, "max_tokens": output_size}
@@ -111,7 +113,16 @@ def main() -> int:
     parser.add_argument("--repeats", type=int, default=3); parser.add_argument("--timeout", type=float, default=180)
     parser.add_argument("--backend", default="unknown"); parser.add_argument("--runtime", default="unknown")
     parser.add_argument("--command", default="unknown", help="Review for secrets/private paths before publication")
+    parser.add_argument("--chat-template-kwargs", help="Explicit JSON object for chat requests; omitted by default")
     args = parser.parse_args()
+    chat_kwargs = None
+    if args.chat_template_kwargs is not None:
+        try:
+            chat_kwargs = json.loads(args.chat_template_kwargs)
+        except json.JSONDecodeError as exc:
+            parser.error(f"invalid chat-template-kwargs JSON: {exc}")
+        if not isinstance(chat_kwargs, dict):
+            parser.error("chat-template-kwargs must be a JSON object")
     if args.repeats < 1: parser.error("--repeats must be at least 1")
     base, suite = args.url.rstrip("/"), json.loads(args.suite.read_text())
     cells = suite.get("cells", [])
@@ -120,11 +131,12 @@ def main() -> int:
     stamp = dt.datetime.now(dt.timezone.utc).strftime("%Y%m%dT%H%M%SZ"); run_id = f"{stamp}_{args.run_name}"
     args.out_dir.mkdir(parents=True, exist_ok=True); prefix = args.out_dir / run_id
     meta = {"schema_version": "openai-suite-run-v1", "run_id": run_id, "started_at": now(), "base_url": base, "model": model, "suite": str(args.suite), "suite_version": suite.get("version"), "backend": args.backend, "runtime": args.runtime, "server_command": args.command, "repeats": args.repeats, "cache_prompt": False, "hardware": hardware()}
+    meta["chat_template_kwargs"] = chat_kwargs
     records = []
     for cell in cells:
         for repeat in range(args.repeats):
             with concurrent.futures.ThreadPoolExecutor(max_workers=int(cell.get("concurrency", 1))) as pool:
-                for worker, future in enumerate([pool.submit(trial, base, model, cell, args.timeout) for _ in range(int(cell.get("concurrency", 1)))], 1):
+                for worker, future in enumerate([pool.submit(trial, base, model, cell, args.timeout, chat_kwargs) for _ in range(int(cell.get("concurrency", 1)))], 1):
                     row = future.result(); row.update({"run_id": run_id, "repeat": repeat+1, "worker": worker}); records.append(row)
     meta["finished_at"] = now()
     prefix.with_suffix(".metadata.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")

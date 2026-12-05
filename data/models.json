@@ -158,6 +158,7 @@
         "artifacts/b70-benchmarks/qwen4-20261204/README.md"
       ],
       "status": "measured_experimental"
-    }
+    },
+    {"id":"qwen4-xenithium-rtn-int4","name":"Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4)","revision":"849378c8db0d4537b7c6731738147378729d8920","hardware":["Intel Arc Pro B70 32 GB"],"backends":["Unofficial Xenithium Qwen4 fork ef30542 + native token-count endpoint; oneAPI2026.2 / NEO26.44"],"configurations":["RTN INT4 g128 experts; INT8 dense at load; INT8 PLE","DFlash2 up to7 verified proposals + prompt lookup4; confidence cut0","262144 configured context; INT8-key/INT4-value KV","NVMe PLE; prefix cache enabled1GiB;16 scheduler slots;4096 prefill chunks","Fixed draft depth (adaptive_depth=0); 239999-token prompt tested; 120K code-document throughput353.6tok/s"],"evidence":["configs/qwen4-xenithium-xpu/README.md","configs/qwen4-xenithium-xpu/profile.json","artifacts/b70-benchmarks/qwen4-xenithium-20261205/README.md"],"status":"measured_experimental"}
   ]
 }

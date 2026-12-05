@@ -1,0 +1,24 @@
+{
+  "audit": "Qwen4 multi-turn prompt and reasoning-control parity",
+  "execution": "CPU-only offline; no inference requests or service changes",
+  "scope": {
+    "matched_incident_cases": 2,
+    "backends": ["Xenithium High", "prior Qwen4 vLLM High"],
+    "reconstructed_requests": 116,
+    "synthetic_edge_cases": 10
+  },
+  "results": {
+    "all_reconstructed_payload_hashes_match_saved_requests": true,
+    "native_cpp_rendered_text_matches_official_python": "116/116",
+    "cpp_jinja_rendered_text_matches_official_python": "116/116",
+    "native_cpp_special_and_data_segments_match_official_python": "116/116",
+    "cpp_jinja_special_and_data_segments_match_official_python": "116/116",
+    "fresh_open_think_generation_prefix": "116/116",
+    "thinking_parser_enabled": "116/116",
+    "synthetic_cases_matching": "8/10",
+    "synthetic_differences": "Two conflicting dual-field reasoning precedence cases, absent from audited benchmark requests"
+  },
+  "finding": "No prompt-rendering or reasoning-field forwarding mismatch explains the audited failures. High requests retain High and preserve previous reasoning. A null previous reasoning value does not disable the next turn's thinking prompt.",
+  "interpretation": "The official encoder permits an empty reasoning block even with thinking enabled; returned null reasoning alone does not establish that thinking was disabled.",
+  "limits": "Offline source and segment parity; no live generation or official-tokenizer token-ID comparison. Numerical, quantization, speculative-decoding and cache correctness remain separate questions. Existing failed MoE numerical gates remain unresolved."
+}

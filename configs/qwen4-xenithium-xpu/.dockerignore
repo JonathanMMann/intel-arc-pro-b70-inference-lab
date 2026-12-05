@@ -1,0 +1,5 @@
+models/
+runs/
+*.log
+source/.git/
+source/build/

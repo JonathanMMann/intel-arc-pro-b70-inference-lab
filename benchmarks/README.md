@@ -21,6 +21,10 @@ This is adapted from my earlier benchmark harness: `benchmark-suite-openai.py` s
 
 Synthetic word counts are stable inputs, not tokenizer-verified prompt token counts. `requested_prompt_tokens` means the cell size; completion throughput is reported only when the server supplies streamed usage.
 
+Use `--chat-template-kwargs '{"enable_thinking":false}'` when the server needs
+an explicit request to disable thinking. The option applies only to chat cells
+and is recorded in run metadata. Omitting it preserves the historical requests.
+
 
 ## Decode at depth
 
@@ -91,4 +95,20 @@ Offline verification, requiring no GPU or live server:
 ```bash
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
   -s benchmarks/tests -p 'test_decode_depth.py' -v
+```
+
+## Public-code document throughput
+
+[`run_code_document_depth.py`](run_code_document_depth.py) measures a separate
+120K prompt with public source documents and a fixed code-writing task. It uses
+the pinned Xenithium checkout as its source corpus, requires native chat token
+counting at `/tokenize`, and retains exact requests, streams and source hashes.
+One warmup and three measured requests each generate 1,024 tokens with thinking
+off. The runner never executes or grades generated code. Prefix-cache state is
+declared with `--engine-prefix-cache`; actual cached-token usage is recorded.
+
+```bash
+python3 benchmarks/run_code_document_depth.py --url http://127.0.0.1:8000 \
+  --model qwen4-xenithium --source-dir /path/to/pinned-xenithium-checkout \
+  --out-dir benchmarks/runs/code-document-120k --engine-prefix-cache enabled
 ```

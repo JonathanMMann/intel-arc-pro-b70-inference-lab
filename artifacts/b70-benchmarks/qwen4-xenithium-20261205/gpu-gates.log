@@ -1,0 +1,1028 @@
+env-neo: driver /opt/neo-26.44.40734.8, loader system, oneAPI libs /opt/intel/oneapi/2026.2/lib
+Level Zero API 1.18, 1 device(s) after ZE_AFFINITY_MASK
+dev  name                               pci            VRAM GiB   EUs  clock MHz
+0    Intel(R) Arc(TM) Pro B70 Graphics  0000:03:00.0      31.25   256       2800
+card 0: pci id 0xe223: Arc Pro B70 (BMG-G31, by pci id): 32 Xe cores, 31.3 GiB, 608 GB/s, 2,800 MHz
+Test project /opt/xenithium/build
+      Start 32: l0
+ 1/10 Test #32: l0 ...............................   Passed    0.24 sec
+      Start 33: kernels
+ 2/10 Test #33: kernels ..........................   Passed   26.53 sec
+      Start 34: w4kn
+ 3/10 Test #34: w4kn .............................   Passed    1.92 sec
+      Start 35: head
+ 4/10 Test #35: head .............................   Passed    4.53 sec
+      Start 36: moe
+ 5/10 Test #36: moe ..............................***Failed   30.02 sec
+card 0: Arc Pro B70 (BMG-G31, by pci id): 32 Xe cores, 31.3 GiB, 608 GB/s, 2,800 MHz; Intel(R) Arc(TM) Pro B70 Graphics at 0000:03:00.0
+[PASS] route record, 512 experts, TP, rows 1 (shape 4): 10 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 3 (shape 4): 29 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 4 (shape 4): 39 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 7 (shape 8): 68 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 8 (shape 8): 76 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 13 (shape 16): 114 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 16 (shape 16): 139 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 29 (shape 32): 222 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 32 (shape 32): 247 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 40 (shape 64): 276 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, TP, rows 64 (shape 64): 363 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 1 (shape 4): 2 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 3 (shape 4): 16 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 4 (shape 4): 19 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 7 (shape 8): 27 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 8 (shape 8): 39 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 13 (shape 16): 56 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 16 (shape 16): 68 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 29 (shape 32): 98 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 32 (shape 32): 102 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 40 (shape 64): 153 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 512 experts, EP card 1 of 2, rows 64 (shape 64): 176 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 1 (shape 4): 10 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 3 (shape 4): 27 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 4 (shape 4): 39 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 7 (shape 8): 68 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 8 (shape 8): 71 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 13 (shape 16): 107 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 16 (shape 16): 135 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 29 (shape 32): 206 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 32 (shape 32): 232 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 40 (shape 64): 243 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 392 experts (not whole lanes), rows 64 (shape 64): 311 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 1 (shape 4): 10 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 3 (shape 4): 30 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 4 (shape 4): 39 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 7 (shape 8): 70 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 8 (shape 8): 75 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 13 (shape 16): 122 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 16 (shape 16): 149 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 29 (shape 32): 261 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 32 (shape 32): 283 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 40 (shape 64): 330 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] route record, 1,024 experts, TP, rows 64 (shape 64): 479 experts listed, record == host byte for byte (topw within 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 1: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1: run-to-run bit-identical
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 2: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 4: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 8: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 1: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 1: out vs reference from the device's h worst 1.49e-05 of max(|ref|, rms), 1 / 1536 differ (0.065 %) (free-running: worst 1.49e-05 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3: run-to-run bit-identical
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 2: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 4: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 8: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 3 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 1: h vs reference 1 / 5120 h differ (0.020 %), worst 2 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 1: out vs reference from the device's h worst 7.56e-07 of max(|ref|, rms), 1 / 2048 differ (0.049 %) (free-running: worst 7.56e-07 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4: run-to-run bit-identical
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 2: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 4: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 8: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 4 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 1: h vs reference 2 / 6400 h differ (0.031 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5: run-to-run bit-identical
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 2: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 4: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 8: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 1: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 1: out vs reference from the device's h worst 2.34e-06 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 2.34e-06 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8: run-to-run bit-identical
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 2: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 2: out vs reference from the device's h worst 2.34e-06 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 2.34e-06 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 4: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 4: out vs reference from the device's h worst 2.34e-06 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 2.34e-06 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 8: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 ksplit 8: out vs reference from the device's h worst 2.34e-06 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 2.34e-06 o
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small (h 512, inter 256, 32 experts, top-4) one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small one card rows 64 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 64 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 48 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 33 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 33 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 33 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 33 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card rows 33 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small one card: 33 rows refused on a 32-row scratch and with rotated experts
+[PASS] small, down outputs bf16 one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, down outputs bf16 one card rows 1 ksplit 1: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0
+[PASS] small, down outputs bf16 one card rows 1: run-to-run bit-identical
+[PASS] small, down outputs bf16 one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, down outputs bf16 one card rows 1 ksplit 2: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0
+[PASS] small, down outputs bf16 one card rows 1 ksplit 4: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0
+[PASS] small, down outputs bf16 one card rows 1 ksplit 8: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0
+[PASS] small, down outputs bf16 one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, down outputs bf16 one card rows 3 ksplit 1: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 3 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 3: run-to-run bit-identical
+[PASS] small, down outputs bf16 one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, down outputs bf16 one card rows 3 ksplit 2: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 3 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 3 ksplit 4: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 3 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 3 ksplit 8: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 3 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, down outputs bf16 one card rows 4 ksplit 1: h vs reference 1 / 5120 h differ (0.020 %), worst 2 ulp
+[PASS] small, down outputs bf16 one card rows 4 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 4: run-to-run bit-identical
+[PASS] small, down outputs bf16 one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, down outputs bf16 one card rows 4 ksplit 2: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 4 ksplit 4: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small, down outputs bf16 one card rows 4 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 4 ksplit 8: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small, down outputs bf16 one card rows 4 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, down outputs bf16 one card rows 5 ksplit 1: h vs reference 2 / 6400 h differ (0.031 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 5 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 5: run-to-run bit-identical
+[PASS] small, down outputs bf16 one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, down outputs bf16 one card rows 5 ksplit 2: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 5 ksplit 4: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 5 ksplit 8: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, down outputs bf16 one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, down outputs bf16 one card rows 8 ksplit 1: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 8 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 8: run-to-run bit-identical
+[PASS] small, down outputs bf16 one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, down outputs bf16 one card rows 8 ksplit 2: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 8 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 8 ksplit 4: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 8 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 8 ksplit 8: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, down outputs bf16 one card rows 8 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 
+[PASS] small, down outputs bf16 one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, down outputs bf16 one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP one card rows 1 ksplit 1: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, TP one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (
+[PASS] small, TP one card rows 1: run-to-run bit-identical
+[PASS] small, TP one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP one card rows 1 ksplit 2: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, TP one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (
+[PASS] small, TP one card rows 1 ksplit 4: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, TP one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (
+[PASS] small, TP one card rows 1 ksplit 8: h vs reference 1 / 1280 h differ (0.078 %), worst 1 ulp
+[PASS] small, TP one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (
+[PASS] small, TP one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP one card rows 3 ksplit 1: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 3 ksplit 1: out vs reference from the device's h worst 1.49e-05 of max(|ref|, rms), 1 / 1536 differ (0.065 %) (free-running: worst 1.49e-05 of max(|ref|, rms), 1 / 1536 differ
+[PASS] small, TP one card rows 3: run-to-run bit-identical
+[PASS] small, TP one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP one card rows 3 ksplit 2: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 3 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ
+[PASS] small, TP one card rows 3 ksplit 4: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 3 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ
+[PASS] small, TP one card rows 3 ksplit 8: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 3 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ
+[PASS] small, TP one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP one card rows 4 ksplit 1: h vs reference 1 / 5120 h differ (0.020 %), worst 2 ulp
+[PASS] small, TP one card rows 4 ksplit 1: out vs reference from the device's h worst 7.56e-07 of max(|ref|, rms), 1 / 2048 differ (0.049 %) (free-running: worst 7.56e-07 of max(|ref|, rms), 1 / 2048 differ
+[PASS] small, TP one card rows 4: run-to-run bit-identical
+[PASS] small, TP one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP one card rows 4 ksplit 2: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ
+[PASS] small, TP one card rows 4 ksplit 4: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small, TP one card rows 4 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ
+[PASS] small, TP one card rows 4 ksplit 8: h vs reference 1 / 5120 h differ (0.020 %), worst 4 ulp
+[PASS] small, TP one card rows 4 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ
+[PASS] small, TP one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP one card rows 5 ksplit 1: h vs reference 2 / 6400 h differ (0.031 %), worst 1 ulp
+[PASS] small, TP one card rows 5 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 79 / 2560 diffe
+[PASS] small, TP one card rows 5: run-to-run bit-identical
+[PASS] small, TP one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP one card rows 5 ksplit 2: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, TP one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 79 / 2560 diffe
+[PASS] small, TP one card rows 5 ksplit 4: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, TP one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 79 / 2560 diffe
+[PASS] small, TP one card rows 5 ksplit 8: h vs reference 4 / 6400 h differ (0.062 %), worst 1 ulp
+[PASS] small, TP one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 6.74e-03 of max(|ref|, rms), 79 / 2560 diffe
+[PASS] small, TP one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP one card rows 8 ksplit 1: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 8 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ
+[PASS] small, TP one card rows 8: run-to-run bit-identical
+[PASS] small, TP one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP one card rows 8 ksplit 2: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 8 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ
+[PASS] small, TP one card rows 8 ksplit 4: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 8 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ
+[PASS] small, TP one card rows 8 ksplit 8: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP one card rows 8 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ
+[PASS] small, TP one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, TP one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] small, TP one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] small, TP one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] small, TP one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] small, TP one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP one card rows 64 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 64 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 48 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 33 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 33 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 33 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 33 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card rows 33 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] small, TP one card: 33 rows refused on a 32-row scratch and with rotated experts
+[PASS] small, moe_rows (1 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows rows 1: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows rows 1: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] small, moe_rows rows 1 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] small, moe_rows rows 1: out vs the decode path on 4-row slices worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, moe_rows rows 1: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows rows 1, W4A8: the int8 quantiser == the CPU reference (0 of 516 differ)
+[PASS] small, moe_rows rows 1, W4A8: out vs W4A16 relative rms 1.51e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows rows 1, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, moe_rows rows 1, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] small, moe_rows (37 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows rows 37: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows rows 37: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] small, moe_rows rows 37 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] small, moe_rows rows 37: out vs the decode path on 4-row slices worst 7.81e-03 of max(|ref|, rms), 35 / 18944 differ (0.185 %)
+[PASS] small, moe_rows rows 37: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows rows 37: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] small, moe_rows rows 37, W4A8: the int8 quantiser == the CPU reference (0 of 19092 differ)
+[PASS] small, moe_rows rows 37, W4A8: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows rows 37, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, moe_rows rows 37, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] small, moe_rows (300 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows rows 300: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows rows 300: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 32 staged, caps 3 / all)
+[PASS] small, moe_rows rows 300 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] small, moe_rows rows 300: out vs the decode path on 4-row slices worst 6.17e-03 of max(|ref|, rms), 23 / 153600 differ (0.015 %)
+[PASS] small, moe_rows rows 300: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows rows 300: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] small, moe_rows rows 300, W4A8: the int8 quantiser == the CPU reference (0 of 154800 differ)
+[PASS] small, moe_rows rows 300, W4A8: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows rows 300, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, moe_rows rows 300, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] small, rotated one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, rotated one card rows 1 ksplit 1: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 dif
+[PASS] small, rotated one card rows 1: run-to-run bit-identical
+[PASS] small, rotated one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, rotated one card rows 1 ksplit 2: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 dif
+[PASS] small, rotated one card rows 1 ksplit 4: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 dif
+[PASS] small, rotated one card rows 1 ksplit 8: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512 dif
+[PASS] small, rotated one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, rotated one card rows 3 ksplit 1: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 3 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 d
+[PASS] small, rotated one card rows 3: run-to-run bit-identical
+[PASS] small, rotated one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, rotated one card rows 3 ksplit 2: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 3 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 d
+[PASS] small, rotated one card rows 3 ksplit 4: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 3 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 d
+[PASS] small, rotated one card rows 3 ksplit 8: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 3 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 1536 d
+[PASS] small, rotated one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, rotated one card rows 4 ksplit 1: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 4 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] small, rotated one card rows 4: run-to-run bit-identical
+[PASS] small, rotated one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, rotated one card rows 4 ksplit 2: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] small, rotated one card rows 4 ksplit 4: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 4 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] small, rotated one card rows 4 ksplit 8: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 4 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] small, rotated one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, rotated one card rows 5 ksplit 1: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 5 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2560 d
+[PASS] small, rotated one card rows 5: run-to-run bit-identical
+[PASS] small, rotated one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, rotated one card rows 5 ksplit 2: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2560 d
+[PASS] small, rotated one card rows 5 ksplit 4: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2560 d
+[PASS] small, rotated one card rows 5 ksplit 8: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2560 d
+[PASS] small, rotated one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, rotated one card rows 8 ksplit 1: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 8 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 d
+[PASS] small, rotated one card rows 8: run-to-run bit-identical
+[PASS] small, rotated one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, rotated one card rows 8 ksplit 2: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 8 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 d
+[PASS] small, rotated one card rows 8 ksplit 4: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 8 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 d
+[PASS] small, rotated one card rows 8 ksplit 8: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, rotated one card rows 8 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 4096 d
+[PASS] small, rotated one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, rotated one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] small, rotated one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] small, rotated one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] small, rotated one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] small, rotated one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, rotated one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, rotated one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, rotated one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, rotated one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, rotated one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, rotated one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, rotated one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, rotated one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP, rotated one card rows 1 ksplit 1: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512
+[PASS] small, TP, rotated one card rows 1: run-to-run bit-identical
+[PASS] small, TP, rotated one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP, rotated one card rows 1 ksplit 2: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512
+[PASS] small, TP, rotated one card rows 1 ksplit 4: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512
+[PASS] small, TP, rotated one card rows 1 ksplit 8: h vs reference 0 / 1280 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 512
+[PASS] small, TP, rotated one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP, rotated one card rows 3 ksplit 1: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 3 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 15
+[PASS] small, TP, rotated one card rows 3: run-to-run bit-identical
+[PASS] small, TP, rotated one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP, rotated one card rows 3 ksplit 2: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 3 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 15
+[PASS] small, TP, rotated one card rows 3 ksplit 4: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 3 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 15
+[PASS] small, TP, rotated one card rows 3 ksplit 8: h vs reference 0 / 3840 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 3 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 1536 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 15
+[PASS] small, TP, rotated one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP, rotated one card rows 4 ksplit 1: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 4 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 20
+[PASS] small, TP, rotated one card rows 4: run-to-run bit-identical
+[PASS] small, TP, rotated one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP, rotated one card rows 4 ksplit 2: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 20
+[PASS] small, TP, rotated one card rows 4 ksplit 4: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 4 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 20
+[PASS] small, TP, rotated one card rows 4 ksplit 8: h vs reference 0 / 5120 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 4 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 20
+[PASS] small, TP, rotated one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP, rotated one card rows 5 ksplit 1: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 5 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 25
+[PASS] small, TP, rotated one card rows 5: run-to-run bit-identical
+[PASS] small, TP, rotated one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP, rotated one card rows 5 ksplit 2: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 25
+[PASS] small, TP, rotated one card rows 5 ksplit 4: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 25
+[PASS] small, TP, rotated one card rows 5 ksplit 8: h vs reference 0 / 6400 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 25
+[PASS] small, TP, rotated one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] small, TP, rotated one card rows 8 ksplit 1: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 8 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 40
+[PASS] small, TP, rotated one card rows 8: run-to-run bit-identical
+[PASS] small, TP, rotated one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] small, TP, rotated one card rows 8 ksplit 2: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 8 ksplit 2: out vs reference from the device's h worst 3.99e-07 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 3.99e-07 of max(|ref|, rms), 1 / 40
+[PASS] small, TP, rotated one card rows 8 ksplit 4: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 8 ksplit 4: out vs reference from the device's h worst 3.99e-07 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 3.99e-07 of max(|ref|, rms), 1 / 40
+[PASS] small, TP, rotated one card rows 8 ksplit 8: h vs reference 0 / 10240 h differ (0.000 %), worst 0 ulp
+[PASS] small, TP, rotated one card rows 8 ksplit 8: out vs reference from the device's h worst 3.99e-07 of max(|ref|, rms), 1 / 4096 differ (0.024 %) (free-running: worst 3.99e-07 of max(|ref|, rms), 1 / 40
+[PASS] small, TP, rotated one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, TP, rotated one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] small, moe_rows, rotated (1 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows, rotated rows 1: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows, rotated rows 1: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] small, moe_rows, rotated rows 1 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] small, moe_rows, rotated rows 1: out vs the decode path on 4-row slices worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, moe_rows, rotated rows 1: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows, rotated rows 1, W4A8: the int8 quantiser == the CPU reference (0 of 516 differ)
+[PASS] small, moe_rows, rotated rows 1, W4A8: out vs W4A16 relative rms 1.13e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows, rotated rows 1, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, moe_rows, rotated (37 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows, rotated rows 37: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows, rotated rows 37: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] small, moe_rows, rotated rows 37 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[FAIL] small, moe_rows, rotated rows 37: out vs the decode path on 4-row slices worst 1.08e-02 of max(|ref|, rms), 59 / 18944 differ (0.311 %)
+[PASS] small, moe_rows, rotated rows 37: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows, rotated rows 37: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] small, moe_rows, rotated rows 37, W4A8: the int8 quantiser == the CPU reference (0 of 19092 differ)
+[PASS] small, moe_rows, rotated rows 37, W4A8: out vs W4A16 relative rms 1.24e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows, rotated rows 37, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, moe_rows, rotated (300 rows): the work-group-per-block gate_up / down == the segment kernels, bit for bit
+[PASS] small, moe_rows, rotated rows 300: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] small, moe_rows, rotated rows 300: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 32 staged, caps 3 / all)
+[PASS] small, moe_rows, rotated rows 300 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] small, moe_rows, rotated rows 300: out vs the decode path on 4-row slices worst 7.25e-03 of max(|ref|, rms), 48 / 153600 differ (0.031 %)
+[PASS] small, moe_rows, rotated rows 300: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] small, moe_rows, rotated rows 300: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] small, moe_rows, rotated rows 300, W4A8: the int8 quantiser == the CPU reference (0 of 154800 differ)
+[PASS] small, moe_rows, rotated rows 300, W4A8: out vs W4A16 relative rms 1.22e-02 (int8 rounding: < 2e-2)
+[PASS] small, moe_rows, rotated rows 300, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] small, TP a8 rows 1 ks 1: x and h int8 quantisers == the CPU reference (0 of 6224 differ)
+[PASS] small, TP a8 rows 1 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 1 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 1 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, TP a8 rows 1 ks 1: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 1 ks 1: run-to-run bit-identical
+[PASS] small, TP a8 rows 1 ks 8: x and h int8 quantisers == the CPU reference (0 of 6224 differ)
+[PASS] small, TP a8 rows 1 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 1 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 1 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, TP a8 rows 1 ks 8: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 1 ks 8: run-to-run bit-identical
+[PASS] small, TP a8 rows 4 ks 1: x and h int8 quantisers == the CPU reference (0 of 16624 differ)
+[PASS] small, TP a8 rows 4 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 4 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 4 ks 1: out vs reference from the device's int8 h worst 2.73e-03 of max(|ref|, rms), 1 / 2048 differ (0.049 %)
+[PASS] small, TP a8 rows 4 ks 1: out vs W4A16 relative rms 1.43e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 4 ks 1: run-to-run bit-identical
+[PASS] small, TP a8 rows 4 ks 8: x and h int8 quantisers == the CPU reference (0 of 16624 differ)
+[PASS] small, TP a8 rows 4 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 4 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 4 ks 8: out vs reference from the device's int8 h worst 2.73e-03 of max(|ref|, rms), 1 / 2048 differ (0.049 %)
+[PASS] small, TP a8 rows 4 ks 8: out vs W4A16 relative rms 1.43e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 4 ks 8: run-to-run bit-identical
+[PASS] small, TP a8 rows 5 ks 1: x and h int8 quantisers == the CPU reference (0 of 41568 differ)
+[PASS] small, TP a8 rows 5 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 5 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 5 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] small, TP a8 rows 5 ks 1: out vs W4A16 relative rms 1.46e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 5 ks 1: run-to-run bit-identical
+[PASS] small, TP a8 rows 5 ks 8: x and h int8 quantisers == the CPU reference (0 of 41568 differ)
+[PASS] small, TP a8 rows 5 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 5 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 5 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] small, TP a8 rows 5 ks 8: out vs W4A16 relative rms 1.46e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 5 ks 8: run-to-run bit-identical
+[PASS] small, TP a8 rows 8 ks 1: x and h int8 quantisers == the CPU reference (0 of 51968 differ)
+[PASS] small, TP a8 rows 8 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 8 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 8 ks 1: out vs reference from the device's int8 h worst 1.10e-07 of max(|ref|, rms), 1 / 4096 differ (0.024 %)
+[PASS] small, TP a8 rows 8 ks 1: out vs W4A16 relative rms 1.49e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 8 ks 1: run-to-run bit-identical
+[PASS] small, TP a8 rows 8 ks 8: x and h int8 quantisers == the CPU reference (0 of 51968 differ)
+[PASS] small, TP a8 rows 8 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP a8 rows 8 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP a8 rows 8 ks 8: out vs reference from the device's int8 h worst 1.10e-07 of max(|ref|, rms), 1 / 4096 differ (0.024 %)
+[PASS] small, TP a8 rows 8 ks 8: out vs W4A16 relative rms 1.49e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP a8 rows 8 ks 8: run-to-run bit-identical
+[PASS] small, TP a8 rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, TP a8 rows 32 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit (4 W4A8 forms)
+[PASS] small, TP a8 on losslessly quantised x: h == the W4A16 h bit for bit (rows 1 / 4 / 8, ks 1 / 8)
+[PASS] small, TP, rotated a8 rows 1 ks 1: x and h int8 quantisers == the CPU reference (0 of 6224 differ)
+[PASS] small, TP, rotated a8 rows 1 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 1 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 1 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, TP, rotated a8 rows 1 ks 1: out vs W4A16 relative rms 1.20e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 1 ks 1: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 1 ks 8: x and h int8 quantisers == the CPU reference (0 of 6224 differ)
+[PASS] small, TP, rotated a8 rows 1 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 1 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 1 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 512 differ (0.000 %)
+[PASS] small, TP, rotated a8 rows 1 ks 8: out vs W4A16 relative rms 1.20e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 1 ks 8: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 4 ks 1: x and h int8 quantisers == the CPU reference (0 of 16624 differ)
+[PASS] small, TP, rotated a8 rows 4 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 4 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 4 ks 1: out vs reference from the device's int8 h worst 1.85e-03 of max(|ref|, rms), 1 / 2048 differ (0.049 %)
+[PASS] small, TP, rotated a8 rows 4 ks 1: out vs W4A16 relative rms 1.20e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 4 ks 1: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 4 ks 8: x and h int8 quantisers == the CPU reference (0 of 16624 differ)
+[PASS] small, TP, rotated a8 rows 4 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 4 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 4 ks 8: out vs reference from the device's int8 h worst 1.85e-03 of max(|ref|, rms), 1 / 2048 differ (0.049 %)
+[PASS] small, TP, rotated a8 rows 4 ks 8: out vs W4A16 relative rms 1.20e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 4 ks 8: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 5 ks 1: x and h int8 quantisers == the CPU reference (0 of 41568 differ)
+[PASS] small, TP, rotated a8 rows 5 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 5 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 5 ks 1: out vs reference from the device's int8 h worst 7.40e-07 of max(|ref|, rms), 1 / 2560 differ (0.039 %)
+[PASS] small, TP, rotated a8 rows 5 ks 1: out vs W4A16 relative rms 1.21e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 5 ks 1: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 5 ks 8: x and h int8 quantisers == the CPU reference (0 of 41568 differ)
+[PASS] small, TP, rotated a8 rows 5 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 5 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 5 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] small, TP, rotated a8 rows 5 ks 8: out vs W4A16 relative rms 1.21e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 5 ks 8: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 8 ks 1: x and h int8 quantisers == the CPU reference (0 of 51968 differ)
+[PASS] small, TP, rotated a8 rows 8 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 8 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 8 ks 1: out vs reference from the device's int8 h worst 3.71e-06 of max(|ref|, rms), 1 / 4096 differ (0.024 %)
+[PASS] small, TP, rotated a8 rows 8 ks 1: out vs W4A16 relative rms 1.18e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 8 ks 1: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 8 ks 8: x and h int8 quantisers == the CPU reference (0 of 51968 differ)
+[PASS] small, TP, rotated a8 rows 8 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] small, TP, rotated a8 rows 8 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] small, TP, rotated a8 rows 8 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 4096 differ (0.000 %)
+[PASS] small, TP, rotated a8 rows 8 ks 8: out vs W4A16 relative rms 1.18e-02 (int8 rounding: < 2e-2)
+[PASS] small, TP, rotated a8 rows 8 ks 8: run-to-run bit-identical
+[PASS] small, TP, rotated a8 rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] small, TP, rotated a8 rows 32 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit (4 W4A8 forms)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 1: h vs reference 3 / 7040 h differ (0.043 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1: run-to-run bit-identical
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 2: h vs reference 0 / 7040 h differ (0.000 %), worst 0 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 4: h vs reference 3 / 7040 h differ (0.043 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %) (free-running: worst 0.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 8: h vs reference 0 / 7040 h differ (0.000 %), worst 0 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 1 ksplit 8: out vs reference from the device's h worst 1.93e-06 of max(|ref|, rms), 1 / 2560 differ (0.039 %) (free-running: worst 1.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 1: h vs reference 4 / 21120 h differ (0.019 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 1: out vs reference from the device's h worst 8.57e-04 of max(|ref|, rms), 2 / 7680 differ (0.026 %) (free-running: worst 6.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3: run-to-run bit-identical
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 2: h vs reference 4 / 21120 h differ (0.019 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 2: out vs reference from the device's h worst 8.57e-04 of max(|ref|, rms), 3 / 7680 differ (0.039 %) (free-running: worst 6.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 4: h vs reference 3 / 21120 h differ (0.014 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 4: out vs reference from the device's h worst 8.57e-04 of max(|ref|, rms), 2 / 7680 differ (0.026 %) (free-running: worst 6.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 8: h vs reference 4 / 21120 h differ (0.019 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 3 ksplit 8: out vs reference from the device's h worst 8.57e-04 of max(|ref|, rms), 3 / 7680 differ (0.039 %) (free-running: worst 6.
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 1: h vs reference 6 / 28160 h differ (0.021 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 10240 differ (0.000 %) (free-running: worst 7
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4: run-to-run bit-identical
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 2: h vs reference 2 / 28160 h differ (0.007 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 10240 differ (0.000 %) (free-running: worst 7
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 4: h vs reference 5 / 28160 h differ (0.018 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 4: out vs reference from the device's h worst 1.97e-04 of max(|ref|, rms), 2 / 10240 differ (0.020 %) (free-running: worst 7
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 8: h vs reference 2 / 28160 h differ (0.007 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 4 ksplit 8: out vs reference from the device's h worst 2.27e-07 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 7
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 1: h vs reference 3 / 35200 h differ (0.009 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 1: out vs reference from the device's h worst 8.03e-07 of max(|ref|, rms), 1 / 12800 differ (0.008 %) (free-running: worst 8
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5: run-to-run bit-identical
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 2: h vs reference 3 / 35200 h differ (0.009 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 12800 differ (0.000 %) (free-running: worst 0
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 4: h vs reference 2 / 35200 h differ (0.006 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 12800 differ (0.000 %) (free-running: worst 0
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 8: h vs reference 2 / 35200 h differ (0.006 %), worst 1 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 5 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 12800 differ (0.000 %) (free-running: worst 0
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 1: h vs reference 11 / 56320 h differ (0.020 %), worst 2 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 1: out vs reference from the device's h worst 4.07e-03 of max(|ref|, rms), 4 / 20480 differ (0.020 %) (free-running: worst 5
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8: run-to-run bit-identical
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 2: h vs reference 15 / 56320 h differ (0.027 %), worst 2 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 2: out vs reference from the device's h worst 1.44e-05 of max(|ref|, rms), 3 / 20480 differ (0.015 %) (free-running: worst 5
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 4: h vs reference 12 / 56320 h differ (0.021 %), worst 2 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 4: out vs reference from the device's h worst 7.61e-05 of max(|ref|, rms), 5 / 20480 differ (0.024 %) (free-running: worst 5
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 8: h vs reference 13 / 56320 h differ (0.023 %), worst 2 ulp
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 ksplit 8: out vs reference from the device's h worst 1.44e-05 of max(|ref|, rms), 3 / 20480 differ (0.015 %) (free-running: worst 6
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] model dims (h 2560, inter 640, 512 experts, top-10) one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] model dims one card rows 64 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 64 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 48 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 33 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 33 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 33 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 33 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card rows 33 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] model dims one card: 33 rows refused on a 32-row scratch and with rotated experts
+[PASS] model dims, moe_rows rows 64: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] model dims, moe_rows rows 64: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] model dims, moe_rows rows 64 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] model dims, moe_rows rows 64: out vs the decode path on 4-row slices worst 7.63e-03 of max(|ref|, rms), 250 / 163840 differ (0.153 %)
+[PASS] model dims, moe_rows rows 64: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] model dims, moe_rows rows 64: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] model dims, moe_rows rows 64, W4A8: the int8 quantiser == the CPU reference (0 of 165120 differ)
+[PASS] model dims, moe_rows rows 64, W4A8: out vs W4A16 relative rms 1.44e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, moe_rows rows 64, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] model dims, moe_rows rows 64, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] model dims, moe_rows, rotated rows 64: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] model dims, moe_rows, rotated rows 64: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] model dims, moe_rows, rotated rows 64 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] model dims, moe_rows, rotated rows 64: out vs the decode path on 4-row slices worst 7.05e-03 of max(|ref|, rms), 260 / 163840 differ (0.159 %)
+[PASS] model dims, moe_rows, rotated rows 64: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] model dims, moe_rows, rotated rows 64: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] model dims, moe_rows, rotated rows 64, W4A8: the int8 quantiser == the CPU reference (0 of 165120 differ)
+[PASS] model dims, moe_rows, rotated rows 64, W4A8: out vs W4A16 relative rms 1.20e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, moe_rows, rotated rows 64, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] model dims, TP a8 rows 1 ks 1: x and h int8 quantisers == the CPU reference (0 of 36320 differ)
+[PASS] model dims, TP a8 rows 1 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 1 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 1 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] model dims, TP a8 rows 1 ks 1: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 1 ks 1: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 1 ks 8: x and h int8 quantisers == the CPU reference (0 of 36320 differ)
+[PASS] model dims, TP a8 rows 1 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 1 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 1 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] model dims, TP a8 rows 1 ks 8: out vs W4A16 relative rms 1.54e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 1 ks 8: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 4 ks 1: x and h int8 quantisers == the CPU reference (0 of 114320 differ)
+[PASS] model dims, TP a8 rows 4 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 4 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 4 ks 1: out vs reference from the device's int8 h worst 2.78e-04 of max(|ref|, rms), 2 / 10240 differ (0.020 %)
+[PASS] model dims, TP a8 rows 4 ks 1: out vs W4A16 relative rms 1.43e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 4 ks 1: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 4 ks 8: x and h int8 quantisers == the CPU reference (0 of 114320 differ)
+[PASS] model dims, TP a8 rows 4 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 4 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 4 ks 8: out vs reference from the device's int8 h worst 4.88e-07 of max(|ref|, rms), 2 / 10240 differ (0.020 %)
+[PASS] model dims, TP a8 rows 4 ks 8: out vs W4A16 relative rms 1.43e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 4 ks 8: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 5 ks 1: x and h int8 quantisers == the CPU reference (0 of 270240 differ)
+[PASS] model dims, TP a8 rows 5 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 5 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 5 ks 1: out vs reference from the device's int8 h worst 2.38e-04 of max(|ref|, rms), 2 / 12800 differ (0.016 %)
+[PASS] model dims, TP a8 rows 5 ks 1: out vs W4A16 relative rms 1.45e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 5 ks 1: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 5 ks 8: x and h int8 quantisers == the CPU reference (0 of 270240 differ)
+[PASS] model dims, TP a8 rows 5 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 5 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 5 ks 8: out vs reference from the device's int8 h worst 1.61e-03 of max(|ref|, rms), 4 / 12800 differ (0.031 %)
+[PASS] model dims, TP a8 rows 5 ks 8: out vs W4A16 relative rms 1.45e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 5 ks 8: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 8 ks 1: x and h int8 quantisers == the CPU reference (0 of 415840 differ)
+[PASS] model dims, TP a8 rows 8 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 8 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 8 ks 1: out vs reference from the device's int8 h worst 1.30e-03 of max(|ref|, rms), 2 / 20480 differ (0.010 %)
+[PASS] model dims, TP a8 rows 8 ks 1: out vs W4A16 relative rms 1.38e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 8 ks 1: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 8 ks 8: x and h int8 quantisers == the CPU reference (0 of 415840 differ)
+[PASS] model dims, TP a8 rows 8 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP a8 rows 8 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP a8 rows 8 ks 8: out vs reference from the device's int8 h worst 2.21e-03 of max(|ref|, rms), 3 / 20480 differ (0.015 %)
+[PASS] model dims, TP a8 rows 8 ks 8: out vs W4A16 relative rms 1.38e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP a8 rows 8 ks 8: run-to-run bit-identical
+[PASS] model dims, TP a8 rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] model dims, TP a8 rows 32 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit (4 W4A8 forms)
+[PASS] model dims, TP a8 on losslessly quantised x: h == the W4A16 h bit for bit (rows 1 / 4 / 8, ks 1 / 8)
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: x and h int8 quantisers == the CPU reference (0 of 36320 differ)
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: out vs W4A16 relative rms 1.22e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 1 ks 1: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: x and h int8 quantisers == the CPU reference (0 of 36320 differ)
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 2560 differ (0.000 %)
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: out vs W4A16 relative rms 1.22e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 1 ks 8: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: x and h int8 quantisers == the CPU reference (0 of 114320 differ)
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 10240 differ (0.000 %)
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: out vs W4A16 relative rms 1.21e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 4 ks 1: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: x and h int8 quantisers == the CPU reference (0 of 114320 differ)
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: out vs reference from the device's int8 h worst 1.74e-03 of max(|ref|, rms), 1 / 10240 differ (0.010 %)
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: out vs W4A16 relative rms 1.21e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 4 ks 8: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: x and h int8 quantisers == the CPU reference (0 of 270240 differ)
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: out vs reference from the device's int8 h worst 0.00e+00 of max(|ref|, rms), 0 / 12800 differ (0.000 %)
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: out vs W4A16 relative rms 1.17e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 5 ks 1: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: x and h int8 quantisers == the CPU reference (0 of 270240 differ)
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: out vs reference from the device's int8 h worst 9.16e-05 of max(|ref|, rms), 1 / 12800 differ (0.008 %)
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: out vs W4A16 relative rms 1.17e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 5 ks 8: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: x and h int8 quantisers == the CPU reference (0 of 415840 differ)
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: out vs reference from the device's int8 h worst 9.77e-04 of max(|ref|, rms), 3 / 20480 differ (0.015 %)
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: out vs W4A16 relative rms 1.14e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 8 ks 1: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: x and h int8 quantisers == the CPU reference (0 of 415840 differ)
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: x in the router's launch, and h inside down, == separate launches, out and xq bit for bit
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: h quantised in gate_up's epilogue == the launch (hq, hs, out) bit for bit
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: out vs reference from the device's int8 h worst 8.77e-04 of max(|ref|, rms), 2 / 20480 differ (0.010 %)
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: out vs W4A16 relative rms 1.14e-02 (int8 rounding: < 2e-2)
+[PASS] model dims, TP, rotated a8 rows 8 ks 8: run-to-run bit-identical
+[PASS] model dims, TP, rotated a8 rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] model dims, TP, rotated a8 rows 32 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit (4 W4A8 forms)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 1: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.0
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1: run-to-run bit-identical
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 2: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 2: out vs reference from the device's h worst 1.70e-04 of max(|ref|, rms), 1 / 2048 differ (0.049 %) (free-running: worst 1.7
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 4: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.0
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 8: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.0
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 1: h vs reference 3 / 13824 h differ (0.022 %), worst 2 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 6144 differ (0.000 %) (free-running: worst 7.7
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3: run-to-run bit-identical
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 2: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 2: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.5
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 4: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 4: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.5
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 8: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 3 ksplit 8: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.5
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 1: h vs reference 7 / 18432 h differ (0.038 %), worst 3 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 1: out vs reference from the device's h worst 1.41e-04 of max(|ref|, rms), 2 / 8192 differ (0.024 %) (free-running: worst 4.1
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4: run-to-run bit-identical
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 2: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 2: out vs reference from the device's h worst 5.52e-07 of max(|ref|, rms), 1 / 8192 differ (0.012 %) (free-running: worst 4.1
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 4: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 4: out vs reference from the device's h worst 5.52e-07 of max(|ref|, rms), 1 / 8192 differ (0.012 %) (free-running: worst 4.1
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 8: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 4 ksplit 8: out vs reference from the device's h worst 1.41e-04 of max(|ref|, rms), 2 / 8192 differ (0.024 %) (free-running: worst 5.5
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 1: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 1: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 2 / 10240 differ (0.020 %) (free-running: worst 5.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5: run-to-run bit-identical
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 2: h vs reference 6 / 23040 h differ (0.026 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 2: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 0.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 4: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 4: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 7.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 8: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 5 ksplit 8: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 0.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 1: h vs reference 3 / 36864 h differ (0.008 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 1: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 5 / 16384 differ (0.031 %) (free-running: worst 5.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8: run-to-run bit-identical
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 2: h vs reference 3 / 36864 h differ (0.008 %), worst 2 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 2: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 5 / 16384 differ (0.031 %) (free-running: worst 5.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 4: h vs reference 2 / 36864 h differ (0.005 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 4: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 3 / 16384 differ (0.018 %) (free-running: worst 5.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 8: h vs reference 2 / 36864 h differ (0.005 %), worst 1 ulp
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 ksplit 8: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 3 / 16384 differ (0.018 %) (free-running: worst 5.
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims (h 2048, inter 512, 256 experts, top-8) one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims one card rows 64 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 64 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-63 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 0, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 48 ks 8, 40 equal rows (64-row shape) == rows 0-31 and 32-47 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 33 ks 0, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 33 ks 1, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 33 ks 8, 0 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 33 ks 0, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card rows 33 ks 8, 12 equal rows (64-row shape) == rows 0-31 and 32-32 as their own steps, bit for bit (0 rows differ)
+[PASS] qwen4 dims one card: 33 rows refused on a 32-row scratch and with rotated experts
+[PASS] qwen4 dims, TP one card rows 1 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims, TP one card rows 1 ksplit 1: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 1 ksplit 1: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] qwen4 dims, TP one card rows 1: run-to-run bit-identical
+[PASS] qwen4 dims, TP one card rows 1: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims, TP one card rows 1 ksplit 2: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 1 ksplit 2: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] qwen4 dims, TP one card rows 1 ksplit 4: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 1 ksplit 4: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] qwen4 dims, TP one card rows 1 ksplit 8: h vs reference 0 / 4608 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 1 ksplit 8: out vs reference from the device's h worst 0.00e+00 of max(|ref|, rms), 0 / 2048 differ (0.000 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 2048 d
+[PASS] qwen4 dims, TP one card rows 3 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims, TP one card rows 3 ksplit 1: h vs reference 3 / 13824 h differ (0.022 %), worst 2 ulp
+[PASS] qwen4 dims, TP one card rows 3 ksplit 1: out vs reference from the device's h worst 1.01e-03 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 7.75e-03 of max(|ref|, rms), 294 / 6144
+[PASS] qwen4 dims, TP one card rows 3: run-to-run bit-identical
+[PASS] qwen4 dims, TP one card rows 3: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims, TP one card rows 3 ksplit 2: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 3 ksplit 2: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.52e-04 of max(|ref|, rms), 1 / 6144 d
+[PASS] qwen4 dims, TP one card rows 3 ksplit 4: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 3 ksplit 4: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.52e-04 of max(|ref|, rms), 1 / 6144 d
+[PASS] qwen4 dims, TP one card rows 3 ksplit 8: h vs reference 0 / 13824 h differ (0.000 %), worst 0 ulp
+[PASS] qwen4 dims, TP one card rows 3 ksplit 8: out vs reference from the device's h worst 2.52e-04 of max(|ref|, rms), 1 / 6144 differ (0.016 %) (free-running: worst 2.52e-04 of max(|ref|, rms), 1 / 6144 d
+[PASS] qwen4 dims, TP one card rows 4 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims, TP one card rows 4 ksplit 1: h vs reference 7 / 18432 h differ (0.038 %), worst 3 ulp
+[PASS] qwen4 dims, TP one card rows 4 ksplit 1: out vs reference from the device's h worst 5.52e-07 of max(|ref|, rms), 1 / 8192 differ (0.012 %) (free-running: worst 4.14e-03 of max(|ref|, rms), 45 / 8192 
+[PASS] qwen4 dims, TP one card rows 4: run-to-run bit-identical
+[PASS] qwen4 dims, TP one card rows 4: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims, TP one card rows 4 ksplit 2: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 4 ksplit 2: out vs reference from the device's h worst 5.52e-07 of max(|ref|, rms), 1 / 8192 differ (0.012 %) (free-running: worst 4.14e-03 of max(|ref|, rms), 34 / 8192 
+[PASS] qwen4 dims, TP one card rows 4 ksplit 4: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 4 ksplit 4: out vs reference from the device's h worst 7.06e-05 of max(|ref|, rms), 2 / 8192 differ (0.024 %) (free-running: worst 4.14e-03 of max(|ref|, rms), 35 / 8192 
+[PASS] qwen4 dims, TP one card rows 4 ksplit 8: h vs reference 3 / 18432 h differ (0.016 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 4 ksplit 8: out vs reference from the device's h worst 5.52e-07 of max(|ref|, rms), 1 / 8192 differ (0.012 %) (free-running: worst 1.41e-04 of max(|ref|, rms), 2 / 8192 d
+[PASS] qwen4 dims, TP one card rows 5 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims, TP one card rows 5 ksplit 1: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 5 ksplit 1: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 10240
+[PASS] qwen4 dims, TP one card rows 5: run-to-run bit-identical
+[PASS] qwen4 dims, TP one card rows 5: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims, TP one card rows 5 ksplit 2: h vs reference 6 / 23040 h differ (0.026 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 5 ksplit 2: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 0.00e+00 of max(|ref|, rms), 0 / 10240
+[PASS] qwen4 dims, TP one card rows 5 ksplit 4: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 5 ksplit 4: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 1 / 10240 differ (0.010 %) (free-running: worst 7.01e-04 of max(|ref|, rms), 1 / 10240
+[PASS] qwen4 dims, TP one card rows 5 ksplit 8: h vs reference 5 / 23040 h differ (0.022 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 5 ksplit 8: out vs reference from the device's h worst 1.72e-04 of max(|ref|, rms), 2 / 10240 differ (0.020 %) (free-running: worst 5.00e-07 of max(|ref|, rms), 1 / 10240
+[PASS] qwen4 dims, TP one card rows 8 ksplit 1: routing == reference (ids exact, weights 1e-5)
+[PASS] qwen4 dims, TP one card rows 8 ksplit 1: h vs reference 3 / 36864 h differ (0.008 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 8 ksplit 1: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 5 / 16384 differ (0.031 %) (free-running: worst 5.47e-03 of max(|ref|, rms), 74 / 1638
+[PASS] qwen4 dims, TP one card rows 8: run-to-run bit-identical
+[PASS] qwen4 dims, TP one card rows 8: route counter = 1 per unique expert per step (2 steps), outputs unchanged
+[PASS] qwen4 dims, TP one card rows 8 ksplit 2: h vs reference 3 / 36864 h differ (0.008 %), worst 2 ulp
+[PASS] qwen4 dims, TP one card rows 8 ksplit 2: out vs reference from the device's h worst 2.26e-07 of max(|ref|, rms), 3 / 16384 differ (0.018 %) (free-running: worst 5.47e-03 of max(|ref|, rms), 42 / 1638
+[PASS] qwen4 dims, TP one card rows 8 ksplit 4: h vs reference 2 / 36864 h differ (0.005 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 8 ksplit 4: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 2 / 16384 differ (0.012 %) (free-running: worst 5.47e-03 of max(|ref|, rms), 41 / 1638
+[PASS] qwen4 dims, TP one card rows 8 ksplit 8: h vs reference 2 / 36864 h differ (0.005 %), worst 1 ulp
+[PASS] qwen4 dims, TP one card rows 8 ksplit 8: out vs reference from the device's h worst 4.27e-03 of max(|ref|, rms), 2 / 16384 differ (0.012 %) (free-running: worst 5.47e-03 of max(|ref|, rms), 62 / 1638
+[PASS] qwen4 dims, TP one card rows 8 (8-row shape) == rows 0-3 and 4-7 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 6 (8-row shape) == rows 0-3 and 4-5 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 16 (16-row shape) == rows 0-7 and 8-15 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 12 (16-row shape) == rows 0-7 and 8-11 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 9 (16-row shape) == rows 0-7 and 8-8 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 32 ks 0 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 32 ks 1 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 32 ks 8 (32-row shape) == rows 0-15 and 16-31 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 24 ks 0 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 24 ks 1 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 24 ks 8 (32-row shape) == rows 0-15 and 16-23 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 17 ks 0 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 17 ks 1 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims, TP one card rows 17 ks 8 (32-row shape) == rows 0-15 and 16-16 as their own steps, bit for bit
+[PASS] qwen4 dims, moe_rows rows 1: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] qwen4 dims, moe_rows rows 1: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] qwen4 dims, moe_rows rows 1 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[FAIL] qwen4 dims, moe_rows rows 1: out vs the decode path on 4-row slices worst 5.95e-03 of max(|ref|, rms), 42 / 2048 differ (2.051 %)
+[PASS] qwen4 dims, moe_rows rows 1: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] qwen4 dims, moe_rows rows 1, W4A8: the int8 quantiser == the CPU reference (0 of 2064 differ)
+[PASS] qwen4 dims, moe_rows rows 1, W4A8: out vs W4A16 relative rms 1.47e-02 (int8 rounding: < 2e-2)
+[PASS] qwen4 dims, moe_rows rows 1, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] qwen4 dims, moe_rows rows 1, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] qwen4 dims, moe_rows rows 37: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] qwen4 dims, moe_rows rows 37: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 0 staged, caps 3 / all)
+[PASS] qwen4 dims, moe_rows rows 37 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[PASS] qwen4 dims, moe_rows rows 37: out vs the decode path on 4-row slices worst 7.35e-03 of max(|ref|, rms), 7 / 75776 differ (0.009 %)
+[PASS] qwen4 dims, moe_rows rows 37: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] qwen4 dims, moe_rows rows 37: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] qwen4 dims, moe_rows rows 37, W4A8: the int8 quantiser == the CPU reference (0 of 76368 differ)
+[PASS] qwen4 dims, moe_rows rows 37, W4A8: out vs W4A16 relative rms 1.45e-02 (int8 rounding: < 2e-2)
+[PASS] qwen4 dims, moe_rows rows 37, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] qwen4 dims, moe_rows rows 37, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[PASS] qwen4 dims, moe_rows rows 300: fused launches (quantiser + swiglu, round 43) == unfused, bit for bit (W4A16, W4A8)
+[PASS] qwen4 dims, moe_rows rows 300: cold experts staged in VRAM == read in place, bit for bit (W4A16, W4A8; 6 staged, caps 3 / all)
+[FAIL] qwen4 dims, moe_rows rows 300 (1 card): routing == the decode path's (ids exact, weights 1e-5)
+[FAIL] qwen4 dims, moe_rows rows 300: out vs the decode path on 4-row slices worst 1.03e-02 of max(|ref|, rms), 1501 / 614400 differ (0.244 %)
+[PASS] qwen4 dims, moe_rows rows 300: both cards bit-identical, run-to-run bit-identical, no mailbox error
+[PASS] qwen4 dims, moe_rows rows 300: split into two calls (at M / 4, at about M / 2) == one call, bit for bit
+[PASS] qwen4 dims, moe_rows rows 300, W4A8: the int8 quantiser == the CPU reference (0 of 619200 differ)
+[PASS] qwen4 dims, moe_rows rows 300, W4A8: out vs W4A16 relative rms 1.46e-02 (int8 rounding: < 2e-2)
+[PASS] qwen4 dims, moe_rows rows 300, W4A8: both cards, run to run and calls split at M / 4 and M / 2 bit-identical
+[PASS] qwen4 dims, moe_rows rows 300, W4A8 on losslessly quantised x: h == the W4A16 h bit for bit
+[SKIP] four-card MoE: 1 card(s) visible
+FAILED: 4 failure(s)
+
+      Start 37: gdn
+ 6/10 Test #37: gdn ..............................   Passed   15.29 sec
+      Start 38: qsa
+ 7/10 Test #38: qsa ..............................   Passed   83.40 sec
+      Start 43: dflash
+ 8/10 Test #43: dflash ...........................   Passed    3.25 sec
+      Start 44: ple
+ 9/10 Test #44: ple ..............................   Passed    2.03 sec
+      Start 47: rows16
+10/10 Test #47: rows16 ...........................   Passed    0.40 sec
+
+90% tests passed, 1 tests failed out of 10
+
+Label Time Summary:
+gpu    = 167.60 sec*proc (10 tests)
+
+Total Test time (real) = 167.61 sec
+
+The following tests FAILED:
+	 36 - moe (Failed)                                      gpu
+Errors while running CTest

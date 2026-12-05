@@ -53,6 +53,7 @@ The older Qwen3.8-27B GPTQ MTP4 configuration used a 131,072-token context and F
 
 - Qwen3.8-27B EXL3-XPU is my current daily-driver setup: MTP3, prefix caching, FP8 KV and 262,144 configured context. The pinned recipe and my benchmark evidence are linked above.
 - Qwen4-35B-A3B is an [experimental local XPU port](configs/qwen4-vllm-xpu/README.md). The broader INT4/MTP2 preset has a 131,072-token ceiling and completed generation at 120,000 actual prompt tokens. Its [depth results](artifacts/b70-benchmarks/qwen4-depth-20261204/README.md) and [EXL3-to-Qwen4 settings comparison](docs/exl3-to-qwen4.md) describe the current limits.
+- I am also testing [Qwen4 on Xenithium with DFlash2](configs/qwen4-xenithium-xpu/README.md), using a local RTN conversion of the official weights and NVMe-backed embedding tables. The selected profile measures 333 tok/s on the short-prompt mix and 354 tok/s on a 120K public-code prompt. Its full High incident benchmark passed 32/50 versus the earlier vLLM setup's 42/50, so it remains experimental; numerical gates and task quality are explicit in the results.
 - Reproducible Vulkan/SYCL llama.cpp results cover Qwen3.6 and Qwen3.8 across KV formats, context depths, and concurrency. See the generated [model catalog](docs/generated/model-catalog.md) and [benchmark table](docs/generated/benchmarks.md).
 - Anyone with a B70 can run the common OpenAI-compatible suite using [`benchmarks/run_openai_suite.py`](benchmarks/run_openai_suite.py), then contribute canonical metadata plus raw evidence.
 

@@ -1,0 +1,129 @@
+{
+  "valid": true,
+  "rows": 28,
+  "measured": 21,
+  "warmups": 7,
+  "errors": 0,
+  "fixed_outputs_256": 28,
+  "all_streams_done": true,
+  "cache_counts_available": 28,
+  "groups": [
+    {
+      "depth": 512,
+      "trials": 3,
+      "median_prompt_tokens": 512,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 0.07774722902104259,
+      "median_decode_tps": 503.3648233797101,
+      "median_legacy_decode_tps": 505.2821298739224,
+      "median_e2e_s": 0.5844420506618917,
+      "median_prefill_tps": 6585.443705799795,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 8192,
+      "trials": 3,
+      "median_prompt_tokens": 8192,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 1.2997265751473606,
+      "median_decode_tps": 439.7624592556663,
+      "median_legacy_decode_tps": 441.45175386822615,
+      "median_e2e_s": 1.880055767018348,
+      "median_prefill_tps": 6302.8641228415345,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 32768,
+      "trials": 3,
+      "median_prompt_tokens": 32768,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 5.447057159151882,
+      "median_decode_tps": 359.32975529063793,
+      "median_legacy_decode_tps": 360.71255694772515,
+      "median_e2e_s": 6.156763530801982,
+      "median_prefill_tps": 6015.725380253224,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 65536,
+      "trials": 3,
+      "median_prompt_tokens": 65536,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 11.257539478130639,
+      "median_decode_tps": 457.1684484164387,
+      "median_legacy_decode_tps": 458.91150619819024,
+      "median_e2e_s": 11.830885315313935,
+      "median_prefill_tps": 5821.520779679516,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 120000,
+      "trials": 3,
+      "median_prompt_tokens": 120000,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 21.342598119284958,
+      "median_decode_tps": 551.2886594578603,
+      "median_legacy_decode_tps": 553.3687345610938,
+      "median_e2e_s": 21.881603113841265,
+      "median_prefill_tps": 5622.558196959591,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 192000,
+      "trials": 3,
+      "median_prompt_tokens": 192000,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 35.567761407699436,
+      "median_decode_tps": 217.5986977362686,
+      "median_legacy_decode_tps": 218.44188957521132,
+      "median_e2e_s": 36.73969780001789,
+      "median_prefill_tps": 5398.146872365077,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "depth": 240000,
+      "trials": 3,
+      "median_prompt_tokens": 239999,
+      "median_completion_tokens": 256,
+      "median_ttft_s": 45.532961000688374,
+      "median_decode_tps": 204.65797210879643,
+      "median_legacy_decode_tps": 205.4488622529194,
+      "median_e2e_s": 46.80204508174211,
+      "median_prefill_tps": 5270.884974872854,
+      "cached_tokens": [
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "canonical_jsonl": "20261205T044726148771Z_qwen4-xenithium-selected-adaptive-off-depth.jsonl",
+  "canonical_sha256": "b24bb69e6a35914f834411a3e5b0133a9ad5012d70ca9fb9a84e0a245f046761",
+  "timing_caveat": "Client event timing estimates; speculative decoding can emit several tokens per event. New decode convention uses (N-1)/(last-first content event); legacy uses N/(response end-first content event).",
+  "source_canonical_sha256": "08839db1bd3188e94b79fc5493dddf397631c7bcef553a71c82424796a192625",
+  "export_note": "Example home paths in generated text and machine-specific filesystem prefixes are redacted; timing and token usage unchanged."
+}
