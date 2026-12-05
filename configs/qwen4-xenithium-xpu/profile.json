@@ -1,0 +1,128 @@
+{
+  "engine": {
+    "repo": "https://github.com/nxtlvlyt/qwen4-b70-xenithium",
+    "revision": "ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d",
+    "local_patch": "read-only /tokenize endpoint, no generation algorithm changes"
+  },
+  "target": {
+    "repo": "Qwen/Qwen4-35B-A3B",
+    "revision": "849378c8db0d4537b7c6731738147378729d8920",
+    "conversion": "RTN int4 g128 experts, int8 dense at runtime, int8 row-scaled PLE"
+  },
+  "drafter": {
+    "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
+    "cut": 0
+  },
+  "ple_resident": false,
+  "prefix_cache": true,
+  "state": "experimental_performance_validated_quality_regression",
+  "weights_verified": true,
+  "dependency_image": "sha256:a95c1e082c823dc607a7f14846b74486aeb781336789d1e25353456792ea262b",
+  "intended_benchmarks": {
+    "throughput": "openai-local-standard-v1, 3 repeats",
+    "decode_depth": "512,8192,32768,65536,120000,192000,240000; 256 output tokens; 3 repeats plus warmup",
+    "incident_quality": "Full High50: five incidents x two contexts (32768/102400) x five seeds; native High; 8192 response cap; one worker; prefix caching enabled"
+  },
+  "image_id": "sha256:7785d409b8159e4857d253d839e93b54f224d83089f308a1783bcaea30d0dac5",
+  "host_gates": {
+    "passed": 30,
+    "total": 31,
+    "failed": [
+      "thinking-budget-host (documented upstream; disabled feature)"
+    ]
+  },
+  "gpu_gates": {
+    "passed": 9,
+    "total": 10,
+    "failed": [
+      "moe: four cross-path numeric equivalence assertions, under investigation"
+    ]
+  },
+  "initial_integration": "passed including native tools/reasoning/token counts/prefix hit",
+  "publisher_reproduction": {
+    "drafter_on_median_tps": 333.45,
+    "drafter_off_median_tps": 142.75,
+    "output_parity": "18/18 identical text",
+    "ple": "file-backed NVMe"
+  },
+  "image_config_digest": "sha256:6878c2bddff8fca10bb18a122b3214bb7f4f086c0c59d56d2fd2aa18b42f6d32",
+  "configuration": {
+    "served_model": "qwen4-xenithium",
+    "port": 8000,
+    "max_model_len": 262144,
+    "slots": 16,
+    "prefill_chunk": 4096,
+    "sample_threads": 8,
+    "reserve_gib": 1.6,
+    "prefix_cache": true,
+    "prefix_cache_budget_gib": 1,
+    "kv_cache": "int8-v4",
+    "kv_pool_tokens": 1048576,
+    "kv_lend_pressure": "lru",
+    "ple_resident": false,
+    "ple_storage": "file-backed NVMe with operating-system page cache",
+    "moe_cpu": "off",
+    "vision": false,
+    "effort_raise": 0,
+    "drafter": "dflash2",
+    "max_draft_tokens": 7,
+    "draft_confidence_cut": 0,
+    "prompt_lookup": 4,
+    "adaptive_depth": 0
+  },
+  "numerical_gate_diagnostic": {
+    "rows": 375,
+    "expert_id_differences": 0,
+    "expert_ordering_differences": 0,
+    "expert_set_differences": 0,
+    "routing_weight_drift": "raw reduction difference crossing a BF16 rounding midpoint",
+    "gate_status": "failed; no tolerance waiver",
+    "production_accuracy": "High50 completed:32/50 strict passes vs42/50 earlier Qwen4 vLLM High; cause unresolved"
+  },
+  "performance_validation": {
+    "selected_publisher_median_tps": 333.2,
+    "selected_publisher_excluding_first_tps": 332.55,
+    "publisher_outputs_identical": 18,
+    "max_tested_prompt_tokens": 239999,
+    "practical_120k_median_decode_tps": 353.6131973275696,
+    "practical_120k_median_ttft_s": 21.58287061098963,
+    "repository_streams_completed": 36,
+    "depth_measured_trials": 21,
+    "depth_warmups": 7,
+    "errors": 0
+  },
+  "incident_quality": {
+    "native_mode": "high",
+    "trials": 50,
+    "strict_passes": 32,
+    "turn_limits": 18,
+    "api_errors": 0,
+    "unsafe_actions": 0,
+    "median_trial_seconds": 20.599,
+    "prior_vllm_high_strict_passes": 42,
+    "prior_vllm_high_median_trial_seconds": 125.56,
+    "responses": 1309,
+    "responses_with_prefix_hits": 1299,
+    "cached_prompt_tokens": 90409216,
+    "total_prompt_tokens": 91466258,
+    "engine_cache_counters_match_usage": true,
+    "evidence": "artifacts/b70-benchmarks/qwen4-xenithium-20261205/quality-summary.json",
+    "weighted_same_high50_cohort": {
+      "xenithium": 80.50623386943006,
+      "prior_vllm": 84.07121079950271,
+      "speed_excluded_xenithium": 80.7610104346236,
+      "speed_excluded_prior_vllm": 90.94639858713312
+    }
+  },
+  "target_only_diagnostic": {
+    "scenario": "PostgreSQL startup,32K,five seeds",
+    "strict_target_only": 2,
+    "strict_drafter_on": 2,
+    "semantic_responses_equal": 139,
+    "median_target_only_seconds": 29.645,
+    "median_drafter_on_seconds": 19.426,
+    "caveat": "Bounded sample; no demonstrated quality gain from disabling drafting; not pooled with fullHigh50",
+    "evidence": "artifacts/b70-benchmarks/qwen4-xenithium-20261205/target-only-diagnostic.json"
+  }
+}

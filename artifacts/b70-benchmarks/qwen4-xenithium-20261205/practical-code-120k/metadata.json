@@ -1,0 +1,980 @@
+{
+  "label": "practical-code-document-120k-v1",
+  "target_prompt_tokens": 120000,
+  "output_tokens": 1024,
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "thinking": false,
+  "ignore_eos": true,
+  "measured_seeds": [
+    1,
+    2,
+    3
+  ],
+  "warmup_seed": 0,
+  "trailing_task": "Write a complete, production-quality Python module ttl_cache.py that implements a thread-safe LRU cache with per-entry time-to-live expiry. Include: a TTLCache class (get, set, delete, clear, __len__, __contains__, stats), a cached(maxsize, ttl) decorator for functions, type hints and docstrings everywhere, and then a full pytest test file covering expiry, eviction order, thread safety and the decorator. Output only code.",
+  "source_revision": "ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d",
+  "source_files": [
+    {
+      "relative_path": "src/arch/common/dflash.cpp",
+      "sha256": "6cdfea166338f98d55f6831b81200550119cab035f809616866f5985a351c4c9",
+      "background_offset": 0,
+      "characters": 72947
+    },
+    {
+      "relative_path": "src/arch/common/dflash_plan.cpp",
+      "sha256": "17958aa8ad90c7ad1ec3465004faa548094ff72ced8f248a409fa5fb53bdf6f8",
+      "background_offset": 72947,
+      "characters": 4388
+    },
+    {
+      "relative_path": "src/arch/common/dspine_head.cpp",
+      "sha256": "51803b1a26df0eb6c98407c7c42c5b40757006d8b06e0a06c691c9a34e0cff00",
+      "background_offset": 77335,
+      "characters": 5913
+    },
+    {
+      "relative_path": "src/arch/common/head_cands.cpp",
+      "sha256": "530e478e8604d1ad14d88a4a790f3691ce64ec6edb4d290b36745649a544034f",
+      "background_offset": 83248,
+      "characters": 5490
+    },
+    {
+      "relative_path": "src/arch/common/lm_mat.cpp",
+      "sha256": "3f5410a1c45a26a2571144a607d786ffc214fb8452abdf4997ab30d5276f5e2e",
+      "background_offset": 88738,
+      "characters": 735
+    },
+    {
+      "relative_path": "src/arch/common/vision.cpp",
+      "sha256": "42e532bc504bdd616aea251ff1ad899a5a3d98fef6bf74573aa431bd2d7246d3",
+      "background_offset": 89473,
+      "characters": 19021
+    },
+    {
+      "relative_path": "src/arch/flint/arch.cpp",
+      "sha256": "a7cd11defacb7d6750d452e22f69caab959ff9a33a0de2b32bae3f1123c7338a",
+      "background_offset": 108494,
+      "characters": 28068
+    },
+    {
+      "relative_path": "src/arch/flint/moe.cpp",
+      "sha256": "6ba0aef1cca9ac05bead203d513a3b788fe04cf0aee6f72891f126e75d1157ba",
+      "background_offset": 136562,
+      "characters": 11352
+    },
+    {
+      "relative_path": "src/arch/llama/arch.cpp",
+      "sha256": "79128f2d3765ddfbe788e360c26e19f92de073573134597719eba84965759fc5",
+      "background_offset": 147914,
+      "characters": 18668
+    },
+    {
+      "relative_path": "src/arch/qwen35/arch.cpp",
+      "sha256": "88f7e7d0875dc44ff2487b5ea9a61fa4a875bd1d21d80b2cf6dbb63ef4e6cdf5",
+      "background_offset": 166582,
+      "characters": 39578
+    },
+    {
+      "relative_path": "src/arch/qwen35/attn.cpp",
+      "sha256": "5802211d447e96ec1c169a1a4e8fd01b006313079d012b12be3b06df6b14e492",
+      "background_offset": 206160,
+      "characters": 3474
+    },
+    {
+      "relative_path": "src/arch/qwen35/gdn.cpp",
+      "sha256": "c7622f1ea7859dc4c1dbc0f47e28d1a74b3a3b4078e4cfdff53b23110ee1b638",
+      "background_offset": 209634,
+      "characters": 2331
+    },
+    {
+      "relative_path": "src/arch/qwen35/head.cpp",
+      "sha256": "e5913fc559eb633eb53140c7340c7133a8dc2926113c6571363c24c6c4ec0722",
+      "background_offset": 211965,
+      "characters": 9514
+    },
+    {
+      "relative_path": "src/arch/qwen35/lora.cpp",
+      "sha256": "52819a9d8ef5fe3dd698bc53441ad1d87b453ec0d4d9d74e7c0a559ff9b631e9",
+      "background_offset": 221479,
+      "characters": 6732
+    },
+    {
+      "relative_path": "src/arch/qwen35/lora_plan.cpp",
+      "sha256": "76645484b493ffd402b67c52a15e0448d78c5dd14fb9df819a61454377fe3bf4",
+      "background_offset": 228211,
+      "characters": 5124
+    },
+    {
+      "relative_path": "src/arch/qwen35/mlp.cpp",
+      "sha256": "ccf4d7c440614931140d57138d5b5f3d836dfc8d45430192020a42bf33e5fc02",
+      "background_offset": 233335,
+      "characters": 13395
+    },
+    {
+      "relative_path": "src/arch/qwen35/model.cpp",
+      "sha256": "438fe647f0581ba74e0e70ec1d878e1f0ba4b7ca7185596341fa05f0893babab",
+      "background_offset": 246730,
+      "characters": 214174
+    },
+    {
+      "relative_path": "src/arch/qwen35/mtp.cpp",
+      "sha256": "b764531997fa5d95cbb3dc352c8dde610b9d52416a181c9c7c14ce779a37c551",
+      "background_offset": 460904,
+      "characters": 25238
+    },
+    {
+      "relative_path": "src/arch/qwen35/serve.cpp",
+      "sha256": "0522fcda93062c6ab7c3bc44ed01c8598e84c7b445c223441957125839c85099",
+      "background_offset": 486142,
+      "characters": 37225
+    },
+    {
+      "relative_path": "src/arch/qwen35/step_model.cpp",
+      "sha256": "96e2c89a381cceff37bb0da0427ede77e9bb8d384942deb43d5d58cf27eb13ce",
+      "background_offset": 523367,
+      "characters": 7262
+    },
+    {
+      "relative_path": "src/arch/qwen35/trained_qsa.cpp",
+      "sha256": "914e796d8958adfa56272b4c80ed4103d3cff44c79d65a0a97d933731946ae23",
+      "background_offset": 530629,
+      "characters": 6155
+    },
+    {
+      "relative_path": "src/arch/qwen35/trained_qsa_device.cpp",
+      "sha256": "a4ba1ab882b24b098934bea95ade2cd22a19aeadc4c05e87ec95b79122ef76b0",
+      "background_offset": 536784,
+      "characters": 42949
+    },
+    {
+      "relative_path": "src/arch/qwen38/arch.cpp",
+      "sha256": "1729444d0e160a67eeaedadd0d3f4b5c42ee9dfde6747e00c3d91e9c06e9be54",
+      "background_offset": 579733,
+      "characters": 40324
+    },
+    {
+      "relative_path": "src/arch/qwen38/drafter.cpp",
+      "sha256": "c2fa73c3140cf5a209b008036921f6e0bde282130f5765045f995f5b42024da5",
+      "background_offset": 620057,
+      "characters": 48865
+    },
+    {
+      "relative_path": "src/arch/qwen38/expert_store.cpp",
+      "sha256": "27a915714ac8bbc4ab1dbabc7a4ed9ed9eaad79bdd6d9c99d703b7e23ddbec04",
+      "background_offset": 668922,
+      "characters": 19926
+    },
+    {
+      "relative_path": "src/arch/qwen38/experts.cpp",
+      "sha256": "2a56f23b077807b2b47d6c90887fa5d5a6eb4a6642090fd9abf11bcc2e80526f",
+      "background_offset": 688848,
+      "characters": 3899
+    },
+    {
+      "relative_path": "src/arch/qwen38/gdn.cpp",
+      "sha256": "7a14d359c6ec254997b10dc46382da3261bd942099bb281f8e4b53fce5cc2bc5",
+      "background_offset": 692747,
+      "characters": 2651
+    },
+    {
+      "relative_path": "src/arch/qwen38/hc.cpp",
+      "sha256": "b1679a8b334cb49d360dda08ddeba8f53a902511ed09dd9d7bc50fd8dbb664e4",
+      "background_offset": 695398,
+      "characters": 1894
+    },
+    {
+      "relative_path": "src/arch/qwen38/head.cpp",
+      "sha256": "685d393d7a74f8fc7db95a864c4dd2956f87f28a6c3447f6d16465351f8a2db3",
+      "background_offset": 697292,
+      "characters": 8622
+    },
+    {
+      "relative_path": "src/arch/qwen38/kv_spill.cpp",
+      "sha256": "c38810c3bb6f662f03e6404d681a691c30bb1b5623b0b6ca4a511d119586d486",
+      "background_offset": 705914,
+      "characters": 27482
+    },
+    {
+      "relative_path": "src/arch/qwen38/model.cpp",
+      "sha256": "d7567f704d3257a67d7340b51c59db438c9f3b0d32773c5c80e2d61d6ce5f98a",
+      "background_offset": 733396,
+      "characters": 174306
+    },
+    {
+      "relative_path": "src/arch/qwen38/moe.cpp",
+      "sha256": "bff88aa5345503f2dacb70fd261adafbe63db17db04aecf69c0bf76ef13f8156",
+      "background_offset": 907702,
+      "characters": 1828
+    },
+    {
+      "relative_path": "src/arch/qwen38/mtp.cpp",
+      "sha256": "7acdc4eac97bcda1d0423cc7c3a4c62213dbf4ef696adc86a4a505481c8242c1",
+      "background_offset": 909530,
+      "characters": 9360
+    },
+    {
+      "relative_path": "src/arch/qwen38/ple.cpp",
+      "sha256": "fdaaa76f3e3ab4cf9477bdbb6d6d00ef88614229cdad1e0c2f74086ce4abacf8",
+      "background_offset": 918890,
+      "characters": 1523
+    },
+    {
+      "relative_path": "src/arch/qwen38/ple_table.cpp",
+      "sha256": "cd09d9034394b67c34023ba757d5869e20676a281b4cb8366a9afb0178e006c7",
+      "background_offset": 920413,
+      "characters": 6580
+    },
+    {
+      "relative_path": "src/arch/qwen38/prefill.cpp",
+      "sha256": "357c127aaa7767d38f40c4cbb315ef4d2928fa367a54cd804a74fc8905e112dc",
+      "background_offset": 926993,
+      "characters": 122575
+    },
+    {
+      "relative_path": "src/arch/qwen38/prefix.cpp",
+      "sha256": "6a943ce07008350179665bd005cf005f9c29df526a6d85dea8698079e37d02d4",
+      "background_offset": 1049568,
+      "characters": 9460
+    },
+    {
+      "relative_path": "src/arch/qwen38/qsa.cpp",
+      "sha256": "d6c9f851e5edf35b99bcf64f652cc65953cac4f21e66d15f296b9a2aaf0896b0",
+      "background_offset": 1059028,
+      "characters": 3799
+    },
+    {
+      "relative_path": "src/arch/qwen38/serve.cpp",
+      "sha256": "847fb9d7b45431dd5a95efe456255fcb8733a8f79af9230ab8d8d44286d548ce",
+      "background_offset": 1062827,
+      "characters": 29190
+    },
+    {
+      "relative_path": "src/arch/qwen38/step_model.cpp",
+      "sha256": "a44435575b3a8156e4ab16933a5591083b4792c83a6e6198337dbd425aa3f2e1",
+      "background_offset": 1092017,
+      "characters": 13383
+    },
+    {
+      "relative_path": "src/core/batch_engine.cpp",
+      "sha256": "24b8d0286e615169db5b5783c8ed049894a7689abedae7d58d6778f4258cd643",
+      "background_offset": 1105400,
+      "characters": 154559
+    },
+    {
+      "relative_path": "src/core/engine.cpp",
+      "sha256": "a8186dcd3b8e89b08762b3d9db41b1bd8ab74a280e7e63c5d0b924524f3453e0",
+      "background_offset": 1259959,
+      "characters": 1301
+    },
+    {
+      "relative_path": "src/core/sampler.cpp",
+      "sha256": "7517fb7f724422eaa8944e4ccce3a517b76202f473df7db998d6f850a164a589",
+      "background_offset": 1261260,
+      "characters": 16530
+    },
+    {
+      "relative_path": "src/core/stub_engine.cpp",
+      "sha256": "6c1aa91a06ddfcd0ee67ccd371d8d9600ef669868ba1151f4ff2d9dd1d132835",
+      "background_offset": 1277790,
+      "characters": 9758
+    },
+    {
+      "relative_path": "src/eval/logprobs.cpp",
+      "sha256": "3fe1009221d102f89fe3fe99a1b8a3d20ce39ae45419de6370364b4e855ab728",
+      "background_offset": 1287548,
+      "characters": 6716
+    },
+    {
+      "relative_path": "src/eval/reference.cpp",
+      "sha256": "b3980db87dffd55af3d434526245b9737123cf625483e193f2a11cc8f34e56d5",
+      "background_offset": 1294264,
+      "characters": 7350
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa.cpp",
+      "sha256": "c0132aad8c2e2b8f0e8cc0277c69120371a70aba82d81ab27b16938167c7a2fd",
+      "background_offset": 1301614,
+      "characters": 77825
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_fa.cpp",
+      "sha256": "fd4fa4010e89bad1c7c4dd4ac710353693e75e4787b5d30c16192d80dd149b49",
+      "background_offset": 1379439,
+      "characters": 48519
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_rows.cpp",
+      "sha256": "878c849d58f396135c8a38e3a0b99abbd8468865a8575d406d0cc8dcac9292ff",
+      "background_offset": 1427958,
+      "characters": 12676
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_sdpa.cpp",
+      "sha256": "8ea6df9fd299422a13692b907629e55a5aaadb8908345ced7124243dc939d2c8",
+      "background_offset": 1440634,
+      "characters": 7290
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_seg.cpp",
+      "sha256": "265417a728503b3b3eed90fd83c1b9e330bf646e1e7dd63e678eb217b1a87383",
+      "background_offset": 1447924,
+      "characters": 9614
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_sel.cpp",
+      "sha256": "94b01aafabd9740bbdbde128edf1f7b15413ff10c44e4ba6f4f0258545f33a95",
+      "background_offset": 1457538,
+      "characters": 19872
+    },
+    {
+      "relative_path": "src/kernels/attention/gqa_staged.cpp",
+      "sha256": "ffedf61a9041480ffb98adbeb31e5735d7592377d6f4c310bd717bf9e49b0963",
+      "background_offset": 1477410,
+      "characters": 16023
+    },
+    {
+      "relative_path": "src/kernels/attention/kv_copy.cpp",
+      "sha256": "3e1df18fa923c010b1af5130cc03e3bb5203e8327f50e308fad81bb59c90b0d4",
+      "background_offset": 1493433,
+      "characters": 1215
+    },
+    {
+      "relative_path": "src/kernels/attention/qsa.cpp",
+      "sha256": "71f53f049ef306d056d7767f284f68e18441cc505f1e40d98bff4c8877539213",
+      "background_offset": 1494648,
+      "characters": 103339
+    },
+    {
+      "relative_path": "src/kernels/attention/qsa_ref.cpp",
+      "sha256": "3ce819b7d83e8f08be657940180521c4d7499fef641e3a29a7b3a23278ce3229",
+      "background_offset": 1597987,
+      "characters": 10916
+    },
+    {
+      "relative_path": "src/kernels/comm/wire.cpp",
+      "sha256": "4cbdc4f0a859fa6c6fc838b7f15899e6218984db45542a89db413f831535cae0",
+      "background_offset": 1608903,
+      "characters": 54197
+    },
+    {
+      "relative_path": "src/kernels/drafter/dflash.cpp",
+      "sha256": "64697542fc2241513f8fd09e0b572dca8c1e44fc57f94bac99c23d4ea675f3b8",
+      "background_offset": 1663100,
+      "characters": 53698
+    },
+    {
+      "relative_path": "src/kernels/drafter/dspine.cpp",
+      "sha256": "5b7b995ccc88719e265eaab25c4a64e86f3c8e0d2ecfbe34ae017a591df274b2",
+      "background_offset": 1716798,
+      "characters": 25994
+    },
+    {
+      "relative_path": "src/kernels/drafter/mtp.cpp",
+      "sha256": "6aef3c6c1c7bf801afe6bb3a244654ffc994999268da017fb481ad290c46aba2",
+      "background_offset": 1742792,
+      "characters": 2330
+    },
+    {
+      "relative_path": "src/kernels/embed/embed_aff.cpp",
+      "sha256": "18f3ddad1b73ffa0db2cced78f6f5f9271fe8ca6425efc5e0cdfcc069f34e659",
+      "background_offset": 1745122,
+      "characters": 2454
+    },
+    {
+      "relative_path": "src/kernels/embed/ple.cpp",
+      "sha256": "e284a46d399fc49261271b65628283c8622c1a2072edacb2e2d26001176c4bd2",
+      "background_offset": 1747576,
+      "characters": 18459
+    },
+    {
+      "relative_path": "src/kernels/embed/ple_ref.cpp",
+      "sha256": "9aa71b1c7bdded4f7fce1cdf9f3cc0ca29cb5bbb48ae8d4f22f1942bdb973fae",
+      "background_offset": 1766035,
+      "characters": 5311
+    },
+    {
+      "relative_path": "src/kernels/encoder/vit.cpp",
+      "sha256": "b01a2accbfef4d209ee77716aad0b5d27af477dfc4b3b7cf4f22100a20e81d16",
+      "background_offset": 1771346,
+      "characters": 3450
+    },
+    {
+      "relative_path": "src/kernels/encoder/vit_onednn.cpp",
+      "sha256": "d3f5552e50c6627ee3c66834a54ef14da6bf0f7f5b3d6ad54789802671565284",
+      "background_offset": 1774796,
+      "characters": 7214
+    },
+    {
+      "relative_path": "src/kernels/encoder/vit_ref.cpp",
+      "sha256": "bc8ab27894d937087dca1a12e084141b4860aa52b6ece5eef316f0c9057aac6e",
+      "background_offset": 1782010,
+      "characters": 2572
+    },
+    {
+      "relative_path": "src/kernels/gemm/dense.cpp",
+      "sha256": "85f58fbccf0d1c20022d391cf65312bb909ca90ea7d93328021fe77a4863829d",
+      "background_offset": 1784582,
+      "characters": 27643
+    },
+    {
+      "relative_path": "src/kernels/gemm/int8_gemm.cpp",
+      "sha256": "4019a5a3c91ac6bb67577d8e2c170001cc5c0543a8b84a4ca3d55e59d7a0a116",
+      "background_offset": 1812225,
+      "characters": 4383
+    },
+    {
+      "relative_path": "src/kernels/gemm/lora.cpp",
+      "sha256": "a239435c1a06a5d94ee2c091788217ad92a576046aa47c42e1206daa64168e09",
+      "background_offset": 1816608,
+      "characters": 3310
+    },
+    {
+      "relative_path": "src/kernels/gemm/lora_ref.cpp",
+      "sha256": "c6059e2bea456e82a51872249c9e71ed05d117eec0ee63b8c0d60e2dea90602b",
+      "background_offset": 1819918,
+      "characters": 1114
+    },
+    {
+      "relative_path": "src/kernels/gemm/mlp.cpp",
+      "sha256": "f02c9743c72d597255c98cd0498e8fc889c3f9e121e615b837da617752f6edd1",
+      "background_offset": 1821032,
+      "characters": 2543
+    },
+    {
+      "relative_path": "src/kernels/gemm/onednn_pf.cpp",
+      "sha256": "6efeed908ae79a07fef94c672d770e5b19e574fa9d239fde4b595a421680ec01",
+      "background_offset": 1823575,
+      "characters": 22049
+    },
+    {
+      "relative_path": "src/kernels/gemm/pf_dense.cpp",
+      "sha256": "52a0bd23c5cc6b6e28d12227d0ddd2bd7b7ea661f56be84dc2aa1984691d98cf",
+      "background_offset": 1845624,
+      "characters": 81570
+    },
+    {
+      "relative_path": "src/kernels/gemm/w4a16_gemm.cpp",
+      "sha256": "96e049e972357e91d74e03db67d5733841f3749e73c7f5921ebd51156d547b5f",
+      "background_offset": 1927194,
+      "characters": 35651
+    },
+    {
+      "relative_path": "src/kernels/gemm/w4a16_rows.cpp",
+      "sha256": "fdced532248727ebbee27e660fd50cc7ef3026d88353673c552471889fdaf319",
+      "background_offset": 1962845,
+      "characters": 78136
+    },
+    {
+      "relative_path": "src/kernels/gemm/w4kn_rows.cpp",
+      "sha256": "6eca41930bbbe2306d9b6b690cf181888edf583caff7cd2656e3023ef9683995",
+      "background_offset": 2040981,
+      "characters": 7812
+    },
+    {
+      "relative_path": "src/kernels/head/head.cpp",
+      "sha256": "836d896d9f09a2fbf2968889bc4631b633c02b52c0a839bf813762644221108b",
+      "background_offset": 2048793,
+      "characters": 19771
+    },
+    {
+      "relative_path": "src/kernels/head/logprob.cpp",
+      "sha256": "fe248301e77b044a5ae34603b79332897688d8cd8e0ec80e5dae76b219dbdaa2",
+      "background_offset": 2068564,
+      "characters": 7701
+    },
+    {
+      "relative_path": "src/kernels/linear_attention/gdn.cpp",
+      "sha256": "0d611363f616077dc39d15640785758ae5bec25c89002fd9db023ab90c7a88a6",
+      "background_offset": 2076265,
+      "characters": 9198
+    },
+    {
+      "relative_path": "src/kernels/linear_attention/gdn_core16.cpp",
+      "sha256": "3abcec9830a3ff214b32f1e6eb80d845ef3c6f00fb5531fab5237127397589ca",
+      "background_offset": 2085463,
+      "characters": 1202
+    },
+    {
+      "relative_path": "src/kernels/linear_attention/gdn_core8.cpp",
+      "sha256": "45ceb63b09f25611ba7a689169079d126d5c08a7d4203c7614fc8784b0e98175",
+      "background_offset": 2086665,
+      "characters": 2077
+    },
+    {
+      "relative_path": "src/kernels/linear_attention/gdn_rows.cpp",
+      "sha256": "9500afdc9514e0b0c267b62831e878e8c309cbcb86a3f66d078dba4ec27481ff",
+      "background_offset": 2088742,
+      "characters": 29777
+    },
+    {
+      "relative_path": "src/kernels/linear_attention/gdn_scan.cpp",
+      "sha256": "a9c421d4d1720a43a609cf25f43ce53bf480bd6f349ebf2b4792058b7a561715",
+      "background_offset": 2118519,
+      "characters": 25149
+    },
+    {
+      "relative_path": "src/kernels/moe/moe.cpp",
+      "sha256": "ceb4e2d735081285eb5a933cca535c578c327978e859e1cd6d365ad21ed85eda",
+      "background_offset": 2143668,
+      "characters": 122264
+    },
+    {
+      "relative_path": "src/kernels/moe/moe_aff.cpp",
+      "sha256": "1b3533919bcb766d48c1ea3c22321d6d0f5fa64c5b73705868f99f34b9fef005",
+      "background_offset": 2265932,
+      "characters": 45078
+    },
+    {
+      "relative_path": "src/kernels/moe/moe_aff_rows.cpp",
+      "sha256": "1be4102812220d611a0ae4a114f6d47409acde3540db4498943f72831a8fefd9",
+      "background_offset": 2311010,
+      "characters": 13372
+    },
+    {
+      "relative_path": "src/kernels/moe/moe_cpu.cpp",
+      "sha256": "d6b63c4270e3a029597aceae90faf65057704a6ecfdd439100c32ddd796b40c6",
+      "background_offset": 2324382,
+      "characters": 26510
+    },
+    {
+      "relative_path": "src/kernels/moe/moe_rows.cpp",
+      "sha256": "1dabaeb90b47c1cb49945c0b30dd2189e9b40d83b693087755440cc8e3594627",
+      "background_offset": 2350892,
+      "characters": 44223
+    },
+    {
+      "relative_path": "src/kernels/moe/moe_rows_gu.cpp",
+      "sha256": "a8f753d816911092240afa79a5a9306fc14aac729edf1369a5ada734ead6e404",
+      "background_offset": 2395115,
+      "characters": 47533
+    },
+    {
+      "relative_path": "src/kernels/pack.cpp",
+      "sha256": "07ffb38970df035d5dfdb54b534c5b749088cbe2fb7e2b11734022461ae6da74",
+      "background_offset": 2442648,
+      "characters": 19535
+    },
+    {
+      "relative_path": "src/kernels/residual/hc.cpp",
+      "sha256": "a9bc850a08b0e5e01bd327dfc624f7f5468b7ee053a4615b5f25297ee92df9f4",
+      "background_offset": 2462183,
+      "characters": 17438
+    },
+    {
+      "relative_path": "src/kernels/residual/hc_fused.cpp",
+      "sha256": "21c88a6cb93be3d21603253a06505395cf07b4783ec1ba5391d20fe0937b42ce",
+      "background_offset": 2479621,
+      "characters": 40830
+    },
+    {
+      "relative_path": "src/kernels/residual/rmsnorm.cpp",
+      "sha256": "ea4929b7d3fa3b869b32f4fa6b85f95902f85f8486773ffa7ffa2ad501606d4c",
+      "background_offset": 2520451,
+      "characters": 9302
+    },
+    {
+      "relative_path": "src/load/dense_store.cpp",
+      "sha256": "8c746c049b86aad48446a8402f0b4f4dbefdde2f1c4f0cb993236b807a3572cf",
+      "background_offset": 2529753,
+      "characters": 44945
+    },
+    {
+      "relative_path": "src/model/adapter.cpp",
+      "sha256": "bd3b632733c085f6cf15bb6f49a0fee4945b0c1e65e4425a782b8b406a8299fa",
+      "background_offset": 2574698,
+      "characters": 7163
+    },
+    {
+      "relative_path": "src/model/bulk_read.cpp",
+      "sha256": "3593ff468465d574eaad3e47a4562d6625e73d32c7bf6f1dc6c36b843da3c76d",
+      "background_offset": 2581861,
+      "characters": 10459
+    },
+    {
+      "relative_path": "src/model/checkpoint.cpp",
+      "sha256": "30a0b3a68f61a567153ab201a19f97d94475918e4c96e32801cf6f87ec5b03ee",
+      "background_offset": 2592320,
+      "characters": 9444
+    },
+    {
+      "relative_path": "src/model/config.cpp",
+      "sha256": "c838ccf1f757517511390c646315a189de89ec948aaa114d38b34bd7ceb807b1",
+      "background_offset": 2601764,
+      "characters": 4237
+    },
+    {
+      "relative_path": "src/model/kv_spill.cpp",
+      "sha256": "534b3162dd606e5e0d2da399ff4d1e455c5bf43617800218168171fb58daa291",
+      "background_offset": 2606001,
+      "characters": 38475
+    },
+    {
+      "relative_path": "src/model/placement.cpp",
+      "sha256": "6fa0ab6398b6249243d7b46fd88024ba842218031338df5297f034e5cc56e719",
+      "background_offset": 2644476,
+      "characters": 3809
+    },
+    {
+      "relative_path": "src/model/registry.cpp",
+      "sha256": "132c06ff569a09e09d8ac8ac0c4476ba698b2bca8dc8b2c9dbff10fd775b585e",
+      "background_offset": 2648285,
+      "characters": 3008
+    },
+    {
+      "relative_path": "src/model/route_counts.cpp",
+      "sha256": "1349066aa0ae2860606e3648348de80abf1a3f7479310c862a3ef680ff464c13",
+      "background_offset": 2651293,
+      "characters": 1611
+    },
+    {
+      "relative_path": "src/model/route_record.cpp",
+      "sha256": "cbe57bc408daac8b5b8caaf224f408505ad13966e4e02d54668eefe8d9e164b9",
+      "background_offset": 2652904,
+      "characters": 2830
+    },
+    {
+      "relative_path": "src/model/row_reader.cpp",
+      "sha256": "e80e3c34d196c15bd9fad025e07aa548c54fd3c5236e49edde5f2b75777c8ab2",
+      "background_offset": 2655734,
+      "characters": 7384
+    },
+    {
+      "relative_path": "src/model/vision.cpp",
+      "sha256": "f39cf853bf5d1e1a4c3609e956ad5082ff48c64a7030a38604078fefd1a11de0",
+      "background_offset": 2663118,
+      "characters": 20511
+    },
+    {
+      "relative_path": "src/quant/autoround.cpp",
+      "sha256": "e76461ff5a9c9c48eca8a99dcbb29edd086949cc5f1e197f95f85daf18b2de6b",
+      "background_offset": 2683629,
+      "characters": 28505
+    },
+    {
+      "relative_path": "src/quant/autoround_gpu.cpp",
+      "sha256": "92604d42e4f13fc8cc49a66968416a2c5a91f5df9038dbde2d7b59d9b2e479a6",
+      "background_offset": 2712134,
+      "characters": 27797
+    },
+    {
+      "relative_path": "src/quant/calib.cpp",
+      "sha256": "d98291e6dc7c0ac8d732b3d337abad461c4d2e8df992f49062f584e389207986",
+      "background_offset": 2739931,
+      "characters": 17181
+    },
+    {
+      "relative_path": "src/quant/export.cpp",
+      "sha256": "0ef554835a8ac06543f3601724fa6771c5cad9aa78c052471bee06d5e9a12d07",
+      "background_offset": 2757112,
+      "characters": 6223
+    },
+    {
+      "relative_path": "src/quant/parquet.cpp",
+      "sha256": "845c06daf46579a915e345fdf9b4c6d5c4bea6d7ba8080213b8fac0df1126e2b",
+      "background_offset": 2763335,
+      "characters": 17829
+    },
+    {
+      "relative_path": "src/rt/card.cpp",
+      "sha256": "ba1ee5acca42506c8fe9deb18f25d23add4d9e9fb8f3e646fa7dca938f6c37a6",
+      "background_offset": 2781164,
+      "characters": 1182
+    },
+    {
+      "relative_path": "src/rt/device.cpp",
+      "sha256": "f3a7e0f0dbf7ed6fb899a4e08cc1bb86c4d6711348649ed935fa62795b59d3c9",
+      "background_offset": 2782346,
+      "characters": 2514
+    },
+    {
+      "relative_path": "src/rt/fabric.cpp",
+      "sha256": "501de49d5c22cd46c5fb98d5dda980ebf7e22128b6f9dbce75c93ffa83897a62",
+      "background_offset": 2784860,
+      "characters": 4993
+    },
+    {
+      "relative_path": "src/rt/l0.cpp",
+      "sha256": "02c3ad23e3fb54a63b299fcc95f4e45d43314d652384ac574ac1ea61532ec7f0",
+      "background_offset": 2789853,
+      "characters": 19073
+    },
+    {
+      "relative_path": "src/serve/backend.cpp",
+      "sha256": "4689eb49d97a6842f9b9041f764fe711c8aee8f3e968310c5a6ae2790fd47bd3",
+      "background_offset": 2808926,
+      "characters": 19737
+    },
+    {
+      "relative_path": "src/serve/registry.cpp",
+      "sha256": "8aefd4b1d99bda7c130da8a79af12711d95ec71c127e246aff83aa6447876ecd",
+      "background_offset": 2828663,
+      "characters": 2147
+    },
+    {
+      "relative_path": "src/server/http.cpp",
+      "sha256": "7a2ff6f51957f1a7f5896fa69285a52401d4bb38d957192fac44116400a7b7bc",
+      "background_offset": 2830810,
+      "characters": 10603
+    },
+    {
+      "relative_path": "src/server/responses.cpp",
+      "sha256": "7065c004ff0228f904ff6590b8d35e0207a7a47e670b59f0ae9d90f8aff4adfa",
+      "background_offset": 2841413,
+      "characters": 25922
+    },
+    {
+      "relative_path": "src/server/server.cpp",
+      "sha256": "91973cfd5e20bd45ccec7f3151518f34e5444e35f29fab55cc70dd667079093a",
+      "background_offset": 2867335,
+      "characters": 101780
+    },
+    {
+      "relative_path": "src/text/chat/formats.cpp",
+      "sha256": "1e716e923ea907b6687e45df961317584408fb3c3028c03386901bea9f31d7f9",
+      "background_offset": 2969115,
+      "characters": 14596
+    },
+    {
+      "relative_path": "src/text/chat/parse_args.cpp",
+      "sha256": "4f985f2a1ab4537f99eaa615a9e73ce643f28eb1d3f6e44d47fd98e010f384c6",
+      "background_offset": 2983711,
+      "characters": 9969
+    },
+    {
+      "relative_path": "src/text/chat/parser_glm47.cpp",
+      "sha256": "173a32a1c34164e24ad376665a5e2ec2cc56c268d0d4f3d72a407e21bf7d304d",
+      "background_offset": 2993680,
+      "characters": 7739
+    },
+    {
+      "relative_path": "src/text/chat/parser_qwen3.cpp",
+      "sha256": "9cfffd1ece5f5a76004806703b3ba1fb034e44e15a9f77c6f0ca1a96c42b626c",
+      "background_offset": 3001419,
+      "characters": 7356
+    },
+    {
+      "relative_path": "src/text/chat/request.cpp",
+      "sha256": "bff007be9dc2618565732b4aa2ba510083b21441df9fe95135940fba73a39cb5",
+      "background_offset": 3008775,
+      "characters": 18621
+    },
+    {
+      "relative_path": "src/text/chat/template_flint.cpp",
+      "sha256": "2e9920c336e7fc89d1c74f1cd47b54feefbdd3215a3785715c495489a5cde157",
+      "background_offset": 3027396,
+      "characters": 3910
+    },
+    {
+      "relative_path": "src/text/chat/template_nanbeige.cpp",
+      "sha256": "66b694476c1bb9db1a1998aae94f7555b0cd49fb179d9a96aa9e0db7f5799012",
+      "background_offset": 3031306,
+      "characters": 8415
+    },
+    {
+      "relative_path": "src/text/chat/template_qwen38.cpp",
+      "sha256": "eb5b000f4a8007ed4acc265b0646e0cf3adba3cc3bfefa46345f4a8b933ad75a",
+      "background_offset": 3039721,
+      "characters": 6808
+    },
+    {
+      "relative_path": "src/text/chat/template_qwen4.cpp",
+      "sha256": "725fafe94eda560d93537179796f3d5f9ce3cda9a87a0c6bddfea83f6a093f9e",
+      "background_offset": 3046529,
+      "characters": 14334
+    },
+    {
+      "relative_path": "src/text/chat_registry.cpp",
+      "sha256": "7f2ee7c689a086e8855fac65eec93bf891eea9c0a5e1dc7518cde8b6680098f2",
+      "background_offset": 3060863,
+      "characters": 4194
+    },
+    {
+      "relative_path": "src/text/jinja.cpp",
+      "sha256": "cd8317c62c1e7170d32e07312c8314bdc1bac34ac09a2454597c09e34b21e6bb",
+      "background_offset": 3065057,
+      "characters": 83832
+    },
+    {
+      "relative_path": "src/text/json_constraint.cpp",
+      "sha256": "97b26fb5875971043e596b31fae19a4fd8d2879a0bff43a40d373b5bc2197b77",
+      "background_offset": 3148889,
+      "characters": 33484
+    },
+    {
+      "relative_path": "src/text/tokenizer.cpp",
+      "sha256": "6526db2ab16710e98dbc534732fba6593eb95a5add14c992ec757fd4683e93ba",
+      "background_offset": 3182373,
+      "characters": 44742
+    },
+    {
+      "relative_path": "src/text/unicode.cpp",
+      "sha256": "4513404eae7449ce0ff2c2a4c7a5a4247ac805f7f37c6034e5f8fccd14daacf1",
+      "background_offset": 3227115,
+      "characters": 8816
+    },
+    {
+      "relative_path": "src/util/cards.cpp",
+      "sha256": "62e711485526ca20fa18a56b705050d31b855da98b13bc0d9507d494148e6b0e",
+      "background_offset": 3235931,
+      "characters": 4395
+    },
+    {
+      "relative_path": "src/util/fetch.cpp",
+      "sha256": "508b6958462cf053bbe24e682f88b8305708eef04466dcac240c0073cf1534d6",
+      "background_offset": 3240326,
+      "characters": 15299
+    },
+    {
+      "relative_path": "src/util/http.cpp",
+      "sha256": "0db55a003751b66f980d2c64cc212789f490fe1bc5482579409c7484136bcd52",
+      "background_offset": 3255625,
+      "characters": 4491
+    },
+    {
+      "relative_path": "src/util/image.cpp",
+      "sha256": "cacd23dbd0c1440661ded02c1967579b7aaf4aaa829f663d8af4154596be1443",
+      "background_offset": 3260116,
+      "characters": 7215
+    },
+    {
+      "relative_path": "src/util/image_jpeg.cpp",
+      "sha256": "81021e2bced747cad54431506756bbc5378f56ac6e2ec55a2aec44d528be4d64",
+      "background_offset": 3267331,
+      "characters": 22949
+    },
+    {
+      "relative_path": "src/util/image_png.cpp",
+      "sha256": "0490e12a9d030788f4d09274a57cf45838c261b7603cfee6dd008e28e9740784",
+      "background_offset": 3290280,
+      "characters": 14957
+    },
+    {
+      "relative_path": "src/util/json.cpp",
+      "sha256": "d1e7f2179332198e52619d64fa71aeaccc9fac90f8703fbf4acaba2279c3c814",
+      "background_offset": 3305237,
+      "characters": 15711
+    },
+    {
+      "relative_path": "src/util/tls.cpp",
+      "sha256": "51463f89f44e971ce060688511bb577a39e32421af157080fd923d2b2d2f0a64",
+      "background_offset": 3320948,
+      "characters": 10465
+    },
+    {
+      "relative_path": "src/util/video.cpp",
+      "sha256": "4e8ca7682a061f65974c8f3a815af0412490ddc4ae5ba16c1d067fa10d1541e2",
+      "background_offset": 3331413,
+      "characters": 14257
+    }
+  ],
+  "deployment": {
+    "container_id": "e3b41cc53e7d5e810b206b995d4483700cf8100ca6a4b0995585c7465bb44cb6",
+    "container_name": "qwen4-xenithium",
+    "image_id": "sha256:7785d409b8159e4857d253d839e93b54f224d83089f308a1783bcaea30d0dac5",
+    "started_at": "2026-12-05T04:39:01.53921185Z",
+    "modified": false,
+    "model": "qwen4-xenithium",
+    "max_model_len": 262144,
+    "engine": "xenithium",
+    "api_backend": "xenithium",
+    "experimental": true,
+    "engine_build": "ef30542-tokenize1",
+    "engine_source": {
+      "repo": "https://github.com/nxtlvlyt/qwen4-b70-xenithium",
+      "revision": "ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d",
+      "local_patch": "read-only /tokenize endpoint, no generation algorithm changes"
+    },
+    "target": {
+      "repo": "Qwen/Qwen4-35B-A3B",
+      "revision": "849378c8db0d4537b7c6731738147378729d8920",
+      "conversion": "RTN int4 g128 experts, int8 dense at runtime, int8 row-scaled PLE"
+    },
+    "drafter": {
+      "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+      "revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7",
+      "cut": 0
+    },
+    "image_config_digest": "sha256:6878c2bddff8fca10bb18a122b3214bb7f4f086c0c59d56d2fd2aa18b42f6d32",
+    "quantization": "RTN int4 g128 experts, int8 dense at runtime, int8 row-scaled PLE",
+    "weights_verified": true,
+    "speculative_decoding": {
+      "status": "verified",
+      "method": "dflash2+prompt_lookup",
+      "num_speculative_tokens": 7,
+      "evidence": "selected-adaptive-off/startup.log + selected-adaptive-off/serve.sh + selected-adaptive-off/docker-inspect.json"
+    },
+    "configuration": {
+      "slots": 16,
+      "context": 262144,
+      "prefill_chunk": 4096,
+      "sample_threads": 8,
+      "reserve": 1.6,
+      "prefix_cache": true,
+      "prefix_cache_gib": 1,
+      "ple_placement": "file-backed NVMe",
+      "ple_resident": false,
+      "kv": "int8-v4",
+      "drafter_cut": 0,
+      "lookup": 4,
+      "kv_lend_pressure": "lru",
+      "effort_raise": 0,
+      "vision": "off",
+      "moe_cpu": "off",
+      "graphs": true,
+      "adaptive_depth": false,
+      "kv_pool_tokens": 1048576
+    },
+    "gates": {
+      "host": {
+        "passed": 30,
+        "total": 31,
+        "failed": [
+          "thinking-budget-host (documented upstream; disabled feature)"
+        ]
+      },
+      "gpu": {
+        "passed": 9,
+        "total": 10,
+        "failed": [
+          "moe: four cross-path numeric equivalence assertions, under investigation"
+        ]
+      },
+      "failed_moe_numeric_gate": "Four original cross-path equivalence assertions reproduce; no selected-expert-ID/set differences. One BF16 midpoint crossing causes routing-weight drift; other output-only drift persists. No tolerance waiver.",
+      "moe_diagnostic": "moe-diagnostic/diagnosis.json"
+    },
+    "portable_server_command": "xenithium-server --model MODEL_DIR --served-model-name qwen4-xenithium --host 0.0.0.0 --port 8000 --tp 1 --card 0 --context 262144 --slots 16 --kv int8-v4 --kv-pool-tokens auto --reserve 1.6 --vision off --moe-cpu off --graphs 1 --prefill-chunk 4096 --sample-threads 8 --prefix-cache 1 --prefix-cache-gib 1 --kv-lend-pressure lru --drafter 1 --drafter-cut 0 --step-rows 32 --adaptive-depth 0 --lookup 4 --effort-raise 0 --drafter-model DRAFTER_DIR --drafter-feat-tap 1",
+    "runtime": "Xenithium ef30542-tokenize1; source ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d; image sha256:7785d409b8159e4857d253d839e93b54f224d83089f308a1783bcaea30d0dac5; oneAPI 2026.2.0; driver 1.18.40734+8; experimental failed MoE numeric gate; adaptive_depth=0; selected candidate",
+    "receipt_evidence": [
+      "selected-adaptive-off/docker-inspect.json",
+      "selected-adaptive-off/startup.log",
+      "selected-adaptive-off/models.json",
+      "selected-adaptive-off/source-lock.json",
+      "selected-adaptive-off/serve.sh",
+      "selected-adaptive-off/launch.json",
+      "selected-adaptive-off/initial-metrics.prom"
+    ],
+    "receipt_sha256": {
+      "docker-inspect.json": "1f74da631392a5ba09620d48501dd86515bc29c370f709f93367690c91a61f23",
+      "startup.log": "70b7e25299735edc3443944c94194e99fbeaad5102277b9b2e15a4803a21e475",
+      "models.json": "acec49d09c2f78bfb4b70f4319c0750148b2b242d23a2fae1544fc972db67e68",
+      "source-lock.json": "935116618b87d09f4a7881686f40277a1fc342730fc8fcab533f26a41e647efa",
+      "serve.sh": "8fa5063278b336c8deeb1a1a9a8561b627fad46cf47d707e15789eaf1aa64b64",
+      "launch.json": "5c37dce04fd32fc214f6ce6f2a9365d666e8de47296db2b406709e42bc5f61ef",
+      "initial-metrics.prom": "11962dcade0e9a11c8cf1ebcb52c7e0617bac77c8a1f1e23cdceb40eace3134b"
+    },
+    "captured_at": "2026-12-05T04:46:00.220431+00:00",
+    "candidate": "selected-adaptive-off",
+    "selection_evidence": {
+      "controlled_pre_median_tps": 332.95,
+      "controlled_post_median_tps": 337.05,
+      "stress": "2 x120K and2 x240K, all256 output tokens",
+      "parity": "All36 publisher answers match checked-in text",
+      "evidence": "tune-adaptive-off/",
+      "caveat": "Disables adaptive/unequal/confidence-row policy package. Does not isolate timing EMA or rule out NVMe page-cache effects. IO monitor only covered last8.5seconds of controlled post."
+    }
+  },
+  "engine_prefix_cache": "enabled; unique leading nonce per trial; actual cached counts recorded",
+  "caveat": "Separate practical throughput workload, not an accuracy score. Generated code is retained and never executed. Client timing uses speculative content events."
+}

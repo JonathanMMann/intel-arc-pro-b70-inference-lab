@@ -45,5 +45,14 @@ I label my runs as `my measurement` and keep external results and reference cont
 | `b70-qwen38-exl3-prefix-cold-20261016` | my measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 8.224 | no |
 | `b70-qwen38-exl3-prefix-populate-20261016` | my measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 1.562 | no |
 | `b70-qwen38-exl3-prefix-cached-20261016` | my measurement | experimental | Intel Arc Pro B70 | turboderp/Qwen3.8-27B-exl3 / EXL3 XPU vLLM plugin | p17429/g32 | unknown | unknown | 1.591 | no |
+| `b70-qwen4-xenithium-depth-p512-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p512/g256 | 6585.44 | 503.36 | 0.078 | no |
+| `b70-qwen4-xenithium-depth-p8192-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p8192/g256 | 6302.86 | 439.76 | 1.3 | no |
+| `b70-qwen4-xenithium-depth-p32768-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p32768/g256 | 6015.73 | 359.33 | 5.447 | no |
+| `b70-qwen4-xenithium-depth-p65536-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p65536/g256 | 5821.52 | 457.17 | 11.258 | no |
+| `b70-qwen4-xenithium-depth-p120000-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p120000/g256 | 5622.56 | 551.29 | 21.343 | no |
+| `b70-qwen4-xenithium-depth-p192000-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p192000/g256 | 5398.15 | 217.6 | 35.568 | no |
+| `b70-qwen4-xenithium-depth-p240000-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p239999/g256 | 5270.88 | 204.66 | 45.533 | no |
+| `b70-qwen4-xenithium-code-document-120k-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | p120000/g1024 | unknown | 353.61 | 21.583 | no |
+| `b70-qwen4-xenithium-publisher-selected-20261205` | my measurement | experimental | Intel Arc Pro B70 | Qwen/Qwen4-35B-A3B (local Xenithium RTN INT4) / Unofficial Xenithium Qwen4 XPU | punknown/g512 | unknown | 333.2 | 0.035 | no |
 
 Canonical source: [`data/benchmarks.json`](../../data/benchmarks.json).

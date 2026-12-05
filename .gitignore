@@ -1,3 +1,5 @@
 # Raw local benchmark runs require review before publication.
 benchmarks/runs/*
 !benchmarks/runs/.gitkeep
+__pycache__/
+*.py[cod]

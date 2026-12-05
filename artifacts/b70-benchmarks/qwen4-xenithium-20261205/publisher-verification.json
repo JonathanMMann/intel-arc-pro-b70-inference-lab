@@ -1,0 +1,221 @@
+{
+  "valid": true,
+  "measured_requests": 18,
+  "unmeasured_warmups": 1,
+  "errors": 0,
+  "fixed_outputs_512": 18,
+  "all_streams_done": true,
+  "same_as_initial_on": 18,
+  "same_as_checked_in_publisher": 18,
+  "median_decode_tok_s": 333.2,
+  "median_decode_tok_s_excl_first": 332.54999999999995,
+  "case_medians": {
+    "chat-t06": 270.1,
+    "chat-greedy": 288.1,
+    "code-t06": 393.6,
+    "code-greedy": 427.2,
+    "maths-t06": 421.5,
+    "story-t06": 194.6
+  },
+  "records": [
+    {
+      "case": "chat-greedy",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 284.1,
+      "decode_tok_s_excl_first": 283.6,
+      "ttft_s": 0.0345,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "chat-greedy",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 288.2,
+      "decode_tok_s_excl_first": 287.6,
+      "ttft_s": 0.0345,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "chat-greedy",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 288.1,
+      "decode_tok_s_excl_first": 287.5,
+      "ttft_s": 0.0346,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "chat-t06",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 288.5,
+      "decode_tok_s_excl_first": 287.9,
+      "ttft_s": 0.0381,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "chat-t06",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 269.7,
+      "decode_tok_s_excl_first": 269.2,
+      "ttft_s": 0.0349,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "chat-t06",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 270.1,
+      "decode_tok_s_excl_first": 269.6,
+      "ttft_s": 0.0349,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-greedy",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 420.9,
+      "decode_tok_s_excl_first": 420.0,
+      "ttft_s": 0.0345,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-greedy",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 427.6,
+      "decode_tok_s_excl_first": 426.7,
+      "ttft_s": 0.0346,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-greedy",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 427.2,
+      "decode_tok_s_excl_first": 426.3,
+      "ttft_s": 0.0345,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-t06",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 393.6,
+      "decode_tok_s_excl_first": 392.8,
+      "ttft_s": 0.0397,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-t06",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 405.3,
+      "decode_tok_s_excl_first": 404.5,
+      "ttft_s": 0.0347,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "code-t06",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 377.9,
+      "decode_tok_s_excl_first": 377.2,
+      "ttft_s": 0.0347,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "maths-t06",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 407.7,
+      "decode_tok_s_excl_first": 406.9,
+      "ttft_s": 0.0564,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "maths-t06",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 448.7,
+      "decode_tok_s_excl_first": 447.8,
+      "ttft_s": 0.0474,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "maths-t06",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 421.5,
+      "decode_tok_s_excl_first": 420.7,
+      "ttft_s": 0.0474,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "story-t06",
+      "repeat": 1,
+      "completion_tokens": 512,
+      "decode_tok_s": 200.0,
+      "decode_tok_s_excl_first": 199.6,
+      "ttft_s": 0.0332,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "story-t06",
+      "repeat": 2,
+      "completion_tokens": 512,
+      "decode_tok_s": 194.4,
+      "decode_tok_s_excl_first": 194.0,
+      "ttft_s": 0.0306,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    },
+    {
+      "case": "story-t06",
+      "repeat": 3,
+      "completion_tokens": 512,
+      "decode_tok_s": 194.6,
+      "decode_tok_s_excl_first": 194.2,
+      "ttft_s": 0.0306,
+      "cached_tokens": 0,
+      "same_as_initial_on": true,
+      "same_as_checked_in_publisher": true
+    }
+  ],
+  "caveat": "Bounded text-parity/speed reproduction of the publisher's exact18-sample mix, not a full accuracy evaluation. Decode timing uses client content events and can include speculative chunks."
+}

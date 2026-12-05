@@ -1,0 +1,53 @@
+{
+  "schema_version": "decode-depth-run-v1",
+  "run_id": "20261205T044726148771Z_qwen4-xenithium-selected-adaptive-off-depth",
+  "started_at": "2026-12-05T04:47:26.148811+00:00",
+  "base_url": "http://127.0.0.1:8000",
+  "model": "qwen4-xenithium",
+  "suite_version": "openai-decode-depth-v1",
+  "suite_sha256": "84a3ad4c521e931b489e9450d362e749b848d85ac3760a74651e42714511b9ab",
+  "suite": {
+    "version": "openai-decode-depth-v1",
+    "description": "Single-stream completions at tokenizer-calibrated depths; actual token counts and engine cache declaration retained. Unsupported depths are recorded as skipped.",
+    "prompt_depths": [
+      512,
+      8192,
+      32768,
+      65536,
+      120000
+    ],
+    "output_tokens": 256,
+    "repeats": 3,
+    "warmup": 1,
+    "context_margin_tokens": 32
+  },
+  "resolved_depths": [
+    512,
+    8192,
+    32768,
+    65536,
+    120000,
+    192000,
+    240000
+  ],
+  "output_tokens": 256,
+  "repeats": 3,
+  "warmup": 1,
+  "max_model_len": 262144,
+  "context_limit_source": "operator",
+  "context_margin_tokens": 32,
+  "engine_prefix_cache": "enabled",
+  "cache_state_source": "operator declaration; not independently verified",
+  "cache_prompt_request": false,
+  "allow_eos": false,
+  "backend": "xenithium-b70-experimental",
+  "runtime": "Xenithium ef30542-tokenize1; source ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d; image sha256:7785d409b8159e4857d253d839e93b54f224d83089f308a1783bcaea30d0dac5; oneAPI 2026.2.0; driver 1.18.40734+8; experimental failed MoE numeric gate; adaptive_depth=0; selected candidate",
+  "server_command": "xenithium-server --model MODEL_DIR --served-model-name qwen4-xenithium --host 0.0.0.0 --port 8000 --tp 1 --card 0 --context 262144 --slots 16 --kv int8-v4 --kv-pool-tokens auto --reserve 1.6 --vision off --moe-cpu off --graphs 1 --prefill-chunk 4096 --sample-threads 8 --prefix-cache 1 --prefix-cache-gib 1 --kv-lend-pressure lru --drafter 1 --drafter-cut 0 --step-rows 32 --adaptive-depth 0 --lookup 4 --effort-raise 0 --drafter-model DRAFTER_DIR --drafter-feat-tap 1",
+  "request_serialization": "json.dumps(payload, separators=(',', ':'))",
+  "prompt_family": "synthetic cyclic MoE vocabulary with request-specific leading nonce",
+  "finished_at": "2026-12-05T04:56:01.984905+00:00",
+  "tokenizer_request_style": "vllm",
+  "successful_measured_trials": 21,
+  "failed_trials": 0,
+  "skipped_trials": 0
+}

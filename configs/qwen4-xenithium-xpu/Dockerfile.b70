@@ -1,0 +1,12 @@
+FROM xenithium-qwen4:deps
+WORKDIR /opt/xenithium
+COPY source/ /opt/xenithium/
+ENV XEN_ONEAPI=/opt/intel/oneapi/2026.2 \
+    NEO_DIR=/opt/neo-26.44.40734.8 \
+    JOBS=2
+RUN scripts/b70/get-neo-26.44.sh
+RUN bash -c 'set -eo pipefail; source scripts/oneapi-env.sh; cmake -S . -B build -G Ninja -DCMAKE_CXX_COMPILER=icpx -DCMAKE_BUILD_TYPE=Release -DXENITHIUM_LINK_JOBS=2 -DXENITHIUM_BUILD_REV=ef30542-tokenize1'
+RUN scripts/b70/build.sh --test
+LABEL org.xenithium=1
+ENV ZE_ENABLE_VALIDATION_LAYER=0
+ENTRYPOINT ["bash"]

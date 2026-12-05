@@ -1,0 +1,9 @@
+{
+  "depth_file": "20261205T044726148771Z_qwen4-xenithium-selected-adaptive-off-depth.jsonl",
+  "source_unredacted_sha256": "08839db1bd3188e94b79fc5493dddf397631c7bcef553a71c82424796a192625",
+  "export_before_example_path_redaction_sha256": "08839db1bd3188e94b79fc5493dddf397631c7bcef553a71c82424796a192625",
+  "export_sha256": "b24bb69e6a35914f834411a3e5b0133a9ad5012d70ca9fb9a84e0a245f046761",
+  "example_home_path_occurrences": 33,
+  "other_redactions": "Machine-specific workspace prefixes replaced with placeholders in public artifacts",
+  "timing_and_token_usage_changed": false
+}

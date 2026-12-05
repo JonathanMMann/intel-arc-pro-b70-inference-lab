@@ -1,0 +1,423 @@
+{
+  "valid": true,
+  "rows": 36,
+  "errors": 0,
+  "stream_done": 36,
+  "short_eos_completions": 18,
+  "cache_counts_available": 36,
+  "cached_tokens_total": 31488,
+  "groups": [
+    {
+      "cell": "chat_p512_g128_single",
+      "trials": 3,
+      "completion_tokens": [
+        87,
+        87,
+        87
+      ],
+      "median_ttft_s": 0.078297,
+      "median_legacy_decode_tps": 310.6482
+    },
+    {
+      "cell": "completions_p512_g128_single",
+      "trials": 3,
+      "completion_tokens": [
+        128,
+        128,
+        128
+      ],
+      "median_ttft_s": 0.069167,
+      "median_legacy_decode_tps": 776.4795
+    },
+    {
+      "cell": "chat_p8192_g128_single",
+      "trials": 3,
+      "completion_tokens": [
+        112,
+        112,
+        112
+      ],
+      "median_ttft_s": 0.023946,
+      "median_legacy_decode_tps": 282.4818
+    },
+    {
+      "cell": "completions_p8192_g128_single",
+      "trials": 3,
+      "completion_tokens": [
+        128,
+        128,
+        128
+      ],
+      "median_ttft_s": 0.582718,
+      "median_legacy_decode_tps": 737.2584
+    },
+    {
+      "cell": "chat_p512_g128_parallel4",
+      "trials": 12,
+      "completion_tokens": [
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87,
+        87
+      ],
+      "median_ttft_s": 0.117069,
+      "median_legacy_decode_tps": 162.82565
+    },
+    {
+      "cell": "completions_p512_g128_parallel4",
+      "trials": 12,
+      "completion_tokens": [
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128,
+        128
+      ],
+      "median_ttft_s": 0.20192,
+      "median_legacy_decode_tps": 297.4405
+    }
+  ],
+  "http_accounting": [
+    {
+      "receipt": "http-audit/57fb94dc33854cb39fbbae49acc09eb2.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/321da727af884848912f805c88988d70.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/c5ca1a655f6d4d03a0a0c61175a9d0ef.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/aee631d22f7e4eb3a5159c11d9d1ed10.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/631ba2f64fb54d8eb58f193b0eab5b7d.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/a5aee2c8eb214e6e8fdcde440047f7ec.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/c04d7281f7c542efb25b5bfa4a5a7a19.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 8215,
+      "completion_tokens": 112,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/14913d97be2a4459a2b2c455b7a59ff9.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 8215,
+      "completion_tokens": 112,
+      "cached_tokens": 8192,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/9ce43a5d437c4ed69e7482318c826da1.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 8215,
+      "completion_tokens": 112,
+      "cached_tokens": 8192,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/9dfec5aab87d4f9c94eb4fd72c6832cc.json",
+      "endpoint": "completions",
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "cached_tokens": 512,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/2f9b07b48450424183c350e3e61274db.json",
+      "endpoint": "completions",
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "cached_tokens": 4608,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/244083358b0248b3b58e12afea4729b0.json",
+      "endpoint": "completions",
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "cached_tokens": 4608,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/01d99265d8b84b3b84d4b7e883adb867.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/d567aabf1c6940868c4fad39ae9b6767.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 0,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/efc512a75eb64489a1d8a341f71d0aac.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/bf25e5447b5f4393a4ca3e4e5825514d.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/5e346751216e4543892089454c36ed7a.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/dea840b59a7e416f96b45556dc18bab7.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/1d141bbd709c4ec69f2d92f25d9c0611.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/6962f4cf5e204611becff0e886201afb.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/e66e5d675d9f4c4a81cf85a36d56e8e5.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/0698f7c5e6ab467e8cf3589b3eda6c3d.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/0f268adc50684cda97e9a97a32c7bc90.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/12f8d7b89e9742b0b623d4551d181705.json",
+      "endpoint": "chat/completions",
+      "prompt_tokens": 535,
+      "completion_tokens": 87,
+      "cached_tokens": 448,
+      "finish_reason": "stop",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/5bb3f736c40d4be2a52467bf5c11dece.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/c52550f771c4414c89f3a43a1f0dc113.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/a814706f29b948dd9ed38cc6cf3ce218.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 448,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/474f32173c364eebbf6f5f2e14f4d575.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 448,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/96bdfc1a590e46c3924c393c4693a9cd.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/72a3d1e356864cc2bd12b56e816788a8.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/7036d07a8de04415bd6b77dec9dc573f.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/f3a105e37f114ac2b4ea465fbdcb4cb6.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/cc5edfe9ff3b41a394c1b329dfb3af5c.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/4c61a075c93b477792007766d77efa57.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/5e3f966edd5e48609fbe3ddaa9123ae6.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    },
+    {
+      "receipt": "http-audit/be4d81a4eb0b45c29948454beb02bff7.json",
+      "endpoint": "completions",
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "cached_tokens": 0,
+      "finish_reason": "length",
+      "stream_done": true
+    }
+  ],
+  "canonical_jsonl": "xenithium-qwen4/runs/selected-adaptive-off/repo-suite/20261205T044650Z_qwen4-xenithium-selected-adaptive-off.jsonl",
+  "canonical_sha256": "27ae52634bc4599acf4b67a88731231df438a61493292bfd56d682c74dd2b5f9"
+}

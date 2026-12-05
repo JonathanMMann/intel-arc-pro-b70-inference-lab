@@ -1,0 +1,772 @@
+{
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "qwen4-xenithium",
+        "object": "model",
+        "created": 1796445968,
+        "owned_by": "xenithium",
+        "root": "qwen4-xenithium",
+        "parent": null,
+        "max_model_len": 262144,
+        "slots": 16,
+        "kv_layout": "pool",
+        "kv_pool_tokens": 1048576,
+        "tensor_parallel": 1,
+        "devices": [
+          {
+            "name": "Intel(R) Arc(TM) Pro B70 Graphics",
+            "memory_bytes": 33557450752,
+            "memory_gb": 32,
+            "pci": "0000:03:00.0",
+            "driver": "1.18.40734+8"
+          }
+        ],
+        "build": "ef30542-tokenize1",
+        "oneapi": "2026.2.0",
+        "drafter": "dflash2",
+        "machine": {
+          "os": "Ubuntu 26.04.1 LTS",
+          "kernel": "6.18.49-1-MANJARO",
+          "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+          "cpu_threads": 16,
+          "memory_gib": 31
+        }
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "model-identity",
+      "ok": true
+    },
+    {
+      "name": "off-count-and-answer",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Return only the integer 42, the answer to 6 times 7."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 256,
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "preserve_thinking": true
+        }
+      },
+      "count": {
+        "count": 40,
+        "max_model_len": 262144,
+        "tokens": [
+          248045,
+          8678,
+          198,
+          24342,
+          286,
+          4879,
+          369,
+          716,
+          310,
+          974,
+          13,
+          248046,
+          198,
+          248045,
+          846,
+          198,
+          5423,
+          1132,
+          279,
+          7308,
+          220,
+          19,
+          17,
+          11,
+          279,
+          4087,
+          310,
+          220,
+          21,
+          2942,
+          220,
+          22,
+          13,
+          248046,
+          198,
+          248045,
+          74455,
+          198,
+          248068,
+          248069
+        ]
+      },
+      "response": {
+        "id": "chatcmpl-fabd47ad3fe91a5c7e2c73005e2b380e",
+        "object": "chat.completion",
+        "created": 1796445968,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "42",
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 40,
+          "total_tokens": 43,
+          "completion_tokens": 3,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "low-count-and-answer",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Return only the integer 42, the answer to 6 times 7."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 256,
+        "chat_template_kwargs": {
+          "enable_thinking": true,
+          "preserve_thinking": true
+        },
+        "reasoning_effort": "low"
+      },
+      "count": {
+        "count": 39,
+        "max_model_len": 262144,
+        "tokens": [
+          248045,
+          8678,
+          198,
+          24342,
+          286,
+          4879,
+          369,
+          716,
+          310,
+          3238,
+          13,
+          248046,
+          198,
+          248045,
+          846,
+          198,
+          5423,
+          1132,
+          279,
+          7308,
+          220,
+          19,
+          17,
+          11,
+          279,
+          4087,
+          310,
+          220,
+          21,
+          2942,
+          220,
+          22,
+          13,
+          248046,
+          198,
+          248045,
+          74455,
+          198,
+          248068
+        ]
+      },
+      "response": {
+        "id": "chatcmpl-967518bfccfcdcfb78468bf04a569354",
+        "object": "chat.completion",
+        "created": 1796445968,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "42",
+              "reasoning": "The user asks to return only the integer 42. 6 times 7 is 42. Just output 42.",
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 39,
+          "total_tokens": 71,
+          "completion_tokens": 32,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "high-count-and-answer",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Return only the integer 42, the answer to 6 times 7."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 256,
+        "chat_template_kwargs": {
+          "enable_thinking": true,
+          "preserve_thinking": true
+        },
+        "reasoning_effort": "high"
+      },
+      "count": {
+        "count": 39,
+        "max_model_len": 262144,
+        "tokens": [
+          248045,
+          8678,
+          198,
+          24342,
+          286,
+          4879,
+          369,
+          716,
+          310,
+          1496,
+          13,
+          248046,
+          198,
+          248045,
+          846,
+          198,
+          5423,
+          1132,
+          279,
+          7308,
+          220,
+          19,
+          17,
+          11,
+          279,
+          4087,
+          310,
+          220,
+          21,
+          2942,
+          220,
+          22,
+          13,
+          248046,
+          198,
+          248045,
+          74455,
+          198,
+          248068
+        ]
+      },
+      "response": {
+        "id": "chatcmpl-3282d6c7df38496b9132842d8ae1bf2d",
+        "object": "chat.completion",
+        "created": 1796445969,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "42",
+              "reasoning": "The user asks to return only the integer 42. So I should output just \"42\".",
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 39,
+          "total_tokens": 64,
+          "completion_tokens": 25,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "distinct-reasoning-prompts",
+      "ok": true
+    },
+    {
+      "name": "323",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Compute 17 * 19. Return only 323."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 64,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "response": {
+        "id": "chatcmpl-b58fc6f6d8d86a52fbcf0d2249e2dcea",
+        "object": "chat.completion",
+        "created": 1796445969,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "323",
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 39,
+          "total_tokens": 43,
+          "completion_tokens": 4,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "Paris",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "What is the capital of France? Reply only Paris."
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 64,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "response": {
+        "id": "chatcmpl-c2314fd1a2b1c28a9f2a46800c694693",
+        "object": "chat.completion",
+        "created": 1796445969,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "Paris.",
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 34,
+          "total_tokens": 37,
+          "completion_tokens": 3,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "native-tool-parser",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Use the lookup_weather tool to get the weather in Paris. Do not answer without calling the tool."
+          }
+        ],
+        "tools": [
+          {
+            "type": "function",
+            "function": {
+              "name": "lookup_weather",
+              "description": "Get weather for a city.",
+              "parameters": {
+                "type": "object",
+                "properties": {
+                  "city": {
+                    "type": "string"
+                  }
+                },
+                "required": [
+                  "city"
+                ]
+              }
+            }
+          }
+        ],
+        "tool_choice": "auto",
+        "temperature": 0,
+        "max_tokens": 256,
+        "chat_template_kwargs": {
+          "enable_thinking": false,
+          "preserve_thinking": true
+        }
+      },
+      "count": {
+        "count": 186,
+        "max_model_len": 262144,
+        "tokens": [
+          248045,
+          8678,
+          198,
+          24342,
+          286,
+          4879,
+          369,
+          716,
+          310,
+          974,
+          13,
+          271,
+          2,
+          13455,
+          271,
+          2523,
+          1189,
+          1562,
+          799,
+          466,
+          777,
+          5568,
+          310,
+          7543,
+          440,
+          279,
+          1156,
+          3134,
+          13,
+          271,
+          2523,
+          513,
+          3766,
+          440,
+          709,
+          31548,
+          2785,
+          361,
+          15449,
+          1419,
+          15449,
+          29,
+          11535,
+          9212,
+          25,
+          198,
+          27,
+          15449,
+          29,
+          198,
+          4754,
+          1267,
+          763,
+          328,
+          1628,
+          487,
+          328,
+          1628,
+          763,
+          5046,
+          591,
+          763,
+          328,
+          20377,
+          67017,
+          487,
+          328,
+          4532,
+          763,
+          328,
+          1882,
+          8831,
+          364,
+          264,
+          3177,
+          10152,
+          328,
+          13390,
+          763,
+          5046,
+          1267,
+          763,
+          328,
+          1640,
+          487,
+          328,
+          12811,
+          763,
+          5046,
+          8656,
+          763,
+          5046,
+          1267,
+          763,
+          328,
+          889,
+          8934,
+          2069,
+          328,
+          6081,
+          763,
+          4241,
+          8656,
+          1293,
+          72964,
+          198,
+          510,
+          15449,
+          29,
+          271,
+          2592,
+          488,
+          4992,
+          310,
+          1562,
+          264,
+          709,
+          11,
+          958,
+          6681,
+          411,
+          3443,
+          25,
+          198,
+          248058,
+          198,
+          27,
+          1628,
+          1126,
+          1628,
+          11163,
+          13118,
+          198,
+          27,
+          15704,
+          1126,
+          15704,
+          11163,
+          13118,
+          198,
+          90,
+          15704,
+          18509,
+          92,
+          198,
+          510,
+          15704,
+          29,
+          198,
+          510,
+          1628,
+          29,
+          198,
+          248059,
+          248046,
+          198,
+          248045,
+          846,
+          198,
+          9947,
+          279,
+          18054,
+          67017,
+          5224,
+          310,
+          615,
+          279,
+          8831,
+          303,
+          11751,
+          13,
+          3054,
+          524,
+          4087,
+          1973,
+          7842,
+          279,
+          5224,
+          13,
+          248046,
+          198,
+          248045,
+          74455,
+          198,
+          248068,
+          248069
+        ]
+      },
+      "response": {
+        "id": "chatcmpl-011a8b6d6d45e837afecd19a9dd1ff23",
+        "object": "chat.completion",
+        "created": 1796445969,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": null,
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": [
+                {
+                  "id": "chatcmpl-tool-7be95626f039c5daddf9744dde43c63e",
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_weather",
+                    "arguments": "{\"city\": \"Paris\"}"
+                  }
+                }
+              ]
+            },
+            "logprobs": null,
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 186,
+          "total_tokens": 213,
+          "completion_tokens": 27,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    },
+    {
+      "name": "prefix-cache-hit",
+      "ok": true,
+      "request": {
+        "model": "qwen4-xenithium",
+        "messages": [
+          {
+            "role": "user",
+            "content": "Read this reference document, then reply only READY.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\nA reference sentence about safe database maintenance.\n"
+          }
+        ],
+        "temperature": 0,
+        "max_tokens": 16,
+        "chat_template_kwargs": {
+          "enable_thinking": false
+        }
+      },
+      "first": {
+        "id": "chatcmpl-5531965704f976bf5b6cc24b7c45861b",
+        "object": "chat.completion",
+        "created": 1796445969,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "READY",
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 4642,
+          "total_tokens": 4644,
+          "completion_tokens": 2,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      },
+      "second": {
+        "id": "chatcmpl-68d3726adabb570f037ae749195ba58d",
+        "object": "chat.completion",
+        "created": 1796445970,
+        "model": "qwen4-xenithium",
+        "system_fingerprint": "fp_59adb9e119a414b8",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "READY",
+              "reasoning": null,
+              "refusal": null,
+              "tool_calls": []
+            },
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 4642,
+          "total_tokens": 4644,
+          "completion_tokens": 2,
+          "prompt_tokens_details": {
+            "cached_tokens": 4544
+          }
+        }
+      }
+    }
+  ],
+  "valid": true
+}
