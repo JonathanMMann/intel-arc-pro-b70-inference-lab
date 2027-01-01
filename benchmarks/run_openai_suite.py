@@ -10,6 +10,7 @@ import argparse
 import concurrent.futures
 import datetime as dt
 import json
+import os
 import platform
 import statistics
 import subprocess
@@ -26,10 +27,19 @@ def now() -> str:
     return dt.datetime.now(dt.timezone.utc).replace(microsecond=0).isoformat()
 
 
+def request_headers(accept: str = "application/json") -> dict[str, str]:
+    """Keep the optional local-server credential out of run metadata."""
+    headers = {"Accept": accept, "Content-Type": "application/json"}
+    key = os.environ.get("INFERENCE_BENCH_API_KEY")
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+    return headers
+
+
 def model_for(base: str, supplied: str | None, timeout: float) -> str:
     if supplied:
         return supplied
-    request = urllib.request.Request(base + "/v1/models", headers={"Accept": "application/json"})
+    request = urllib.request.Request(base + "/v1/models", headers=request_headers())
     with urllib.request.urlopen(request, timeout=timeout) as response:
         models = json.loads(response.read().decode("utf-8")).get("data", [])
     if not models:
@@ -54,7 +64,7 @@ def trial(base: str, model: str, cell: dict[str, Any], timeout: float, chat_temp
     payload.update({"temperature": 0, "stream": True, "stream_options": {"include_usage": True}, "cache_prompt": False})
     started, first, chars, usage, error = time.perf_counter(), None, 0, None, None
     try:
-        request = urllib.request.Request(base + path, data=json.dumps(payload).encode(), method="POST", headers={"Accept": "text/event-stream", "Content-Type": "application/json"})
+        request = urllib.request.Request(base + path, data=json.dumps(payload).encode(), method="POST", headers=request_headers("text/event-stream"))
         with urllib.request.urlopen(request, timeout=timeout) as response:
             for raw in response:
                 line = raw.decode("utf-8", errors="replace").strip()
@@ -78,6 +88,8 @@ def trial(base: str, model: str, cell: dict[str, Any], timeout: float, chat_temp
     return {"cell": cell["id"], "endpoint": endpoint, "requested_prompt_tokens": prompt_size, "requested_output_tokens": output_size,
             "cache_prompt": False, "started_at": now(), "elapsed_s": round(ended-started, 6),
             "ttft_s": None if first is None else round(first-started, 6), "completion_tokens": tokens,
+            "prompt_tokens": (usage or {}).get("prompt_tokens"),
+            "usage": usage,
             "token_count_source": "server_usage" if tokens is not None else "unavailable", "output_chars": chars,
             "decode_tokens_per_s": None if not tokens or first is None else round(tokens / max(ended-first, .000001), 4), "error": error}
 
@@ -114,6 +126,10 @@ def main() -> int:
     parser.add_argument("--backend", default="unknown"); parser.add_argument("--runtime", default="unknown")
     parser.add_argument("--command", default="unknown", help="Review for secrets/private paths before publication")
     parser.add_argument("--chat-template-kwargs", help="Explicit JSON object for chat requests; omitted by default")
+    parser.add_argument("--concurrency-sweep", action="store_true", help="Also run the versioned fresh/cached chat sweep after the historical cells")
+    parser.add_argument("--sweep-workload", type=Path, help="Replay an exact saved concurrency workload")
+    parser.add_argument("--sweep-max-model-len", type=int, help="Context ceiling when /v1/models does not advertise it")
+    parser.add_argument("--engine-prefix-cache", choices=["enabled", "disabled", "unknown"], default="unknown", help="Operator declaration for the optional sweep")
     args = parser.parse_args()
     chat_kwargs = None
     if args.chat_template_kwargs is not None:
@@ -132,18 +148,49 @@ def main() -> int:
     args.out_dir.mkdir(parents=True, exist_ok=True); prefix = args.out_dir / run_id
     meta = {"schema_version": "openai-suite-run-v1", "run_id": run_id, "started_at": now(), "base_url": base, "model": model, "suite": str(args.suite), "suite_version": suite.get("version"), "backend": args.backend, "runtime": args.runtime, "server_command": args.command, "repeats": args.repeats, "cache_prompt": False, "hardware": hardware()}
     meta["chat_template_kwargs"] = chat_kwargs
-    records = []
-    for cell in cells:
-        for repeat in range(args.repeats):
-            with concurrent.futures.ThreadPoolExecutor(max_workers=int(cell.get("concurrency", 1))) as pool:
-                for worker, future in enumerate([pool.submit(trial, base, model, cell, args.timeout, chat_kwargs) for _ in range(int(cell.get("concurrency", 1)))], 1):
-                    row = future.result(); row.update({"run_id": run_id, "repeat": repeat+1, "worker": worker}); records.append(row)
-    meta["finished_at"] = now()
+    meta["state"] = "running"
     prefix.with_suffix(".metadata.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")
-    with prefix.with_suffix(".jsonl").open("w") as output:
-        for row in records: output.write(json.dumps(row, sort_keys=True) + "\n")
+    records = []
+    with prefix.with_suffix(".jsonl").open("w", buffering=1) as output:
+        for cell in cells:
+            for repeat in range(args.repeats):
+                with concurrent.futures.ThreadPoolExecutor(max_workers=int(cell.get("concurrency", 1))) as pool:
+                    for worker, future in enumerate([pool.submit(trial, base, model, cell, args.timeout, chat_kwargs) for _ in range(int(cell.get("concurrency", 1)))], 1):
+                        row = future.result(); row.update({"run_id": run_id, "repeat": repeat+1, "worker": worker}); records.append(row)
+                        output.write(json.dumps(row, sort_keys=True) + "\n")
+                report(prefix.with_suffix(".md"), meta, records)
+    meta["finished_at"] = now()
+    meta["state"] = "complete"
+    prefix.with_suffix(".metadata.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")
     report(prefix.with_suffix(".md"), meta, records); print(prefix.with_suffix(".jsonl"))
-    return 0 if all(not row["error"] for row in records) else 2
+    if any(row["error"] for row in records):
+        return 2
+    if args.concurrency_sweep:
+        sweep_out = prefix.parent / (prefix.name + "-concurrency")
+        command = [sys.executable, str(Path(__file__).resolve().parent / "run_concurrency_sweep.py"),
+                   "--url", base, "--model", model, "--out-dir", str(sweep_out),
+                   "--timeout", str(args.timeout), "--engine-prefix-cache", args.engine_prefix_cache,
+                   "--backend", args.backend, "--runtime", args.runtime, "--command", args.command]
+        if args.sweep_workload:
+            command += ["--workload", str(args.sweep_workload)]
+        if args.sweep_max_model_len:
+            command += ["--max-model-len", str(args.sweep_max_model_len)]
+        if chat_kwargs is not None:
+            command += ["--chat-template-kwargs", json.dumps(chat_kwargs)]
+        sweep = {"out_dir": str(sweep_out), "state": "running"}
+        meta["concurrency_sweep"] = sweep
+        prefix.with_suffix(".metadata.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")
+        try:
+            completed = subprocess.run(command, check=False)
+            sweep.update(state="complete" if completed.returncode == 0 else "failed_or_unverified",
+                         returncode=completed.returncode)
+        except BaseException:
+            sweep["state"] = "interrupted"
+            raise
+        finally:
+            prefix.with_suffix(".metadata.json").write_text(json.dumps(meta, indent=2, sort_keys=True) + "\n")
+        return completed.returncode
+    return 0
 
 
 if __name__ == "__main__": raise SystemExit(main())

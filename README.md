@@ -59,6 +59,13 @@ The older Qwen3.8-27B GPTQ MTP4 configuration used a 131,072-token context and F
 
 Single-stream and concurrent measurements are separate. The old GPTQ MTP4 stack had overlap and nondeterminism investigations; their results do not certify the different EXL3 or Qwen4 runtimes. Configured context ceilings likewise remain distinct from tested prompt depths.
 
+The January 1 [Qwen4 AutoRound concurrency run](artifacts/b70-benchmarks/qwen4-autoround-concurrency-20270101/README.md)
+adds a complete C1/C2/C3/C4/C5/C6/C8 fresh/cached sweep and prompt-arrival
+interference measurements on the B70, using Xenithium `4acc33f-tokenize1` and
+the original 100 ms prefill stall budget. The [generated charts and tables](docs/generated/concurrency.md)
+and [web run selector](web/index.html) share canonical result records, with raw
+timing evidence and the [pinned configuration](configs/qwen4-autoround-xenithium-b70/README.md).
+
 ## Experimental Bonsai 2 research
 
 [`research/bonsai2-vllm-xpu/`](research/bonsai2-vllm-xpu/) is a clearly labeled experimental project. It retains packed PQ2_0 inference, native PQ2 linear, FWHT, cyclic GDN, deterministic correctness tests, detailed profiling, and the complete research chronology.
@@ -80,6 +87,7 @@ RTX 3080 Bonsai artifacts are reference controls only. The historical output ide
 Run the offline publication checks from the repository root:
 
 ```bash
+python3 -m pip install -r tools/requirements.txt
 python3 tools/generate_tables.py --check
 python3 tools/validate_repo.py
 ```

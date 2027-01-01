@@ -1,0 +1,24 @@
+{
+  "engine": {
+    "repo": "https://github.com/Niluthon/Xenithium",
+    "revision": "4acc33f37174a05d2a7ad1612480ff121a3c6e0c",
+    "build": "4acc33f-tokenize1"
+  },
+  "model": {
+    "repo": "nxtlvltech/Qwen4-35B-A3B-B-Line-int4",
+    "revision": "031439bdcdaacf3a9ff8b741cd2f23fef68917bd",
+    "quantization": "AutoRound INT4 g128 routed experts; INT8 dense/PLE"
+  },
+  "drafter": {
+    "repo": "RadixArk/Qwen4-35B-A3B-Dflash2",
+    "revision": "cb9d9b21871526620506c9a6fb4d3f5ffff1bdc7"
+  },
+  "tested_image_id": "sha256:20e9569c4a3712bd63ceb4216646d7d9487c9f84f89ae839748d1224f840c2e0",
+  "runtime": "oneAPI2026.2 / NEO26.44.40734.8",
+  "upstream_patch": {
+    "path": "tokenize.patch",
+    "sha256": "f3da38d5687a444cd5aeb5eb9584273fc41ebf93eb09c90c2bb1058e007f257e",
+    "purpose": "Native text-only token count endpoint; generation algorithms unchanged"
+  },
+  "model_weights_id": "98f669903ba207b9f216407331b8a51ddcb94790d8ac3401549662f325b8593f"
+}

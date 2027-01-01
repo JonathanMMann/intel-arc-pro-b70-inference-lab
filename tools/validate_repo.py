@@ -192,6 +192,27 @@ def validate_generated() -> None:
         error(result.stdout.strip() or result.stderr.strip() or "generated-table check failed")
 
 
+def validate_concurrency() -> None:
+    from concurrency_results import aggregate_interference, canonical_records, load, runs
+    data = load(ROOT / "data/benchmarks.json")
+    for run_id, rows in runs(data).items():
+        try:
+            first = rows[0]
+            relative = str(Path(first["provenance"]["evidence"][0]).parent)
+            artifact = ROOT / relative
+            for item in load(artifact / "export-manifest.json")["files"]:
+                if hashlib.sha256((artifact / item["path"]).read_bytes()).hexdigest() != item["export_sha256"]:
+                    error(f"{run_id}: export hash mismatch: {item['path']}")
+            expected = canonical_records(artifact, relative, ROOT / "configs/qwen4-autoround-xenithium-b70",
+                                         first["system_id"], run_id, first["series"]["label"])
+            if sorted(rows, key=lambda r: r["id"]) != sorted(expected, key=lambda r: r["id"]):
+                error(f"{run_id}: canonical series differs from raw timing evidence")
+            if aggregate_interference(artifact / "interference") != load(artifact / "interference/aggregate.json"):
+                error(f"{run_id}: stale grouped interference results")
+        except (OSError, ValueError, KeyError, TypeError) as exc:
+            error(f"{run_id}: invalid concurrency evidence: {exc}")
+
+
 def validate_links() -> None:
     pattern = re.compile(r"(?<!!)\[[^]]+\]\(([^)]+)\)")
     for path in ROOT.rglob("*.md"):
@@ -276,6 +297,7 @@ def main() -> int:
     validate_artifact_hashes()
     validate_source_and_shell()
     validate_generated()
+    validate_concurrency()
     validate_links()
     validate_safety()
     validate_provenance_hashes()

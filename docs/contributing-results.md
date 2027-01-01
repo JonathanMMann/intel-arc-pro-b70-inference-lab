@@ -4,7 +4,23 @@
 2. Keep raw output unchanged. Add a scrubbed copy under `artifacts/` and record its SHA-256 when possible.
 3. Add one record per interpretable result to [`data/benchmarks.json`](../data/benchmarks.json). Use `null` for unknown metadata; do not infer PCIe link state, model revisions, or runtime versions.
 4. Classify the result honestly: my measurements use `owner_measurement`; contributions from others normally use `external_community`. Reference controls and estimates have separate classes.
-5. Run `python3 tools/generate_tables.py` and `python3 tools/validate_repo.py`.
+5. Install `tools/requirements.txt`, then run `python3 tools/generate_tables.py` and `python3 tools/validate_repo.py`.
 6. In the pull request, state whether the run was cold/warm, prefix-cached, JIT-affected, single-stream/concurrent, and whether the exact command can be published.
 
 Do not commit model weights, container layers, compiled extensions, credentials, private endpoints, home-directory paths, or full environment dumps.
+
+For a complete default Qwen4 concurrency session, use
+`tools/import_concurrency_results.py --help`. It exports reviewed timing evidence,
+records source/public hashes, adds canonical `series` records for the pinned
+GPU/configuration/run, and regenerates the charts and tables automatically.
+It never contacts or restarts a server. The default v1
+publisher requires 464 completed sweep requests and 26 arrival scenarios;
+incomplete or unverified results are rejected.
+
+`tools/generate_tables.py` regenerates the main tables, concurrency tables and
+five SVG charts from canonical series records. The web view automatically
+discovers these runs and links those charts; do not hand-edit SVG values.
+`tools/validate_repo.py` checks canonical values against raw phase evidence and
+checks that charts/tables are current. The GitHub workflow runs these checks on
+pushes and pull requests. It fails on stale charts rather than committing data
+changes automatically.

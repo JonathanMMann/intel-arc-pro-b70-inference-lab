@@ -90,11 +90,123 @@ reports. Empty/role/usage events do not start TTFT. Speculative decoding can emi
 several tokens in one event; neither metric is exact per-token device latency.
 Effective prefill is actual prompt tokens / TTFT and includes host/queue overhead.
 
+## Concurrency scaling
+
+The historical six-cell v1 suite tests C1 and C4 only. It is not a concurrency
+sweep; the eight-history cache-retention check is sequential. Older llama.cpp
+Qwen3.6 C1/C4/C8 and vLLM Qwen3.8 C2/C5 measurements do not establish the scaling
+of Qwen4/Xenithium.
+
+Add the versioned sweep to the common runner with `--concurrency-sweep`:
+
+```bash
+python3 benchmarks/run_openai_suite.py \
+  --url http://127.0.0.1:8000 --model qwen4-xenithium \
+  --concurrency-sweep --sweep-max-model-len 262144 \
+  --engine-prefix-cache enabled --timeout 900 \
+  --chat-template-kwargs '{"enable_thinking":false}'
+```
+
+This runs the historical cells unchanged, then the separate
+[`openai-concurrency-sweep-v1`](suites/openai-concurrency-sweep-v1.json) stage:
+**C1, C2, C3, C4, C5, C6 and C8 at 8K/32K native chat prompt tokens**, with 512
+output tokens, one warmup and three measured bursts per cell. Each synchronized
+fresh burst is followed by an exact-request cache replay. The complete default
+matrix is 348 measured and 116 warmup generation requests when cache replay is
+enabled. Run it on a quiet endpoint; the runner cannot exclude other clients.
+The companion stage has its own output directory and status in common-suite
+metadata. Neither runner launches, stops or reconfigures a server.
+
+The standalone runner supports `--levels`, `--depths`, `--gen`, `--repeats`,
+`--warmup`, `--max-model-len`, `--workload` and `--prepare-only`. Preparation uses
+native chat `/tokenize` only; no generation. Save and reuse its `workload.json`
+with `--workload` (or `--sweep-workload` on the common runner) for matched
+configuration comparisons. No timestamps or new nonces are inserted on replay.
+Different concurrency cohorts use distinct saved leading markers and therefore
+measure a workload family, not identical-token kernel scaling. Rerunning a saved
+fresh workload against an already populated cache can contaminate fresh cells.
+
+Actual usage must show zero cached tokens for a verified fresh result, or at
+least 90% prompt reuse for a verified cached result. Unreported cache counts,
+partial hits and replay misses are explicit and excluded from those rates;
+the runner exits nonzero for unverified measured cells. Declaring
+`--engine-prefix-cache disabled` omits cache replay; it does not turn caching off.
+Missing usage, short fixed outputs, incomplete streams and native-count mismatch
+remain errors, and further generation stops after an erroneous burst.
+
+`requests.jsonl` retains exact payloads, hashes, timed server events, generated
+text (including reasoning), usage and errors. `batches.jsonl` records synchronized
+wall time, combined end-to-end output throughput, per-stream decode, TTFT and
+response-time median/p95, launch spread and peak overlapping output windows.
+`summary.json` and `README.md` summarize verified measured bursts only. Combined
+throughput divides all output tokens by batch wall time, including prompt wait;
+it is never inferred by adding per-stream rates. Client count and overlapping
+output windows do not establish simultaneous engine slot count. Unsupported
+per-request context sizes are recorded as skips; shared KV capacity can still
+queue a burst. Supply launch receipts to interpret that behavior.
+
+### Prompt arrival during ongoing decode
+
+`run_prefill_interference.py` adds a separate Xenithium-specific experiment for
+the temporary slowdown when a new agent submits a long prompt:
+
+```bash
+python3 benchmarks/run_prefill_interference.py \
+  --url http://127.0.0.1:8000 --model qwen4-xenithium \
+  --out-dir benchmarks/runs/prefill-interference
+```
+
+Default incumbent counts are 1/3/5/7, each with a 32K prompt already cached and
+generating. A newcomer submits a fresh 32K or 120K prompt; a cached 32K arrival
+provides a control. Two passes reverse incumbent-count order. Each scenario
+measures four-second windows before arrival, with everybody decoding after the
+arrival's first token, and after the newcomer disconnects. It separately measures
+the entire arrival-to-first-token wait, which includes CPU preparation and queue
+time as well as prefill. There are 24 standard scenarios plus two separate
+memory-pressure scenarios: three 192K incumbent contexts (576K total) followed
+by a 120K arrival. These distinguish stream count from the pressure of large
+retained contexts. Use `--skip-pressure-case` to omit that separate check. This
+is a bounded experiment, not a task-completion soak.
+
+The runner uses the native `/xenithium/v1/events` slot context-position counters
+at 250 ms intervals. With incumbent slots held in decode, changes in those
+positions give native token progress. A completed 2048-token validation response
+must match the global generation counter, and slot progress must be observed,
+before interference scenarios run. No sampled text is retokenized, no logprobs
+are requested, and generation tracing remains disabled. An initial validation
+found that traced text chunks can omit annotations for buffered tokens; those
+annotations are therefore not used to reconstruct token counts.
+
+Incumbents and newcomers are deliberately disconnected after the observation
+windows; their partial streams are labeled `cancelled_by_design`, with no invented
+final usage. Actual token rates come from native slot progress. Per-stream and
+combined incumbent rates, longest observed silences, raw timed chunks, and 10 Hz
+server counters are retained. Counter deltas distinguish prefill, decode and
+cache restoration time and verify whether the newcomer was fresh or cached.
+Raw arrival-wait statistics should not be described as pure GPU kernel timings.
+Rates use first/last native ticks wholly inside each phase, without interpolation.
+Phases shorter than two ticks have unavailable token rates; their client-visible
+silence is still recorded. Output gaps use client event times and include network
+and buffering effects. The raw server ticks also show actual prefill/decode slots.
+
+`--incumbents`, `--arrival-depths`, `--incumbent-depth`, `--seconds`, `--repeats`
+and `--timeout` customize the matrix; `--validate-only` checks native counters and
+slot telemetry only. The runner requires an already-running, otherwise quiet
+Xenithium server and never starts or reconfigures it.
+
+Use `--workload path/to/workload.json` to replay saved incumbent requests and
+arrival cells exactly, including their leading cache markers. With this option,
+the saved cells determine the matrix instead of the matrix flags, and prompt
+calibration is skipped. A smaller saved workload can select only relevant cells
+for a setting comparison. The runner verifies request hashes, model IDs and
+incumbent counts, records the source workload digest, and still runs the native
+counter validation and fresh/cached checks.
+
 Offline verification, requiring no GPU or live server:
 
 ```bash
 PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover \
-  -s benchmarks/tests -p 'test_decode_depth.py' -v
+  -s benchmarks/tests -v
 ```
 
 ## Public-code document throughput

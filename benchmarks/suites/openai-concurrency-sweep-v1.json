@@ -1,0 +1,9 @@
+{
+  "version": "openai-concurrency-sweep-v1",
+  "description": "Synchronized chat bursts; fresh prompts and verified prefix-cache replays are reported separately. Client concurrency and overlapping output windows do not prove active engine slot count.",
+  "concurrency": [1, 2, 3, 4, 5, 6, 8],
+  "prompt_tokens": [8192, 32768],
+  "output_tokens": 512,
+  "warmup": 1,
+  "repeats": 3
+}

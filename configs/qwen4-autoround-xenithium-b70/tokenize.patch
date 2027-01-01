@@ -1,0 +1,94 @@
+--- a/src/server/server.cpp
++++ b/src/server/server.cpp
+@@ -1497,6 +1497,8 @@
+ 
+   void handle(Conn* c, http::Request& req) {
+     const bool ka = req.keep_alive;
++    // The historical benchmark alias shares the authenticated OpenAI route.
++    if (req.path == "/tokenize") req.path = "/v1/tokenize";
+     const std::string& p = req.path;
+     const bool get = req.method == "GET";
+     const bool head = req.method == "HEAD";
+@@ -1518,6 +1520,23 @@
+       return send_error(c, e, ka);
+     }
+     if (p.starts_with(kConsolePrefix)) return handle_console(c, req);
++    if (p == "/v1/tokenize") {
++      if (!post) return send_error(c, {405, "Method Not Allowed", "MethodNotAllowed"}, ka);
++      Value body;
++      std::string err;
++      if (!json::parse(req.body, body, &err) || !body.is_object())
++        return send_error(c, {400, "request body must be a JSON object"}, ka);
++      Prepared prepared;
++      prepared.chat = body.get("messages") != nullptr;
++      prepared.body = req.body;
++      if (!prepare(prepared, true)) return send_error(c, prepared.err, ka);
++      Value result = Value::object(), tokens = Value::array();
++      for (int32_t t : prepared.prompt) tokens.push(Value::integer(t));
++      result.set("count", Value::integer(prepared.prompt.size()));
++      result.set("max_model_len", Value::integer(engine.model().max_model_len));
++      result.set("tokens", std::move(tokens));
++      return send_json(c, 200, json::dump(result), ka);
++    }
+     if (p == "/v1/chat/completions" || p == "/v1/completions") {
+       if (!post) return send_error(c, {405, "Method Not Allowed", "MethodNotAllowed"}, ka);
+       if (refused_while_draining(c, ka)) return;
+@@ -2474,7 +2493,7 @@
+   // Everything about a request that needs neither the connection nor the loop's state: JSON parse,
+   // checks, chat template, tokenizer, grammar. Runs on a prepare thread, or
+   // inline with prepare_threads 0. False: p.err is the answer.
+-  bool prepare(Prepared& p) {
++  bool prepare(Prepared& p, bool token_count_only = false) {
+     const auto t_prep = std::chrono::steady_clock::now();
+     const bool chat = p.chat;
+     auto send_error = [&p](const ApiError& e) {
+@@ -2630,6 +2649,8 @@
+             if (url) (video ? video_urls : image_urls).push_back(url);
+           }
+         }
++      if (token_count_only && (!image_urls.empty() || !video_urls.empty()))
++        return send_error({400, "token counting supports text requests only", "BadRequestError", "messages"});
+       if ((!image_urls.empty() || !video_urls.empty()) && !cfg.media)
+         return send_error({400, std::string(image_urls.empty() ? "video" : "image") +
+                                     " input is off on this server: start it with --vision on (XEN_VISION=1) on a model with a vision tower",
+@@ -2898,6 +2919,7 @@
+       }
+     }
+     if (prompt.empty()) return send_error({400, "the prompt is empty", "BadRequestError", "prompt"});
++    if (token_count_only) return true;
+ 
+     if (p.anthropic)  // Messages clients send their own model's output limit (Claude Code: 128000): cut to the room left
+       if (const Value* mt = r.get("max_tokens"); mt && mt->is_int())
+--- a/tests/test_server.cpp
++++ b/tests/test_server.cpp
+@@ -7005,6 +7005,30 @@
+   {
+     const auto h = xenithium::http::request("GET", r.base + "/health", "", 10);
+     expect(h.status == 200, "server: /health 200");
++    {
++      const auto before = stub.stats().requests_finished;
++      int status = 0;
++      const auto raw = post(r.base + "/tokenize", R"({"model":"test-model","prompt":"hello"})", &status);
++      expect(status == 200 && raw.get("count") && raw.get("count")->num == tok.encode("hello").size() && raw.get_array("tokens"),
++             "server: /tokenize returns native raw token ids and count");
++      const auto alias = post(r.base + "/v1/tokenize", R"({"model":"test-model","prompt":"hello"})", &status);
++      expect(status == 200 && json::dump(alias) == json::dump(raw), "server: authenticated tokenize route and alias agree");
++      const std::string request = R"({"model":"test-model","messages":[{"role":"user","content":"hello"}],"chat_template_kwargs":{"enable_thinking":false},"max_tokens":1})";
++      const auto counted = post(r.base + "/tokenize", request, &status);
++      expect(status == 200 && counted.get("count") && counted.get("count")->num > 0 && stub.stats().requests_finished == before &&
++                 stub.stats().running == 0 && stub.stats().waiting == 0,
++             "server: /tokenize prepares chat without submitting generation");
++      const auto generated = post(r.base + "/v1/chat/completions", request, &status);
++      const auto *usage = generated.get_object("usage");
++      expect(status == 200 && usage && usage->get("prompt_tokens") && counted.get("count") &&
++                 usage->get("prompt_tokens")->num == counted.get("count")->num,
++             "server: /tokenize chat count equals generated prompt usage");
++      post(r.base + "/tokenize", R"({"model":"absent","prompt":"hello"})", &status);
++      expect(status == 404, "server: /tokenize rejects an unknown model");
++      post(r.base + "/tokenize", R"({"messages":[{"role":"user","content":[{"type":"image_url","image_url":{"url":"data:image/png;base64,AAAA"}}]}]})", &status);
++      expect(status == 400, "server: /tokenize rejects media without fetching it");
++      expect(xenithium::http::request("GET", r.base + "/tokenize", "", 10).status == 405, "server: /tokenize requires POST");
++    }
+     expect(xenithium::http::request("GET", r.base + "/version", "", 10).body == "{\"version\":\"abc1234\"}",
+            "server: /version reports the build's revision, the same as /v1/models' build");
+     json::Value m;

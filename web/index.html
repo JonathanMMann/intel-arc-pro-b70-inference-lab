@@ -26,9 +26,19 @@
       <p id="summary">Loading canonical records…</p>
       <p>Unknown metadata stays unknown. Experimental Bonsai and RTX 3080 controls are not cross-GPU comparisons.</p>
     </section>
+    <section class="panel" id="concurrency-section" hidden>
+      <span class="kicker">CONCURRENCY &amp; ARRIVING PROMPTS</span>
+      <h2>How this configuration behaves under load</h2>
+      <label for="concurrency-run">GPU, configuration and measured run</label>
+      <select id="concurrency-run"></select>
+      <p class="section-copy" id="concurrency-description"></p>
+      <p id="concurrency-evidence"></p>
+      <div class="concurrency-charts" id="concurrency-charts"></div>
+      <p class="section-copy">Per-agent decode measures an individual stream. Combined end-to-end output includes prompt waiting. Arrival charts keep existing conversations generating while one new request starts. Pauses are observed maxima, with two repeats per arrival condition. The separate 192K context-pressure condition is in the linked results table.</p>
+    </section>
     <section class="compare-stage">
       <div class="table-wrap"><table>
-        <thead><tr><th>ID</th><th>Class</th><th>Status</th><th>GPU</th><th>Model / backend</th><th>Prompt / output</th><th>Prefill tok/s</th><th>Decode tok/s</th><th>TTFT s</th><th>Comparable</th></tr></thead>
+        <thead><tr><th>ID / evidence</th><th>Class</th><th>Status</th><th>GPU</th><th>Model / backend</th><th>Prompt / output</th><th>Prefill tok/s</th><th>Per-stream decode tok/s</th><th>Combined E2E output tok/s</th><th>Aggregate decode tok/s</th><th>TTFT s</th><th>Comparable</th></tr></thead>
         <tbody id="records"></tbody>
       </table></div>
     </section>

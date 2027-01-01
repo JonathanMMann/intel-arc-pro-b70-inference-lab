@@ -10,6 +10,7 @@ import argparse
 import datetime as dt
 import hashlib
 import json
+import os
 import statistics
 import time
 import urllib.error
@@ -29,6 +30,15 @@ def now() -> str:
     return dt.datetime.now(dt.timezone.utc).isoformat()
 
 
+def request_headers(accept: str = "application/json") -> dict[str, str]:
+    """Keep the optional local-server credential out of recorded requests."""
+    headers = {"Content-Type": "application/json", "Accept": accept}
+    key = os.environ.get("INFERENCE_BENCH_API_KEY")
+    if key:
+        headers["Authorization"] = f"Bearer {key}"
+    return headers
+
+
 def digest(value: str) -> str:
     return hashlib.sha256(value.encode()).hexdigest()
 
@@ -41,7 +51,7 @@ def get_json(base: str, path: str, timeout: float,
              payload: dict[str, Any] | None = None) -> Any:
     request = urllib.request.Request(
         base + path, data=None if payload is None else json.dumps(payload).encode(),
-        headers={"Content-Type": "application/json"})
+        headers=request_headers())
     with urllib.request.urlopen(request, timeout=timeout) as response:
         return json.load(response)
 
@@ -139,7 +149,7 @@ def trial(base: str, model: str, prompt: str, calibrated_tokens: int,
     try:
         request = urllib.request.Request(
             base + "/v1/completions", data=request_body.encode(),
-            headers={"Content-Type": "application/json", "Accept": "text/event-stream"})
+            headers=request_headers("text/event-stream"))
         with urllib.request.urlopen(request, timeout=timeout) as response:
             for raw in response:
                 line = raw.decode("utf-8").strip()

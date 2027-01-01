@@ -7,6 +7,8 @@ import argparse
 import json
 from pathlib import Path
 
+from concurrency_charts import figures, markdown
+
 ROOT = Path(__file__).resolve().parents[1]
 
 
@@ -77,6 +79,7 @@ def model_table() -> str:
 OUTPUTS = {
     ROOT / "docs/generated/benchmarks.md": benchmark_table,
     ROOT / "docs/generated/model-catalog.md": model_table,
+    ROOT / "docs/generated/concurrency.md": lambda: markdown(json.loads((ROOT / "data/benchmarks.json").read_text())),
 }
 
 
@@ -87,6 +90,14 @@ def main() -> int:
     stale = []
     for path, render in OUTPUTS.items():
         content = render()
+        if args.check:
+            if not path.exists() or path.read_text() != content:
+                stale.append(path.relative_to(ROOT))
+        else:
+            path.parent.mkdir(parents=True, exist_ok=True)
+            path.write_text(content)
+    for relative, content in figures(json.loads((ROOT / "data/benchmarks.json").read_text())).items():
+        path = ROOT / relative
         if args.check:
             if not path.exists() or path.read_text() != content:
                 stale.append(path.relative_to(ROOT))
