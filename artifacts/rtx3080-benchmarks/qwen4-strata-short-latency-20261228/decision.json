@@ -1,0 +1,149 @@
+{
+  "at": "2026-12-28T17:10:11.160584+00:00",
+  "state": "diagnostic_cohort_frozen_goal_active",
+  "outcome": "Under-one-second target remains unmet. Best exploratory short result: 1.385s median (five runs,1.368\u20131.415s),111.35tok/s, but4K TTFT regressed to13.587s versus the retained8.744s. Independent input-only cache calibration:1.476s short and13.403s4K; rejected. No candidate adopted. Retained released0.1.93 profile restored, seven functional checks and Pi/Hermes checks passed; protected service IDs/start times unchanged and desktop services restored. A default-off CPU-result transfer patch is prepared but unbuilt; explicit user authorization is required to override the original no-custom-engine instruction.",
+  "goal_met": false,
+  "reference_target_met": false,
+  "adopted": false,
+  "selected_profile": "profile.json",
+  "counts": {
+    "complete_groups": 44,
+    "clean_groups": 39,
+    "instrumented_groups": 5,
+    "measured_clean_requests": 139,
+    "measured_instrumented_requests": 12,
+    "failed_attempts": 5
+  },
+  "best_exploratory": {
+    "short": {
+      "runs": 5,
+      "ttft_seconds": {
+        "median": 1.3848239450000002,
+        "min": 1.3681587650000002,
+        "max": 1.415070701
+      },
+      "generation_tps_median": 111.35102570217867,
+      "prompt_tokens": [
+        584,
+        583,
+        584,
+        584,
+        584
+      ],
+      "output_tokens": [
+        256,
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "4000": {
+      "runs": 2,
+      "ttft_seconds": {
+        "median": 13.587094875000002,
+        "min": 13.549165102,
+        "max": 13.625024648000002
+      },
+      "generation_tps_median": 110.50013830385583,
+      "prompt_tokens": [
+        4002,
+        4003
+      ],
+      "output_tokens": [
+        256,
+        256
+      ]
+    }
+  },
+  "independent_calibration": {
+    "short": {
+      "runs": 5,
+      "ttft_seconds": {
+        "median": 1.4759771340000007,
+        "min": 1.4447778580000012,
+        "max": 1.5510133239999995
+      },
+      "generation_tps_median": 97.48897401137583,
+      "prompt_tokens": [
+        583,
+        583,
+        583,
+        584,
+        583
+      ],
+      "output_tokens": [
+        256,
+        256,
+        256,
+        256,
+        256
+      ]
+    },
+    "4000": {
+      "runs": 2,
+      "ttft_seconds": {
+        "median": 13.402819841,
+        "min": 13.394037567,
+        "max": 13.411602115
+      },
+      "generation_tps_median": 94.6791130050152,
+      "prompt_tokens": [
+        3993,
+        3992
+      ],
+      "output_tokens": [
+        256,
+        256
+      ]
+    }
+  },
+  "independent_balanced": {
+    "short": {
+      "runs": 2,
+      "ttft_seconds": {
+        "median": 2.515447609499999,
+        "min": 2.4785587239999987,
+        "max": 2.5523364949999996
+      },
+      "generation_tps_median": 93.69445056627427,
+      "prompt_tokens": [
+        583,
+        583
+      ],
+      "output_tokens": [
+        256,
+        256
+      ]
+    },
+    "4000": {
+      "runs": 2,
+      "ttft_seconds": {
+        "median": 9.260426730999997,
+        "min": 8.602903083999998,
+        "max": 9.917950377999997
+      },
+      "generation_tps_median": 105.03783515755796,
+      "prompt_tokens": [
+        4012,
+        4012
+      ],
+      "output_tokens": [
+        256,
+        256
+      ]
+    }
+  },
+  "prior_retained_ttft_seconds": {
+    "short": 2.817,
+    "4000": 8.744,
+    "16000": 27.34,
+    "32000": 52.024
+  },
+  "proxbench_rerun": false,
+  "full_suite_rerun": false,
+  "next_direction": "CPU result aggregation before upload; unbuilt default-off source patch. This direction requires an explicit exception to the original released-packages-only instruction.",
+  "custom_engine_built": false,
+  "model_weights_changed": false,
+  "calibration_caution": "Earlier adaptive placements saw benchmark prompts. Fresh prefixes do not make them independent. Only corpus- arms use the separately generated, frozen input calibration."
+}

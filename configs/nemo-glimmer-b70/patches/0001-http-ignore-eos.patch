@@ -1,0 +1,125 @@
+diff --git a/CHANGELOG.md b/CHANGELOG.md
+index 423d5e0..bb297f5 100644
+--- a/CHANGELOG.md
++++ b/CHANGELOG.md
+@@ -8,6 +8,9 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and
+ 
+ ## [Unreleased]
+ 
++### Fixed
++- Chat Completions and Completions now honor the boolean `ignore_eos` request option. Omitting it, passing `false`, or passing `null` preserves EOS stopping. Other types return HTTP 400. The option changes EOS stopping only; token limits, stop strings, logits and sampling filters are unchanged.
++
+ ---
+ 
+ ## [0.20.1] - 2026-12-29
+diff --git a/docs/CLI-REFERENCE.md b/docs/CLI-REFERENCE.md
+index 0432d7a..e5ff7b7 100644
+--- a/docs/CLI-REFERENCE.md
++++ b/docs/CLI-REFERENCE.md
+@@ -221,6 +221,12 @@ and frequency. Repetition uses the prompt and generated history.
+ The Messages API uses the server setting and returns HTTP 400 for a
+ non-null request override.
+ 
++Chat Completions and Completions accept `"ignore_eos": true` for fixed-length
++generation controls. It disables stopping at model EOS tokens; it does not
++suppress their logits or disable explicit stop strings or `max_tokens`.
++Omit it, use `null`, or pass `false` to retain ordinary EOS stopping. Non-boolean
++non-null values return HTTP 400.
++
+ The Qwen4 batch scheduler (`--max-concurrent > 1`) enforces these limits.
+ Chat Completions, Completions, Responses, and Messages accept
+ `"repetition_guard": true` (boolean), `"repetition_guard_window": <N>`
+diff --git a/src/http_server.cpp b/src/http_server.cpp
+index 9172f16..a769ea8 100644
+--- a/src/http_server.cpp
++++ b/src/http_server.cpp
+@@ -2823,7 +2823,7 @@ bool prepare_openai_request(const HttpServerConfig& cfg, const Tokenizer& tok, c
+                                   cfg.model_card_top_k) ||
+         !xe2::parse_logprobs(jbody, is_chat, greq.sampling, e.message)) return false;
+     if (!parse_stop_strings(jbody, greq.stop_strings, e.message)) return false;
+-    greq.stop_on_eos = true;
++    if (!xe2::parse_stop_on_eos(jbody, greq.stop_on_eos, e.message)) return false;
+     // Read from the final prompt ids, so chat, completions, Messages, Responses and tool continuations agree.
+     p.prompt_reasoning = tok.prompt_reasoning(cfg.model_family, greq.prompt_ids,
+                                               is_chat ? tok.chat_tool_choice_prefill(cfg.model_family, p.chat_opt) : "");
+diff --git a/src/sampling_filter_json.hpp b/src/sampling_filter_json.hpp
+index 8c83e13..f871e53 100644
+--- a/src/sampling_filter_json.hpp
++++ b/src/sampling_filter_json.hpp
+@@ -12,6 +12,21 @@
+ 
+ namespace xe2 {
+ 
++// OpenAI-compatible fixed-length controls: ignoring EOS does not change logits or stop strings.
++inline bool parse_stop_on_eos(const JsonVal& body, bool& stop_on_eos, std::string& error) {
++    bool stop = true;
++    if (body.has("ignore_eos") && body.at("ignore_eos").type != JsonVal::Null) {
++        const auto& value = body.at("ignore_eos");
++        if (value.type != JsonVal::Bool) {
++            error = "ignore_eos must be a boolean";
++            return false;
++        }
++        stop = !value.as_bool();
++    }
++    stop_on_eos = stop;
++    return true;
++}
++
+ inline bool parse_logit_bias(const JsonVal& body, SamplingParams& params, std::string& error, size_t vocab_size) {
+     if (!body.has("logit_bias")) return true;
+     const auto& bias = body.at("logit_bias");
+diff --git a/tests/cpu_suites.py b/tests/cpu_suites.py
+index 8fdd9db..dcafd04 100644
+--- a/tests/cpu_suites.py
++++ b/tests/cpu_suites.py
+@@ -71,6 +71,7 @@ SUITES = [
+     cpp("test_dflash_vocab_map_cpu"),
+     cpp("test_dflash_w4_cpu"),
+     cpp("test_eos_ids_cpu"),
++    cpp("test_http_eos_policy_cpu"),
+     cpp("test_engine_slot_dispatch_cpu", flags=PTHREAD),
+     cpp("test_exl3_dense_prefill_cpu"),
+     cpp("test_exl3_dec_sk_cpu"),
+diff --git a/tests/test_http_eos_policy_cpu.cpp b/tests/test_http_eos_policy_cpu.cpp
+new file mode 100644
+index 0000000..8c43add
+--- /dev/null
++++ b/tests/test_http_eos_policy_cpu.cpp
+@@ -0,0 +1,37 @@
++// SPDX-License-Identifier: Apache-2.0
++// Copyright 2026 xe-serve contributors
++
++#include "../src/sampling_filter_json.hpp"
++#include <cstdio>
++#include <string>
++
++int main() {
++    struct Case { const char* json; bool valid; bool stop; };
++    const Case cases[] = {
++        {R"({})", true, true},
++        {R"({"ignore_eos":null})", true, true},
++        {R"({"ignore_eos":false})", true, true},
++        {R"({"ignore_eos":true})", true, false},
++        {R"({"ignore_eos":"true"})", false, false},
++        {R"({"ignore_eos":"false"})", false, false},
++        {R"({"ignore_eos":1})", false, false},
++        {R"({"ignore_eos":0})", false, false},
++        {R"({"ignore_eos":[]})", false, false},
++        {R"({"ignore_eos":{}})", false, false},
++    };
++    int failed = 0;
++    for (const auto& c : cases) {
++        for (bool initial : {false, true}) {
++            bool stop = initial;
++            std::string error;
++            const bool valid = xe2::parse_stop_on_eos(JsonParser::parse(c.json), stop, error);
++            if (valid != c.valid || (valid ? stop != c.stop : stop != initial) ||
++                (valid ? !error.empty() : error.find("ignore_eos") == std::string::npos)) {
++                std::fprintf(stderr, "FAIL eos policy: %s\n", c.json);
++                ++failed;
++            }
++        }
++    }
++    std::printf("HTTP EOS policy: %d failures across 20 cases\n", failed);
++    return failed ? 1 : 0;
++}

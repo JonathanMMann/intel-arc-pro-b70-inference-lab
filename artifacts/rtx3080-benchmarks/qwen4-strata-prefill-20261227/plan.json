@@ -1,0 +1,15 @@
+{
+  "primary_metric": "Fresh-prompt time to first token, including the first High-reasoning token",
+  "baseline": {
+    "short_ttft_seconds": 3.801315383,
+    "depth4k_ttft_seconds": 19.9341296825,
+    "depth16k_ttft_seconds": 41.545547977
+  },
+  "fixed": "Same model/revision/UD-IQ4_XS, no adapter, 64K context, INT8 KV, MTP4, High thinking, one slot; same GPU UUID and no driver/kernel changes",
+  "comparisons": [
+    "Buffered model-weight reads with matched actual expert RAM and bounded file cache",
+    "More long-prompt CPU expert work using the byte-verified existing contiguous pack; preserve generation settings"
+  ],
+  "guards": "Original shared GPU lease and available-RAM floor remain enforced; B70 and gateway stay running",
+  "publication": "Canonical inference-lab artifacts/rtx3080-benchmarks path, raw runs and resource telemetry retained"
+}

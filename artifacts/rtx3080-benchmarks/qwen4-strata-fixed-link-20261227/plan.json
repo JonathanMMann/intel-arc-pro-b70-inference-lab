@@ -1,0 +1,16 @@
+{
+  "at": "2026-12-28T02:06:37.756210+00:00",
+  "constraint": "Gen4x4 slot physically blocked per user; no GPU relocation or maintenance; optimize current Gen3x1 path only.",
+  "acceptance": "Improve first-token latency across short/4K/16K/32K without a reproducible generation regression; preserve High/MTP4, model/quant/revision,64K, host reserve, GPU lease and B70.",
+  "directions": [
+    "Validate active RAM cache tracking across long prompts",
+    "Inspect released runtime options for reducing overwritten expert-cache bytes and avoid repeating previously rejected settings"
+  ],
+  "publication": "Canonical inference lab artifacts/rtx3080-benchmarks; retain all measured runs and rejected changes.",
+  "acceptance_gates": {
+    "ttft": "No depth regresses materially against matched normal control; require a measurable short-prompt improvement.",
+    "generation": "Reject a reproducible loss of generation throughput; dedicated workspace82\u201388tok/s already rejected.",
+    "validation": "Full existing lab suite, functional/API/client checks and publication gates before adoption.",
+    "retention": "Normal profile remains unchanged during screens and full candidate validation; reversible backup required for adoption."
+  }
+}

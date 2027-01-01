@@ -234,6 +234,7 @@ def validate_links() -> None:
 
 
 def validate_safety() -> None:
+    from publication_privacy import publication_paths, scan
     credential = re.compile(
         r"gh[pousr]_[A-Za-z0-9]{20,}|sk-[A-Za-z0-9]{20,}|AKIA[0-9A-Z]{16}|"
         r"BEGIN (?:RSA |OPENSSH |EC )?PRIVATE KEY"
@@ -244,7 +245,7 @@ def validate_safety() -> None:
         r'"(?:inspection_method|inspected_at)"\s*:', re.IGNORECASE,
     )
     forbidden_suffixes = {".so", ".o", ".pyc", ".dll", ".bin", ".gguf", ".safetensors"}
-    for path in ROOT.rglob("*"):
+    for path in publication_paths(ROOT):
         if not path.is_file() or ".git" in path.parts:
             continue
         relative = path.relative_to(ROOT)
@@ -262,6 +263,8 @@ def validate_safety() -> None:
             error(f"private path: {relative}")
         if private_narrative.search(text):
             error(f"operational collection details: {relative}")
+    for path, rule, line in scan(ROOT):
+        error(f"publication privacy: {path}:{line}: {rule}")
 
 
 def validate_provenance_hashes() -> None:

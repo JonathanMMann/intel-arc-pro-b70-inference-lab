@@ -1,0 +1,11 @@
+{
+  "profiles": [
+    "glimmer-nt-baseline.json",
+    "glimmer-nt-neo2644.json",
+    "glimmer-nt-official-assistant.json",
+    "glimmer-nt-chunk512.json",
+    "glimmer-nt-chunk2048.json",
+    "glimmer-nt-context1m.json"
+  ],
+  "scope": "Exploratory one-client cold screens. Native low,T0.7/P0.95/K20/min_p0,1024 outputs;3 code tasks x3 seeds. Fixed high/T1/P0.95/K64 native-depth holdout is separate. Candidate gains require subsequent ABBA confirmation."
+}

@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "native-controls",
+    "returncode": 0,
+    "elapsed_s": 3.068674366993946
+  },
+  {
+    "stage": "low-speculation",
+    "returncode": 0,
+    "elapsed_s": 4.720929749004426
+  },
+  {
+    "stage": "low-prepare",
+    "returncode": 0,
+    "elapsed_s": 0.11382528199465014
+  },
+  {
+    "stage": "low-matrix",
+    "returncode": 0,
+    "elapsed_s": 1237.4831992349937
+  },
+  {
+    "stage": "low-finalize",
+    "returncode": 0,
+    "elapsed_s": 0.16398075000324752
+  },
+  {
+    "stage": "off-speculation",
+    "returncode": 0,
+    "elapsed_s": 3.8695476240100106
+  },
+  {
+    "stage": "off-prepare",
+    "returncode": 0,
+    "elapsed_s": 0.11374391900608316
+  },
+  {
+    "stage": "off-matrix",
+    "returncode": 0,
+    "elapsed_s": 663.5075638260023
+  },
+  {
+    "stage": "off-finalize",
+    "returncode": 0,
+    "elapsed_s": 0.16422046499792486
+  }
+]

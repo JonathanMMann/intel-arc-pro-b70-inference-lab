@@ -1,0 +1,31 @@
+{
+  "base": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+  "candidate_tree": "329353803c78326ff50b5f2125b3dffc424ed17c",
+  "patch": "patches/0004-nemo-f9-tuned.patch",
+  "patch_sha256": "5fb181afe18bfe0fdde9766e8f3d1a4666c7f0e1322be7d4b83e2d63ed018f61",
+  "reviewed_upstream_merge": "085f066fd202c6936c26e12a0e7a3056ddfcb4b4",
+  "recipe_revision": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+  "scope": "Accepted-release port:HTTP EOS patch,reviewedPR544,ported0072/0073,strict configuration/file parsing. All runtime/numerical/performance acceptance remains pending.",
+  "files": {
+    "CHANGELOG.md": "9c2cfbbd3a7a1eeaf6db8e9213112f42b89ddd33e28cf1364a57795221379e75",
+    "docs/CLI-REFERENCE.md": "a734f3bcfb6502267510642a67e1194bc9fc0cd526530c396e91bb4b2d88ba0a",
+    "kernels/build_all.sh": "a302cf3c0c27dba001a96c96b71cb0111c0b0545fe41a522d8e006c488a4c2fb",
+    "kernels/nemochonk_exl3_ops.cl": "c5e0e70c5c05b992bc38f5727cdad431ad73afb8d88956e70a65be2a8d6fdfb1",
+    "kernels/nemochonk_ops.cl": "bec17dafb62aaedf64126de9f1bf3115b28ca329c1e64e2b6a01343287f054c8",
+    "kernels/qwen4_exl3.cl": "a04016e72dca87347d0135c019012ea2eb9dc96cf78789fd89958478f2c4c281",
+    "src/http_server.cpp": "9d3757e42729a208cd931079057113017a6b9105c03d6eb7937f2a0fe6b87a5c",
+    "src/l0_runtime.cpp": "431824bbf0c55af15555e0bc0720b1bebf064d0a7489695418dc95eace1d5680",
+    "src/l0_runtime.hpp": "c9658cf5ddd8f926f4d7ab4476f88f3c48fd7366ab3455d013b567ace8cb32d6",
+    "src/main.cpp": "684214dc21f29b2f2ca422651f227d8f8b073b92f101cb74d51b6bb067ed1128",
+    "src/nemochonk_draft_list.hpp": "034c74ca7af10981dca4f00383e369b4eb4cf176642121e55a1d31f5ce3dac76",
+    "src/nemochonk_model.cpp": "d013b9148a1239cfd53345320e7e6b33c0bec500d7e9e652271bfcee9bdd2898",
+    "src/nemochonk_model.hpp": "ba9ff3a168cbeac06d3928798b86fbc64f4ec30b7ed2afd4666aab013b0bb5cb",
+    "src/sampling_filter_json.hpp": "e7a31b5071791c7e61a4e56f712c95fdd7c168eb6185613f10ceb588ee7c96a8",
+    "tests/cpu_suites.py": "d2a614fcc6ee2622bc6d2478be1a5a2fbe4e26174c3e8c6f67aeb2a8ec5c7325",
+    "tests/test_http_eos_policy_cpu.cpp": "8e82ba9d0b56057984cf0eb66a13475c334d4d1f46ec2a478f503808742898b1",
+    "tests/test_nemochonk_draft_list_cpu.cpp": "cb24e8b89a280413600906afeb6cd8e27081dfcdfea3b14d664d434fc386ae01",
+    "tests/test_nemochonk_exl3_plan_gpu.cpp": "64d1ee672e3945a2515b3365cda86c3cd75dfd430567d8daa8924f114715a8c3",
+    "tests/test_nemochonk_rowinv_ocl_cpu.cpp": "2fd8871c4a06f82d6c2010211bb2e26f1f231b7e4ca1579caae17463b8311115",
+    "tests/test_nemochonk_slots_ocl_cpu.cpp": "a5ea0ab8eadfdcb3dd52c0582707021684c37bd64b4658c1e17732694a4436fe"
+  }
+}

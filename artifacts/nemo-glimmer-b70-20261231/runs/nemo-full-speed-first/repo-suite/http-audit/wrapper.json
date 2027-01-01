@@ -1,0 +1,29 @@
+{
+  "target": "<USER_HOME>/Desktop/AI Scripts/intel-arc-pro-b70-inference-lab/benchmarks/run_openai_suite.py",
+  "target_sha256": "155ad702c59e1e2af9c5ebb1a5833fd565b32720b8644b3e063785882a95499b",
+  "argv": [
+    "--url",
+    "http://127.0.0.1:8001",
+    "--model",
+    "nemochonk-exl3",
+    "--suite",
+    "<USER_HOME>/Desktop/AI Scripts/intel-arc-pro-b70-inference-lab/benchmarks/suites/openai-local-standard-v1.json",
+    "--out-dir",
+    "b70-nemo-glimmer/runs/nemo-full-speed-first/repo-suite",
+    "--run-name",
+    "nemo-baseline",
+    "--repeats",
+    "3",
+    "--timeout",
+    "900",
+    "--chat-template-kwargs",
+    "{\"enable_thinking\": false}",
+    "--backend",
+    "xe-serve",
+    "--runtime",
+    "b70-nemo-glimmer/xe-serve:v0.20.1-source",
+    "--command",
+    "python3 b70-nemo-glimmer/manage.py start --profile b70-nemo-glimmer/profiles/nemo-baseline.json"
+  ],
+  "note": "Unchanged owner runner retains historical timing. Raw copies permit strict validity and first-to-last SSE analysis."
+}

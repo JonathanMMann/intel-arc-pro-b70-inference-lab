@@ -1,0 +1,7 @@
+{
+  "scope": "Serial MTP-disabled source/kernel isolation; no performance claim.",
+  "helper_sha256": {
+    "nemo_kernel_isolation.py": "d9814fce98a10bc06ca29e0fdfe991064e4807216287daf24067418a74377982",
+    "nemo_tuned_harness.py": "c0009aa090cfef9c6759e8bee3f7499149003f17b01ab6374061372ec47f1ef9"
+  }
+}

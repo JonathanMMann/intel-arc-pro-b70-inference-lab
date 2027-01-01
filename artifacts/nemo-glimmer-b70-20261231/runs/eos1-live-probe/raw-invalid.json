@@ -1,0 +1,20 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "prompt": "Depth benchmark request 20261231T034721974478Z_nemo-baseline-512-warmup-1.\nrouting gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.",
+    "max_tokens": 256,
+    "temperature": 0,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "cache_prompt": false,
+    "add_special_tokens": false,
+    "ignore_eos": "yes"
+  },
+  "endpoint": "/v1/completions",
+  "http_status": 400,
+  "body": "{\"error\":{\"message\":\"ignore_eos must be a boolean\",\"type\":\"invalid_request_error\"}}",
+  "label": "raw",
+  "flag": "invalid"
+}

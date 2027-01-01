@@ -1,0 +1,14 @@
+{
+  "base_image_id": "sha256:a95c1e082c823dc607a7f14846b74486aeb781336789d1e25353456792ea262b",
+  "image": "b70-nemo-glimmer/glimmer-neo2644:pinned",
+  "image_id": "sha256:5fc6cf7fec31e591c268a79176fb52a837a07bbc62886f8fc64caf3a81b1e225",
+  "elapsed_s": 23.1399649669911,
+  "input_sha256": {
+    "runtime/get-neo-26.44.sh": "5e0d326902fd655dc4588a41948150c1ebb9fefddbb7d477940e520800b1bedb",
+    "runtime/glimmer-neo2644.Dockerfile": "06aa1e0db3e8dc85b2bb95019a395af78ffd7e32514557688de79acddac1ee6d"
+  },
+  "packages": "intel-igc-core-2\t2.43.9\nintel-igc-opencl-2\t2.43.9\nintel-ocloc\t26.44.40734.8-0\nintel-opencl-icd\t26.44.40734.8-0\nlibigdgmm12:amd64\t22.10.2\nlibze-intel-gpu1\t26.44.40734.8-0\n",
+  "dynamic_library_resolution": "\tlinux-vdso.so.1 (0x00007f89bd300000)\n\tlibigdgmm.so.12 => /usr/lib/x86_64-linux-gnu/libigdgmm.so.12 (0x00007f89b9377000)\n\tlibstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f89b90d7000)\n\tlibm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x00007f89b8fb1000)\n\tlibgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f89b8f83000)\n\tlibc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x00007f89b8d62000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f89bd302000)\n\tlinux-vdso.so.1 (0x00007f0d11540000)\n\tlibigdgmm.so.12 => /usr/lib/x86_64-linux-gnu/libigdgmm.so.12 (0x00007f0d0d97f000)\n\tlibstdc++.so.6 => /usr/lib/x86_64-linux-gnu/libstdc++.so.6 (0x00007f0d0d6df000)\n\tlibm.so.6 => /usr/lib/x86_64-linux-gnu/libm.so.6 (0x00007f0d0d5b9000)\n\tlibgcc_s.so.1 => /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 (0x00007f0d0d58b000)\n\tlibc.so.6 => /usr/lib/x86_64-linux-gnu/libc.so.6 (0x00007f0d0d36a000)\n\t/lib64/ld-linux-x86-64.so.2 (0x00007f0d11542000)\n",
+  "package_audit": "",
+  "note": "Known Intel release packages with six SHA256 checks; isolated userspace image only, unchanged Glimmer binary and source. Runtime correctness and performance remain separate gates."
+}

@@ -1,0 +1,88 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "prompt": "Depth benchmark request 20261231T034721974478Z_nemo-baseline-512-warmup-1.\nrouting gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.",
+    "max_tokens": 256,
+    "temperature": 0,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "cache_prompt": false,
+    "add_special_tokens": false,
+    "ignore_eos": false
+  },
+  "endpoint": "/v1/completions",
+  "http_status": 200,
+  "events": [
+    {
+      "seconds": 0.2418134409963386,
+      "event": {
+        "id": "cmpl-6b35d3a2-2",
+        "object": "text_completion",
+        "created": 1798689698,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "",
+            "finish_reason": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2418492380020325,
+      "event": {
+        "id": "cmpl-6b35d3a2-2",
+        "object": "text_completion",
+        "created": 1798689698,
+        "model": "nemochonk-exl3",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 512,
+          "completion_tokens": 1,
+          "total_tokens": 513,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 512,
+          "cache_n": 0,
+          "prompt_ms": 240.98,
+          "prompt_per_token_ms": 0.47,
+          "prompt_per_second": 2124.65,
+          "predicted_n": 1,
+          "predicted_ms": 0.0,
+          "predicted_per_token_ms": 0.0,
+          "predicted_per_second": 0.0
+        }
+      }
+    }
+  ],
+  "done": true,
+  "output": "",
+  "valid": false,
+  "errors": [
+    "missing_or_short_server_completion_usage",
+    "insufficient_content_timing_events"
+  ],
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 1,
+    "total_tokens": 513,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 0.2419441449965234,
+  "label": "raw",
+  "flag": false
+}

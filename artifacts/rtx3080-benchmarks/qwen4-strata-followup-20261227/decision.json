@@ -1,0 +1,14 @@
+{
+  "at": "2026-12-27T20:07:58.263296+00:00",
+  "outcome": "The original CUDA13 preset is retained. With the desktop panel restored, five fresh standard-1 runs with default High thinking measured 105.91tok/s median (95.78\u2013113.46) and 3.801s median TTFT. MTP is active. The179.9tok/s/465ms external reference remains unmatched. No tested change gave a reproducible overall improvement.",
+  "artifact": "qwen4-strata-followup-20261227",
+  "reference_target_met": false,
+  "retained": "profile.json; unchanged inference settings",
+  "reference_engine_result": "Official0.1.77 with matching Terminal and signed release feed:103.49tok/s,4.263s TTFT; current engine at matching spec3:102.23tok/s,3.828s. A newer-engine regression is not supported by this comparison.",
+  "ram_finding": "The18GiB container limit caused requested11/11.75GiB expert budgets to be clamped to about10.2GiB. The20GiB-cap attempt actually loaded11.75GiB, but available host RAM fell below4GiB for three samples and the monitor stopped only Strata. Two partial runs measured110.82/110.86tok/s; three subsequent requests failed. This is not a completed or stable full-residency result.",
+  "other_results": "CUDA12 at the same0.1.93 engine version, CPU performance mode, MTP depths2/3/6, helper-thread placement, smaller prompt buffers, fewer pool tasks, zero-copy combine, async launch and forced AVX2 did not outperform the retained preset.",
+  "remaining_limit": "Native traces localize most generation-cycle time outside MTP, in CPU expert work and CPU/GPU handoffs. Prefill traces show substantial wait for weight copies. No physical x1-versus-wider-slot comparison was performed; link latency versus CPU/memory effects remains unresolved.",
+  "full_suite_and_proxbench": "This follow-up is a diagnostic matrix plus a fresh five-run standard-1 control and functional/client checks. Existing full standard/depth and100-trial ProxBench evidence is retained unchanged; no new full ProxBench or High ProxBench result is claimed.",
+  "guard_changes": "No guard was lowered. Full-residency test profile is blocked for normal startup with current shared-host capacity. Controller now refuses a different already-running profile; diagnostic receipts can require actual loaded residency.",
+  "preserved": "Same base model, GGUF revision and UD-IQ4_XS; no adapter; GPU UUID, driver, kernel, B70, gateway and client configurations preserved. No boot autostart. Desktop panel restored; CPU power policy balanced."
+}

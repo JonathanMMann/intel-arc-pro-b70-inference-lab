@@ -1,0 +1,58 @@
+[
+  {
+    "case": "lc_8k_greedy_off1",
+    "target": 8192,
+    "actual": 11872,
+    "fits": true,
+    "remaining": 184736
+  },
+  {
+    "case": "lc_8k_sampled_s42_off7",
+    "target": 8192,
+    "actual": 11881,
+    "fits": true,
+    "remaining": 184727
+  },
+  {
+    "case": "lc_32k_greedy_off7",
+    "target": 32768,
+    "actual": 47135,
+    "fits": true,
+    "remaining": 149473
+  },
+  {
+    "case": "lc_32k_sampled_s43_off15",
+    "target": 32768,
+    "actual": 47108,
+    "fits": true,
+    "remaining": 149500
+  },
+  {
+    "case": "lc_64k_greedy_off15",
+    "target": 65536,
+    "actual": 94859,
+    "fits": true,
+    "remaining": 101749
+  },
+  {
+    "case": "lc_64k_sampled_s137_off0",
+    "target": 65536,
+    "actual": 94882,
+    "fits": true,
+    "remaining": 101726
+  },
+  {
+    "case": "lc_128k_greedy_off0",
+    "target": 131072,
+    "actual": 188268,
+    "fits": true,
+    "remaining": 8340
+  },
+  {
+    "case": "lc_128k_sampled_s2026_off1",
+    "target": 131072,
+    "actual": 188263,
+    "fits": true,
+    "remaining": 8345
+  }
+]

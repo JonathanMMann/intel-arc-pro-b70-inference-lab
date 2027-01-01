@@ -1,0 +1,16 @@
+{
+  "profiles": [
+    "glimmer-nt-original-512k-cache4-low.json",
+    "glimmer-nt-cache-ram8.json",
+    "glimmer-nt-cache-nvme60.json",
+    "glimmer-nt-slots4-cache-ram8.json"
+  ],
+  "fixture_sha256": "8a491b8afa63e28af7b414ece8fae75a8311e2883ef19e7b30aa61ad13f4bedb",
+  "helper_sha256": {
+    "glimmer_cache_second.py": "08433e6324f945302dd230e6bbdd38f23670aea2e0c11070c86ae6bada3e9b8b",
+    "cache_concurrency.py": "fa6542e1dc36ac7c1e357b9b65e357564573359992c1a88fa0f024a8214bfcb2",
+    "cache_serial.py": "7852e4cae3a3d4f555834ecd2836b6ce2973f2d5c31a8f77aeaac86b0ef25205",
+    "bench.py": "295263686c0ba3baa5b7845bbffd1595c44a71aaee85947d02c30fa2382b722e"
+  },
+  "scope": "Same20 native32K histories,8 interleaved histories plus3 C4 groups. Cache reuse is separate from uncached prompt processing and single-stream decode. Four configured slots require observed simultaneous decode; aggregate output is not one-client speed."
+}

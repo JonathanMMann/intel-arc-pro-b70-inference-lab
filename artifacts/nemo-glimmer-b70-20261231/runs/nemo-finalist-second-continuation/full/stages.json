@@ -1,0 +1,133 @@
+[
+  {
+    "stage": "public-code-audit",
+    "returncode": 0,
+    "elapsed_s": 152.13270816199656,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/audit_runner.py",
+      "--target",
+      "<USER_HOME>/Desktop/AI Scripts/intel-arc-pro-b70-inference-lab/benchmarks/run_code_document_depth.py",
+      "--audit-dir",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/speed/public-code-audit/http-audit",
+      "--",
+      "--url",
+      "http://127.0.0.1:8001",
+      "--model",
+      "nemochonk-exl3",
+      "--source-dir",
+      "<USER_HOME>/Desktop/AI Scripts/xenithium-qwen4/source",
+      "--out-dir",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/speed/public-code-120k",
+      "--engine-prefix-cache",
+      "disabled"
+    ]
+  },
+  {
+    "stage": "strict-speed-audit",
+    "returncode": 0,
+    "elapsed_s": 0.1138149809994502,
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/analyze_speed.py",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/speed"
+    ]
+  },
+  {
+    "stage": "start-operational",
+    "returncode": 0,
+    "elapsed_s": 23.52122883599077,
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/manage.py",
+      "start",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json"
+    ]
+  },
+  {
+    "stage": "cache-concurrency",
+    "returncode": 0,
+    "elapsed_s": 360.13220531000115,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/cache_concurrency.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json",
+      "--out",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/cache-concurrency",
+      "--effort",
+      "off"
+    ]
+  },
+  {
+    "stage": "cache-serial",
+    "returncode": 0,
+    "elapsed_s": 26.301271914009703,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/cache_serial.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json",
+      "--workload",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/cache-concurrency/workload.json",
+      "--out",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/cache-serial",
+      "--efforts",
+      "off,high"
+    ]
+  },
+  {
+    "stage": "live-speculation",
+    "returncode": 0,
+    "elapsed_s": 4.319839085001149,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/spec_evidence.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json",
+      "--out",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/live-speculation"
+    ]
+  },
+  {
+    "stage": "proxbench-high50",
+    "returncode": 0,
+    "elapsed_s": 1775.5652022160066,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/proxbench.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json",
+      "--out",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/high50",
+      "--matrix",
+      "high50",
+      "--backend",
+      "xe-serve",
+      "--spec-evidence",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/live-speculation/evidence.json"
+    ]
+  },
+  {
+    "stage": "finalize-high50",
+    "returncode": 0,
+    "elapsed_s": 0.1640664559963625,
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/finalize_prox.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-optimized-cache4.json",
+      "--out",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/high50",
+      "--spec-start",
+      "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/live-speculation/after.prom"
+    ]
+  }
+]

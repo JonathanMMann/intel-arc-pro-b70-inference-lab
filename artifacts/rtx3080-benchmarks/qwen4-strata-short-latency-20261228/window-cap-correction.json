@@ -1,0 +1,11 @@
+{
+  "observation": "Native read_windows uses S=o.spec after option resolution. The suffix/lookup resolver raises S to lookup_max_t while retaining mtp_max_t=4. Existing read path already used 16-token prompt windows. Merely changing raw spec from4 would not widen it.",
+  "source": "evidence/optimization-20261227/source/generate.cpp",
+  "source_lines": [
+    6142,
+    22029,
+    29664
+  ],
+  "action": "Discarded unrun duplicate width and ring candidates after checking effective behavior; no optimization credit assigned.",
+  "measurement_limit": "CUDA runtime counter does not count graph copies or GPU reads from mapped host pages; byte counter totals are lower bounds."
+}

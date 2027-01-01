@@ -1,0 +1,97 @@
+[
+  {
+    "stage": "stop-managed",
+    "returncode": 0,
+    "elapsed_s": 0.06366582400369225
+  },
+  {
+    "stage": "serial-canary",
+    "returncode": 0,
+    "elapsed_s": 65.2140701610042
+  },
+  {
+    "stage": "wide-write-raw-bit-guard",
+    "returncode": 0,
+    "elapsed_s": 22.54969646799873
+  },
+  {
+    "stage": "long-serial-base-candidate",
+    "returncode": 0,
+    "elapsed_s": 822.2044364340036
+  },
+  {
+    "stage": "short-adversarial",
+    "returncode": 0,
+    "elapsed_s": 207.20255565299885
+  },
+  {
+    "stage": "base-greedy-stop",
+    "returncode": 0,
+    "elapsed_s": 0.11384595699928468
+  },
+  {
+    "stage": "base-greedy-launch",
+    "returncode": 0,
+    "elapsed_s": 16.717010086998926
+  },
+  {
+    "stage": "base-greedy",
+    "returncode": 0,
+    "elapsed_s": 65.554172680997
+  },
+  {
+    "stage": "candidate-greedy-stop",
+    "returncode": 0,
+    "elapsed_s": 0.6147249220011872
+  },
+  {
+    "stage": "candidate-greedy-launch",
+    "returncode": 0,
+    "elapsed_s": 18.613925105993985
+  },
+  {
+    "stage": "candidate-greedy",
+    "returncode": 0,
+    "elapsed_s": 59.89745142600441
+  },
+  {
+    "stage": "greedy-compare",
+    "returncode": 0,
+    "elapsed_s": 0.06373047200031579
+  },
+  {
+    "stage": "base-coin-stop",
+    "returncode": 0,
+    "elapsed_s": 0.7648150189997978
+  },
+  {
+    "stage": "base-coin-launch",
+    "returncode": 0,
+    "elapsed_s": 20.568887743000232
+  },
+  {
+    "stage": "base-coin",
+    "returncode": 0,
+    "elapsed_s": 100.2506561140035
+  },
+  {
+    "stage": "candidate-coin-stop",
+    "returncode": 0,
+    "elapsed_s": 0.5643764779961202
+  },
+  {
+    "stage": "candidate-coin-launch",
+    "returncode": 0,
+    "elapsed_s": 22.570802492999064
+  },
+  {
+    "stage": "candidate-coin",
+    "returncode": 0,
+    "elapsed_s": 143.25944219499797
+  },
+  {
+    "stage": "coin-compare",
+    "returncode": 0,
+    "elapsed_s": 1.0650855139974738
+  }
+]

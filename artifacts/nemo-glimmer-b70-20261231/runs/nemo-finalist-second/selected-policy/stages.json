@@ -1,0 +1,77 @@
+[
+  {
+    "stage": "stop-managed",
+    "returncode": 0,
+    "elapsed_s": 0.11394786600430962
+  },
+  {
+    "stage": "base-greedy-stop",
+    "returncode": 0,
+    "elapsed_s": 0.11383491599553963
+  },
+  {
+    "stage": "base-greedy-launch",
+    "returncode": 0,
+    "elapsed_s": 16.825738353996712
+  },
+  {
+    "stage": "base-greedy",
+    "returncode": 0,
+    "elapsed_s": 65.5049651320005
+  },
+  {
+    "stage": "candidate-greedy-stop",
+    "returncode": 0,
+    "elapsed_s": 0.6147529730005772
+  },
+  {
+    "stage": "candidate-greedy-launch",
+    "returncode": 0,
+    "elapsed_s": 18.578842791997886
+  },
+  {
+    "stage": "candidate-greedy",
+    "returncode": 0,
+    "elapsed_s": 59.297820961997786
+  },
+  {
+    "stage": "greedy-compare",
+    "returncode": 0,
+    "elapsed_s": 0.0637261439987924
+  },
+  {
+    "stage": "base-coin-stop",
+    "returncode": 0,
+    "elapsed_s": 0.6646296380058629
+  },
+  {
+    "stage": "base-coin-launch",
+    "returncode": 0,
+    "elapsed_s": 18.61854719099938
+  },
+  {
+    "stage": "base-coin",
+    "returncode": 0,
+    "elapsed_s": 100.25268701599998
+  },
+  {
+    "stage": "candidate-coin-stop",
+    "returncode": 0,
+    "elapsed_s": 0.5644155310001224
+  },
+  {
+    "stage": "candidate-coin-launch",
+    "returncode": 0,
+    "elapsed_s": 18.615567946995725
+  },
+  {
+    "stage": "candidate-coin",
+    "returncode": 0,
+    "elapsed_s": 142.05637894399842
+  },
+  {
+    "stage": "coin-compare",
+    "returncode": 0,
+    "elapsed_s": 1.1152396309989854
+  }
+]

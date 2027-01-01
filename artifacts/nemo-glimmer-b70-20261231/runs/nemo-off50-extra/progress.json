@@ -1,0 +1,17 @@
+{
+  "state": "turn_complete",
+  "turn": 21,
+  "elapsed_s": 1.0039415990031557,
+  "usage": {
+    "prompt_tokens": 104383,
+    "completion_tokens": 184,
+    "total_tokens": 104567,
+    "prompt_tokens_details": {
+      "cached_tokens": 104330
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "finish_reason": "tool_calls"
+}

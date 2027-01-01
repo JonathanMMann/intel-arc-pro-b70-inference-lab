@@ -288,6 +288,69 @@
       "status": "measured_experimental"
     },
     {
+      "id": "qwen4-unsloth-iq4xs-strata",
+      "name": "unsloth/Qwen4-35B-A3B-GGUF (UD-IQ4_XS)",
+      "revision": "252c8a4e6592fd0e6e9a603f0230eb55eddcbe5c",
+      "hardware": [
+        "NVIDIA GeForce RTX 3080 10 GiB"
+      ],
+      "backends": [
+        "Official Strata CUDA Qwen4 engine0.1.89",
+        "Official Strata CUDA Qwen4 engine0.1.93"
+      ],
+      "configurations": [
+        "65536 context; INT8 KV; one slot; MTP; vision off; bounded RAM and SSD offload"
+      ],
+      "evidence": [
+        "artifacts/rtx3080-benchmarks/qwen4-strata-20261223t170716z/README.md",
+        "configs/qwen4-strata-cuda/README.md",
+        "artifacts/rtx3080-benchmarks/qwen4-strata-engine0193-20261223/README.md"
+      ],
+      "status": "measured_experimental"
+    },
+    {
+      "id": "nemo-nano-exl3-312-xe-b70",
+      "name": "NemoChonk Nano95B-A7B EXL3 sc_3.12bpw",
+      "revision": "f4660a27f1dbafca10fc82f1b0fda5f5a7d0ef4e",
+      "hardware": [
+        "Intel Arc Pro B70 32 GB +64 GB installed host RAM"
+      ],
+      "backends": [
+        "xe-serve v0.20.1",
+        "xe-serve v0.20.1+local-http-eos1",
+        "v0.20.1+http-eos1+reviewed-F9-source-port; accepted-v0.20.0 kernel pack"
+      ],
+      "configurations": [
+        "Native MTP2; FP8 DSA KV/BF16 MTP;131K cold speed reference",
+        "Authenticated512K operational profile;4 GiB host lineage checkpoints;one active slot",
+        "Second pass:512K native MTP3,32K proposal list,copy-draft15; uncompressed expert residency; release kernel pack;4GiB operational lineage cache"
+      ],
+      "evidence": [
+        "artifacts/nemo-glimmer-b70-20261231/README.md",
+        "configs/nemo-glimmer-b70/README.md"
+      ],
+      "status": "measured_local"
+    },
+    {
+      "id": "muse-glimmer15-int4-bline-b70",
+      "name": "Muse Glimmer1.5 30B officialINT4 QAT",
+      "revision": "a40eef960bfbb0afd41ced4ba1fc168f46d968bf",
+      "hardware": [
+        "Intel Arc Pro B70 32 GB +64 GB installed host RAM"
+      ],
+      "backends": [
+        "Public source-built B-Line013c4c7 + pinned otaliptus0065-0069 + native-tokenize endpoint"
+      ],
+      "configurations": [
+        "DBlaze-P8; original64K dynamic draft head;int8 KV;512K context;one slot;native low/high controls"
+      ],
+      "evidence": [
+        "artifacts/nemo-glimmer-b70-20261231/README.md",
+        "configs/nemo-glimmer-b70/README.md"
+      ],
+      "status": "measured_local"
+    },
+    {
       "id": "qwen4-35b-a3b-bline-autoround-xenithium",
       "name": "Qwen4-35B-A3B B-Line AutoRound INT4",
       "hardware": [

@@ -1,0 +1,100 @@
+[
+  {
+    "stage": "stop-managed",
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/manage.py",
+      "stop",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-eos1-baseline.json"
+    ],
+    "state": "complete",
+    "returncode": 0,
+    "elapsed_s": 0.6145121199951973
+  },
+  {
+    "stage": "long-http-regression",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/source/xe-serve/tests/xe_exact_parity_harness.py",
+      "--family",
+      "nemochonk",
+      "--model",
+      "/models/nemo-exl3-sc-3.12bpw",
+      "--binary",
+      "<WORKSPACE>/harness_docker.py",
+      "--base-binary",
+      "<WORKSPACE>/harness_docker.py",
+      "--axes",
+      "base_vs_candidate",
+      "--kernels",
+      "/opt/xe-serve/kernels",
+      "--cand-env",
+      "B70_PARITY_IMAGE=b70-nemo-glimmer/xe-serve:v0.20.1-http-eos1",
+      "--max-seq",
+      "196608",
+      "--long-context",
+      "--thinking",
+      "both",
+      "--context-depths",
+      "8192,32768,65536,131072",
+      "--extra-arg=--moe-host-gb",
+      "--extra-arg=24",
+      "--startup-timeout",
+      "900",
+      "--request-timeout",
+      "900",
+      "--out",
+      "b70-nemo-glimmer/runs/nemo-http-eos1-validation/regression"
+    ],
+    "state": "complete",
+    "returncode": 0,
+    "elapsed_s": 855.4736918049966
+  },
+  {
+    "stage": "start-managed",
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/manage.py",
+      "start",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-eos1-baseline.json"
+    ],
+    "state": "complete",
+    "returncode": 0,
+    "elapsed_s": 24.779874353000196
+  },
+  {
+    "stage": "full-speed",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/full_speed.py",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-eos1-baseline.json",
+      "--out",
+      "b70-nemo-glimmer/runs/nemo-http-eos1-validation/speed",
+      "--max-context",
+      "131072",
+      "--backend",
+      "xe-serve",
+      "--prefix-cache",
+      "disabled"
+    ],
+    "state": "complete",
+    "returncode": 0,
+    "elapsed_s": 471.3697169369989
+  },
+  {
+    "stage": "audit-speed",
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/analyze_speed.py",
+      "b70-nemo-glimmer/runs/nemo-http-eos1-validation/speed"
+    ],
+    "state": "complete",
+    "returncode": 0,
+    "elapsed_s": 0.11379502499767113
+  }
+]

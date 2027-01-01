@@ -1,0 +1,52 @@
+{
+  "classification": "owner_measurement",
+  "screens": [
+    {
+      "profile": "01-nemo-dflash-int4-131k",
+      "measured": 18,
+      "median_decode_tps": 101.76265455848176,
+      "min_decode_tps": 90.40187733696003,
+      "max_decode_tps": 113.33332085111545,
+      "pooled_decode_tps": 101.96712885899629,
+      "all_cached_tokens_zero": true,
+      "domains": {
+        "chat": 95.40099622197872,
+        "code": 106.10288528553133,
+        "ops": 101.55317199927704,
+        "prose": 101.57421073415591
+      }
+    },
+    {
+      "profile": "02-nemo-dflash-bf16-131k",
+      "measured": 18,
+      "median_decode_tps": 97.75710014888902,
+      "min_decode_tps": 91.29205922981892,
+      "max_decode_tps": 114.22051495499166,
+      "pooled_decode_tps": 99.29752133486467,
+      "all_cached_tokens_zero": true,
+      "domains": {
+        "chat": 91.7312718031283,
+        "code": 96.61644919954885,
+        "ops": 97.40683679224068,
+        "prose": 98.47595027211645
+      }
+    },
+    {
+      "profile": "03-nemo-baseline",
+      "measured": 18,
+      "median_decode_tps": 115.76458477316433,
+      "min_decode_tps": 101.3944642567772,
+      "max_decode_tps": 126.32291112455813,
+      "pooled_decode_tps": 113.41079380816946,
+      "all_cached_tokens_zero": true,
+      "domains": {
+        "chat": 102.5717169070029,
+        "code": 120.19306961356321,
+        "ops": 114.83820446379912,
+        "prose": 105.00546071550674
+      }
+    }
+  ],
+  "selected": "nemo-baseline",
+  "reason": "MTP2 leads repeated sampled mixed/fresh code; DFlash candidates are slower and have lower long-context throughput."
+}

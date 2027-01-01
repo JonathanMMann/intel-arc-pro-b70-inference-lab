@@ -1,0 +1,208 @@
+[
+  {
+    "profile": "glimmer-nt-baseline.json",
+    "returncode": 0,
+    "elapsed_s": 144.32090388199867,
+    "fresh": {
+      "measured": 9,
+      "median_decode_tps": 148.2630132550974,
+      "min_decode_tps": 135.49076558789415,
+      "max_decode_tps": 178.17448717686347,
+      "pooled_decode_tps": 150.85233331459972,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "code": 148.2630132550974
+      }
+    },
+    "depth": {
+      "workload_sha256": "cb9dc297a5254a186e4a1054dcd8eb21e9a835c4ad459b7f65410cae0ec89d9e",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 124.5081781987121,
+          "ttft_s": 1.1616289410012541,
+          "effective_prefill_tps": 3523.5003670553187,
+          "server_prefill_tps": null
+        },
+        "code-depth-32768": {
+          "decode_tps": 170.9343129652985,
+          "ttft_s": 9.924035862000892,
+          "effective_prefill_tps": 3300.0686873169884,
+          "server_prefill_tps": null
+        },
+        "code-depth-102400": {
+          "decode_tps": 138.93336006318245,
+          "ttft_s": 36.32616397699894,
+          "effective_prefill_tps": 2818.629571369866,
+          "server_prefill_tps": null
+        }
+      }
+    }
+  },
+  {
+    "profile": "glimmer-nt-neo2644.json",
+    "returncode": 1,
+    "elapsed_s": 3.1680423399957363,
+    "status": "Rejected or incomplete screen; retain raw failure and continue independent candidates."
+  },
+  {
+    "profile": "glimmer-nt-official-assistant.json",
+    "returncode": 0,
+    "elapsed_s": 137.31476780500088,
+    "fresh": {
+      "measured": 9,
+      "median_decode_tps": 149.37427796118132,
+      "min_decode_tps": 138.78928155742858,
+      "max_decode_tps": 169.86872154138155,
+      "pooled_decode_tps": 151.2571533792824,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "code": 149.37427796118132
+      }
+    },
+    "depth": {
+      "workload_sha256": "cb9dc297a5254a186e4a1054dcd8eb21e9a835c4ad459b7f65410cae0ec89d9e",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 114.52451253876029,
+          "ttft_s": 1.1612762669974472,
+          "effective_prefill_tps": 3524.570437130097,
+          "server_prefill_tps": null
+        },
+        "code-depth-32768": {
+          "decode_tps": 157.81499928983945,
+          "ttft_s": 9.930992523004534,
+          "effective_prefill_tps": 3297.7569889551964,
+          "server_prefill_tps": null
+        },
+        "code-depth-102400": {
+          "decode_tps": 106.75909739785315,
+          "ttft_s": 36.2082767460015,
+          "effective_prefill_tps": 2827.806490716435,
+          "server_prefill_tps": null
+        }
+      }
+    }
+  },
+  {
+    "profile": "glimmer-nt-chunk512.json",
+    "returncode": 0,
+    "elapsed_s": 143.7147730029974,
+    "fresh": {
+      "measured": 9,
+      "median_decode_tps": 148.11478378224515,
+      "min_decode_tps": 135.39006977917074,
+      "max_decode_tps": 178.1016874227338,
+      "pooled_decode_tps": 150.71533151762057,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "code": 148.11478378224515
+      }
+    },
+    "depth": {
+      "workload_sha256": "cb9dc297a5254a186e4a1054dcd8eb21e9a835c4ad459b7f65410cae0ec89d9e",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 114.69015204613335,
+          "ttft_s": 1.2269960819976404,
+          "effective_prefill_tps": 3335.7889728028254,
+          "server_prefill_tps": null
+        },
+        "code-depth-32768": {
+          "decode_tps": 101.80849184069159,
+          "ttft_s": 10.43589013699966,
+          "effective_prefill_tps": 3138.208583078826,
+          "server_prefill_tps": null
+        },
+        "code-depth-102400": {
+          "decode_tps": 114.91379121496306,
+          "ttft_s": 37.84228338599496,
+          "effective_prefill_tps": 2705.7035368508837,
+          "server_prefill_tps": null
+        }
+      }
+    }
+  },
+  {
+    "profile": "glimmer-nt-chunk2048.json",
+    "returncode": 0,
+    "elapsed_s": 136.003470620999,
+    "fresh": {
+      "measured": 9,
+      "median_decode_tps": 147.94448220668812,
+      "min_decode_tps": 135.2772666143953,
+      "max_decode_tps": 177.8050960253814,
+      "pooled_decode_tps": 150.5446625935746,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "code": 147.94448220668812
+      }
+    },
+    "depth": {
+      "workload_sha256": "cb9dc297a5254a186e4a1054dcd8eb21e9a835c4ad459b7f65410cae0ec89d9e",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 124.39992358632531,
+          "ttft_s": 1.1585632040005294,
+          "effective_prefill_tps": 3532.824092692426,
+          "server_prefill_tps": null
+        },
+        "code-depth-32768": {
+          "decode_tps": 170.83704008171946,
+          "ttft_s": 9.83007166999596,
+          "effective_prefill_tps": 3331.61355272331,
+          "server_prefill_tps": null
+        },
+        "code-depth-102400": {
+          "decode_tps": 138.939779963983,
+          "ttft_s": 35.971699371002614,
+          "effective_prefill_tps": 2846.4043064514844,
+          "server_prefill_tps": null
+        }
+      }
+    }
+  },
+  {
+    "profile": "glimmer-nt-context1m.json",
+    "returncode": 0,
+    "elapsed_s": 136.4123654579962,
+    "fresh": {
+      "measured": 9,
+      "median_decode_tps": 147.91194902877712,
+      "min_decode_tps": 135.20805180416457,
+      "max_decode_tps": 177.85451613497082,
+      "pooled_decode_tps": 150.51827862508836,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "code": 147.91194902877712
+      }
+    },
+    "depth": {
+      "workload_sha256": "cb9dc297a5254a186e4a1054dcd8eb21e9a835c4ad459b7f65410cae0ec89d9e",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 124.36864119341789,
+          "ttft_s": 1.1581682799951523,
+          "effective_prefill_tps": 3534.028751000789,
+          "server_prefill_tps": null
+        },
+        "code-depth-32768": {
+          "decode_tps": 170.95494168497828,
+          "ttft_s": 9.93261539300147,
+          "effective_prefill_tps": 3297.2181750916966,
+          "server_prefill_tps": null
+        },
+        "code-depth-102400": {
+          "decode_tps": 138.80816137179818,
+          "ttft_s": 36.23278470100195,
+          "effective_prefill_tps": 2825.8937546461507,
+          "server_prefill_tps": null
+        }
+      }
+    }
+  }
+]

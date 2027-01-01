@@ -1,0 +1,65 @@
+{
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "nemochonk-exl3",
+        "object": "model",
+        "created": 1798720946,
+        "owned_by": "xe-serve",
+        "type": "model",
+        "display_name": "nemochonk-exl3",
+        "max_model_len": 524288,
+        "meta": {
+          "n_ctx": 524288
+        },
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        }
+      }
+    ],
+    "has_more": false
+  },
+  "health": {
+    "http_status": 200,
+    "body": "{\"status\":\"ok\",\"model\":\"nemochonk-exl3\",\"architecture\":\"nemochonk\",\"device\":\"pipeline x1\",\"vram_gib\":0.00,\"vram_kv_pool_gib\":0.00,\"max_seq\":524288,\"effective_max_seq\":524288,\"kv_pool_capacity_tokens\":null,\"kv_pool_used_tokens\":null,\"kv_pool_free_tokens\":null,\"compact_at_tokens\":445644,\"loop_depth\":1,\"version\":\"0.20.1\"}"
+  },
+  "checks": [
+    {
+      "effort": "off",
+      "valid": true,
+      "correct": true,
+      "native_usage_agree": true,
+      "prompt_tokens": 33,
+      "template_sha256": "e09fbc22f727f5f222f289b2a25dbb3bfbb52de770459b446a45ea4221931fc3",
+      "output": "17 multiplied by 19 is **323**, because 17 \u00d7 19 = 17 \u00d7 (20 \u2212 1) = 340 \u2212 17 = 323."
+    },
+    {
+      "effort": "low",
+      "valid": true,
+      "correct": true,
+      "native_usage_agree": true,
+      "prompt_tokens": 29,
+      "template_sha256": "adddd376f4a7f1859346e09288a88d1483d2e5cd56f23f586ecd39c3fce2e84a",
+      "output": "I need to respond with simple arithmetic and a brief explanation. 23*29 = 23*(30-1)=690-23=667. Keep it concise. Ensure no issue. Respond.23 \u00d7 29 = **667**.\n\nBrief explanation: 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = **667**."
+    },
+    {
+      "effort": "high",
+      "valid": true,
+      "correct": true,
+      "native_usage_agree": true,
+      "prompt_tokens": 29,
+      "template_sha256": "b51cb22c7fc9ce5dec073e72a1473fc8ebf371abf5ea48a7e133f80c066e82ef",
+      "output": "I need respond to user simple arithmetic 23*29 with brief explanation. Should compute: 23*29 = 23*(30-1)=690-23=667. Or 29*(20+3)=580+87=667. Should brief explanation. Respond concise. Ensure no mistakes: 23*30=690, minus 23 = 667. Respond perhaps \"23 \u00d7 29 = 667. You can calculate it as 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667.\" That's brief. Should have no extra.23 \u00d7 29 = **667**.\n\nBrief explanation: 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = **667**."
+    }
+  ],
+  "distinct_native_controls": true,
+  "tool_call_valid": true,
+  "tool_native_usage_agree": true,
+  "passed": true
+}

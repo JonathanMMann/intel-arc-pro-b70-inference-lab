@@ -1,0 +1,346 @@
+[
+  {
+    "profile": "03-glimmer-nt-official-assistant",
+    "fresh_comparisons": [
+      {
+        "id": "code-cache",
+        "repeat": 0,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": false,
+        "counts_equal": true,
+        "valid": true
+      }
+    ],
+    "scope": "Observed sampled fresh replays, including warmup. Different drafter policies need not share the same sampled RNG trajectory."
+  },
+  {
+    "profile": "04-glimmer-nt-chunk512",
+    "fresh_comparisons": [
+      {
+        "id": "code-cache",
+        "repeat": 0,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      }
+    ],
+    "scope": "Observed sampled fresh replays, including warmup. Different drafter policies need not share the same sampled RNG trajectory."
+  },
+  {
+    "profile": "05-glimmer-nt-chunk2048",
+    "fresh_comparisons": [
+      {
+        "id": "code-cache",
+        "repeat": 0,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      }
+    ],
+    "scope": "Observed sampled fresh replays, including warmup. Different drafter policies need not share the same sampled RNG trajectory."
+  },
+  {
+    "profile": "06-glimmer-nt-context1m",
+    "fresh_comparisons": [
+      {
+        "id": "code-cache",
+        "repeat": 0,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 1,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 2,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-cache",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-queue",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      },
+      {
+        "id": "code-parser",
+        "repeat": 3,
+        "request_equal": true,
+        "output_equal": true,
+        "counts_equal": true,
+        "valid": true
+      }
+    ],
+    "scope": "Observed sampled fresh replays, including warmup. Different drafter policies need not share the same sampled RNG trajectory."
+  }
+]

@@ -1,0 +1,23 @@
+{
+  "passed": true,
+  "executed_tests": [
+    "bind-host",
+    "chat-muse",
+    "kernel-guard-host",
+    "kv-spill-host",
+    "muse-host",
+    "server",
+    "thinking-effort-host",
+    "tokenizer"
+  ],
+  "failures_or_skips": [],
+  "runtime_unchanged": true,
+  "runtime_before_sha256": {
+    "build/bline-server": "40df18522d0cb4a608c3a1cb672e297ba319846fb40b3017a22d8b9b46f25ce4",
+    "build/libxenithium_kernels_xl.so": "be5853d96d153280b80162a881a0faa56f5e180ee380fc666a7313fb93dfac78"
+  },
+  "runtime_after_sha256": {
+    "build/bline-server": "40df18522d0cb4a608c3a1cb672e297ba319846fb40b3017a22d8b9b46f25ce4",
+    "build/libxenithium_kernels_xl.so": "be5853d96d153280b80162a881a0faa56f5e180ee380fc666a7313fb93dfac78"
+  }
+}

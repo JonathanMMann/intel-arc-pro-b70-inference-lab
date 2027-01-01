@@ -1,0 +1,4195 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "prompt": "Depth benchmark request 20261231T034721974478Z_nemo-baseline-512-warmup-1.\nrouting gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput quantized attention residual embedding token context scheduler bandwidth cache logits sampler layer weights matmul routing gate expert tensor kernel batch prefill decode latency throughput\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.",
+    "max_tokens": 256,
+    "temperature": 0,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "cache_prompt": false,
+    "add_special_tokens": false,
+    "ignore_eos": true
+  },
+  "endpoint": "/v1/completions",
+  "http_status": 200,
+  "events": [
+    {
+      "seconds": 0.248785638003028,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.27166381099959835,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2716825660027098,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.27168899800017243,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2952568680047989,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.29526742700545583,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2952727070005494,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3197343339998042,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.34190387499984354,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3419194439993589,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3419248940044781,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.36473999900044873,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.36475006800174015,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3647542360049556,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38599972300289664,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38601140399987344,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38601727499917615,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4080603600014001,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4080729440029245,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4080765100006829,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4301253160010674,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.430142989003798,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.43015107400424313,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4506383660045685,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4506628119997913,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.45068025400541956,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.47156187200016575,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.49159349399997154,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4916154950042255,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4916233900003135,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5122649200056912,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5123153040040052,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5123212649996276,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5352936340059387,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5550723540000035,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5551078300049994,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5551220769993961,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5745617440043134,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5745878029993037,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5746007370034931,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5944748250039993,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5945190980055486,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5945268630021019,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6157119460040121,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6157764770032372,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6157930879999185,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6351349930046126,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.635162955004489,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6351674239995191,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6541610890053562,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6541820480051683,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6541881200028001,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6720940459999838,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6721221680054441,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6721284900049795,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6919617720050155,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.691990416002227,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6919963770051254,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7107914520020131,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7108413550013211,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7108538380052778,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7300377089995891,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7300580470036948,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7491787000035401,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.749204768006166,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7492112899999483,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7675651820027269,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7675876840003184,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7676056980053545,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7860314040008234,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7860500189999584,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7860772190033458,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8039356470035273,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8039566060033394,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8039737580038491,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8227649360051146,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8227977470014594,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8228034280036809,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.840619857001002,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.840654131003248,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8406592510000337,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8598779960011598,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8598993260020507,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8599161170059233,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8782433300002594,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8782701900054235,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8782871610019356,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8981168970058206,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8981675210015965,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.898174033005489,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9162506280044909,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9162838600022951,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9339840220054612,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9340122249996057,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9340178960046615,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9536138850016869,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9536569449992385,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9536653010000009,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9709814270026982,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9710155300053884,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9710235849997844,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9895129500000621,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9895461420019274,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.989567201002501,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0066153970037703,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0066511440018076,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0066590890055522,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0242062760007684,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.024239418002253,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0242478130021482,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0424679960051435,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.042527808000159,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0604249169991817,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0604877549994853,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0604985150057473,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.078151189001801,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.078170394001063,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0781763150007464,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0958503889996791,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.095884633003152,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.095890724005585,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.113938455004245,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1139685010057292,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1139741920051165,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.131838831002824,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1318698190007126,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1318779040011577,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1501032860032865,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.150131088004855,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1501361370028462,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1675575000044773,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1675762650047545,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1675803020043531,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.185233166004764,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1852628120032023,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1852669389991206,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2030396970003494,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2030510879994836,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2030551260031643,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2207211650020326,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2207291800004896,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2207323650000035,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2382836700053304,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2382918850053102,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2382950110040838,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.255366851000872,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.255374385000323,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2553773510007886,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2730599110000185,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2730691980032134,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2730724740031292,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2907159810056328,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2907223830043222,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3086755770054879,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3086868280006456,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3087062539998442,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3261765880015446,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.326189562001673,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3262030469995807,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3437891470020986,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3437994359992445,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3438249540049583,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3611119750057696,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3611213130061515,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.361125991003064,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3781574160020682,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.378177944003255,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3781821020020288,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3956095860048663,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3956184519993258,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4129247200035024,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4129330050054705,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4129388959991047,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4304115240011015,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4304242380021606,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.430439997006033,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.448095366002235,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4481021290048375,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.465299663002952,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4830885710034636,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4831070660002297,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.483116262999829,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5007991930033313,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.500809052005934,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.500813710001239,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5178586300025927,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.517876083002193,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5178841480010306,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5354290809991653,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5526550979993772,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5526649870007532,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5526695250009652,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5702928240061738,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5703072910037008,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.570314224001777,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.588001121999696,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5880109100035043,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6056204030028312,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6056304020021344,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6056348600031924,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6228648760006763,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6228750750015024,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6228876880049938,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6401199480023934,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6401299760036636,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6580132900053286,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6580228180027916,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6580267760000424,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.675597026005562,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6756063930006349,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.675610170001164,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6928218510001898,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6928316789999371,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6928359770026873,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.710005249005917,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7100143060015398,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7100180330016883,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7272652410028968,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.727278826001566,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.727301658000215,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7449499040012597,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7623736009991262,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.762382377004542,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7623856930003967,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7799050780013204,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7799169499994605,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7799287930029095,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7970036180049647,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.797015399999509,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.79701990900503,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8142008319991874,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8322511780061177,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Be",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8322650539994356,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " detailed",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8322716660040896,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ".\n",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8497144480061252,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "Explain",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8497239760035882,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " how",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.849727813001664,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " a",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.866654372002813,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Mi",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8666638900031103,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "xture",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8666675970016513,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " of",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.883384485001443,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " Experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8833947340026498,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " router",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8834022880037082,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " selects",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.900507591002679,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " experts",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9005173390032724,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": ",",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9005214070057264,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " then",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.917817945999559,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " describe",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9178273229990737,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " why",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9354378480056766,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " active",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9354505619994598,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9354543590015965,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " count",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9529662400018424,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " differs",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9529797850045725,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " from",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9529853660060326,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " total",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9649455800026772,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": " parameter",
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9649632130021928,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "text": "",
+            "finish_reason": "length"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.964979944001243,
+      "event": {
+        "id": "cmpl-6b35d3a3-3",
+        "object": "text_completion",
+        "created": 1798689699,
+        "model": "nemochonk-exl3",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 512,
+          "completion_tokens": 256,
+          "total_tokens": 768,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 512,
+          "cache_n": 0,
+          "prompt_ms": 222.23,
+          "prompt_per_token_ms": 0.43,
+          "prompt_per_second": 2303.92,
+          "predicted_n": 256,
+          "predicted_ms": 1742.07,
+          "predicted_per_token_ms": 6.83,
+          "predicted_per_second": 146.38,
+          "spec_drafted": 186,
+          "spec_accepted": 161,
+          "spec_accept_rate": 86.56,
+          "draft_n": 186,
+          "draft_n_accepted": 161,
+          "draft_rounds": 93
+        }
+      }
+    }
+  ],
+  "done": true,
+  "output": "Explain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter count. Be detailed.\nExplain how a Mixture of Experts router selects experts, then describe why active parameter count differs from total parameter",
+  "valid": true,
+  "usage": {
+    "prompt_tokens": 512,
+    "completion_tokens": 256,
+    "total_tokens": 768,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 1.9651604710015818,
+  "ttft_s": 0.248785638003028,
+  "completion_tokens": 256,
+  "prompt_tokens": 512,
+  "decode_tps": 148.5875493066672,
+  "effective_prefill_tps": 2057.996611499609,
+  "e2e_output_tps": 130.26925982768455,
+  "content_events": 255,
+  "server_timings": {
+    "prompt_n": 512,
+    "cache_n": 0,
+    "prompt_ms": 222.23,
+    "prompt_per_token_ms": 0.43,
+    "prompt_per_second": 2303.92,
+    "predicted_n": 256,
+    "predicted_ms": 1742.07,
+    "predicted_per_token_ms": 6.83,
+    "predicted_per_second": 146.38,
+    "spec_drafted": 186,
+    "spec_accepted": 161,
+    "spec_accept_rate": 86.56,
+    "draft_n": 186,
+    "draft_n_accepted": 161,
+    "draft_rounds": 93
+  },
+  "cached_tokens": 0,
+  "label": "raw",
+  "flag": true
+}

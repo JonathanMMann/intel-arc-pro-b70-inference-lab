@@ -1,0 +1,11 @@
+{
+  "requested_maximum": "65536",
+  "observed_sweep_rows": [
+    4074,
+    10215,
+    14303,
+    18432
+  ],
+  "maximum_observed_rows": 18432,
+  "scope": "Diagnostic timestamp profiling, not production throughput. Actual EXL3 sweep width is capped by its scratch arena; requested maximum alone is not the effective width."
+}

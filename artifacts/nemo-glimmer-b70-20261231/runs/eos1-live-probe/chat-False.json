@@ -1,0 +1,136 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is two plus two? Reply with only the number."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "ignore_eos": false
+  },
+  "endpoint": "/v1/chat/completions",
+  "http_status": 200,
+  "events": [
+    {
+      "seconds": 0.21123481100221397,
+      "event": {
+        "id": "chatcmpl-6b35d3a5-5",
+        "object": "chat.completion.chunk",
+        "created": 1798689701,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "role": "assistant",
+              "content": ""
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.21125864600617206,
+      "event": {
+        "id": "chatcmpl-6b35d3a5-5",
+        "object": "chat.completion.chunk",
+        "created": 1798689701,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "4"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2286322390064015,
+      "event": {
+        "id": "chatcmpl-6b35d3a5-5",
+        "object": "chat.completion.chunk",
+        "created": 1798689701,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {},
+            "finish_reason": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2286521560017718,
+      "event": {
+        "id": "chatcmpl-6b35d3a5-5",
+        "object": "chat.completion.chunk",
+        "created": 1798689701,
+        "model": "nemochonk-exl3",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 29,
+          "completion_tokens": 2,
+          "total_tokens": 31,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 29,
+          "cache_n": 0,
+          "prompt_ms": 210.68,
+          "prompt_per_token_ms": 7.26,
+          "prompt_per_second": 137.65,
+          "predicted_n": 2,
+          "predicted_ms": 17.36,
+          "predicted_per_token_ms": 17.36,
+          "predicted_per_second": 57.62,
+          "spec_drafted": 2,
+          "spec_accepted": 0,
+          "spec_accept_rate": 0.0,
+          "draft_n": 2,
+          "draft_n_accepted": 0,
+          "draft_rounds": 1
+        }
+      }
+    }
+  ],
+  "done": true,
+  "output": "4",
+  "valid": false,
+  "errors": [
+    "insufficient_content_timing_events"
+  ],
+  "usage": {
+    "prompt_tokens": 29,
+    "completion_tokens": 2,
+    "total_tokens": 31,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 0.2287123080022866,
+  "label": "chat",
+  "flag": false
+}

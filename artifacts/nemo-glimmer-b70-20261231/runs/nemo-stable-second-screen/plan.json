@@ -1,0 +1,15 @@
+{
+  "profiles": [
+    "nemo-eos1-mtp2-512k.json",
+    "nemo-eos1-controlled-512k.json",
+    "nemo-stable-mtp3-conf15.json",
+    "nemo-stable-mtp3-conf50.json",
+    "nemo-stable-mtp2-conf15.json",
+    "nemo-stable-262k.json",
+    "nemo-stable-131k.json",
+    "nemo-stable-wide64k.json",
+    "nemo-stable-uncompressed.json",
+    "nemo-stable-spin2ms.json"
+  ],
+  "scope": "Exploratory second attempt after source ports failed serial parity. Uses accepted f13 HTTP image and unchanged kernel pack. Fresh mixed512/high/T1/P1/K0/min_p0.005,3 repeats; fixed native4K/32K/100K holdouts. Same experiment expert seed reset before every launch; first accepted configuration does not use that file. Do not call screen maxima confirmed gains or compare cached prefill."
+}

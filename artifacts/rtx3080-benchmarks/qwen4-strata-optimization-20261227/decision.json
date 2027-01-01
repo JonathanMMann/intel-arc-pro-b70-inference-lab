@@ -1,0 +1,92 @@
+{
+  "outcome": "The original inference settings are retained:18GiB container cap,10GiB expert RAM,7CPU workers,MTP4,64K INT8 context,fixed GPU cache,zero miss-weight streaming,and direct PLE/expert reads. The final five-run standard-1 repeat measured103.66tok/s median with3.831s fresh-prompt TTFT. The contiguous expert pack passed byte-for-byte and functional checks but did not demonstrate a consistent overall gain in the full suite, so it remains an optional experiment. The external179.9tok/s/465ms reference is not reproduced.",
+  "selected_profile": "profile.json",
+  "selected_run": "restored-standard5",
+  "retained_inference_settings_unchanged": true,
+  "reference_target_tokens_per_second": 179.9,
+  "reference_target_met": false,
+  "default_reasoning": "high; unchanged",
+  "base_model_quantization": "Qwen4-35B-A3B Unsloth UD-IQ4_XS; no adapter; unchanged",
+  "final_standard1": {
+    "ttftMs": 3830.6913990000003,
+    "promptTps": 152.45289666310703,
+    "genTps": 103.66195228883277
+  },
+  "final_samples": [
+    {
+      "index": 1,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3830.6913990000003,
+      "promptTps": 152.45289666310703,
+      "genTps": 106.72574106358653
+    },
+    {
+      "index": 2,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 4016.741318999999,
+      "promptTps": 145.39148867704324,
+      "genTps": 103.66195228883277
+    },
+    {
+      "index": 3,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3790.3811779999996,
+      "promptTps": 154.07421379929616,
+      "genTps": 110.68896000892342
+    },
+    {
+      "index": 4,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3790.9225659999975,
+      "promptTps": 154.05221020280803,
+      "genTps": 95.53961057736261
+    },
+    {
+      "index": 5,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3963.5339440000025,
+      "promptTps": 147.3432568640062,
+      "genTps": 101.7171124634987
+    }
+  ],
+  "initial_control": {
+    "ttftMs": 3834.1371750000008,
+    "promptTps": 152.05507090392504,
+    "genTps": 97.24829852717951
+  },
+  "candidate_full_suite_artifact": "artifacts/rtx3080-benchmarks/qwen4-strata-20261227t171110z",
+  "rejected_changes": [
+    "Wider or forced CPU prefill sharing did not yield a consistent overall gain.",
+    "512-token prompt chunks worsened short-prompt latency.",
+    "Lower and higher MTP confidence thresholds did not recover the missing generation speed.",
+    "Eleven workers and a20GiB cap did not yield a useful gain.",
+    "Refreshed cache placement screened at112.64tok/s but repeated at104.57tok/s across five runs.",
+    "GPU hit planning and measured-link automatic prefill rules did not improve overall performance; one auto rule worsened short TTFT to11.52s.",
+    "Mapped PLE reads measured101.64tok/s and4.57s TTFT after warmup."
+  ],
+  "stage_findings": {
+    "prefill": "Native diagnostic GPU timeline spent approximately65\u201370% waiting for copied weights; host staging overlaps and must not be added.",
+    "decode": "Low-overhead timing: approximately2.0\u20132.2 tokens per20\u201322ms window; verify18\u201319ms, including GPU-reach wait9\u201310ms and host work8\u20139ms (CPU expert work6\u20137ms); drafting approximately2ms.",
+    "thinking_comparison": "Explicit High100.50tok/s versus off96.69tok/s in the interleaved custom test; disabling thinking did not recover the reference speed.",
+    "sampled_generation_link": "A separate52-input-token,512-output-token High diagnostic sampled approximately0.17GB/s receive traffic during the middle of generation. Not a standard-1 workload or a controlled x1/x16 test. No sustained-link-saturation explanation is established."
+  },
+  "reference_engine_comparison": {
+    "at": "2026-12-27T17:39:14.308863+00:00",
+    "state": "blocked_by_download_speed",
+    "downloaded_bytes": 3125248,
+    "expected_bytes": 717974995,
+    "cancelled_download_pids": [
+      2410863
+    ],
+    "reason": "Observed approximately25-30KB/s; an engine-version A/B cannot be completed from this partial archive. No unverified component was installed.",
+    "partial_archive": "data-reference0177/install/archives/strata-q4-lite-0.1.77-linux-x86_64-cuda-cuda13.tar.gz.partial"
+  },
+  "desktop_panel": "restored; other optional apps remain closed by authorization",
+  "resource_policy": "4GiB available-RAM guard and shared GPU lease retained; no driver, kernel, ESF, B70 or gateway configuration change",
+  "proxbench": "The prior completed100-trial December24 matrix remains applicable to the retained runtime settings; it was not rerun for rejected candidates."
+}

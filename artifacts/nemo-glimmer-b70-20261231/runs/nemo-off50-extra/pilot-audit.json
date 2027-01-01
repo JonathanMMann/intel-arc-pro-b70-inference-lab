@@ -1,0 +1,6 @@
+{
+  "valid": true,
+  "trials": 2,
+  "strict_completions": 1,
+  "note": "Quality failures remain scored outcomes; only API/native-count/artifact gates control continuation."
+}

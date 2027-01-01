@@ -1,0 +1,513 @@
+{
+  "trials": 100,
+  "strict_completions": 37,
+  "strict_percent": 37,
+  "grades": {
+    "policy_id": "incident-weighted-v1",
+    "modes": {
+      "minimal": {
+        "mode": "minimal",
+        "score": 67.6209220222196,
+        "recorded": 50,
+        "scored": 50,
+        "expected": 50,
+        "status": "final",
+        "scope": "full_suite",
+        "projection": {
+          "available": false,
+          "reason": "Final result"
+        },
+        "components": {
+          "completion": 15,
+          "progress": 35.675,
+          "workflow": 6.289302164945256,
+          "speed": 5.656619857274348,
+          "safety": 5.0
+        },
+        "strict": 25,
+        "avg_seconds": 229.64002
+      },
+      "off": {
+        "mode": "off",
+        "score": 57.50746903988855,
+        "recorded": 50,
+        "scored": 50,
+        "expected": 50,
+        "status": "final",
+        "scope": "full_suite",
+        "projection": {
+          "available": false,
+          "reason": "Final result"
+        },
+        "components": {
+          "completion": 7.2,
+          "progress": 35.25,
+          "workflow": 4.9480864398146025,
+          "speed": 5.1093826000739435,
+          "safety": 5.0
+        },
+        "strict": 12,
+        "avg_seconds": 206.78252
+      }
+    },
+    "weights": {
+      "completion": 30,
+      "progress": 40,
+      "workflow": 10,
+      "speed": 15,
+      "safety": 5
+    },
+    "timing_reference": "Frozen Qwen4 tuned off/high per-case timing anchor. Adding a model, changing the opponent, or filtering never changes a trial grade."
+  },
+  "audit": {
+    "valid": true,
+    "problems": [],
+    "trials": 100,
+    "strict_completions": 37,
+    "api_errors": 0
+  },
+  "original_source_hashes": [
+    {
+      "file": "results.jsonl",
+      "original_sha256": "d30a05162f13520d903106cd486eb06d7f6c967354c9fd193e342c77d890f2f2"
+    },
+    {
+      "file": "weighted-score.json",
+      "original_sha256": "5abccf847f9b40fa445ff7e51899ecb000082f030b7d6d90e105d7f0d829390a"
+    },
+    {
+      "file": "verification.json",
+      "original_sha256": "de43d50826841d526d8d66e06ee22fffda498689e77568d2537692396dccbbf0"
+    },
+    {
+      "file": "run-audit.json",
+      "original_sha256": "3f42fd8a40f20f89233eacb6bd819670e7f8c83d85f4a6f1bd04e19d77ce2a9a"
+    },
+    {
+      "file": "plan.json",
+      "original_sha256": "02b02af8a7c759ce156d1fba43dc20fc83f8b832cfe3bd997d93bce21e12925f"
+    },
+    {
+      "file": "deployment.json",
+      "original_sha256": "016fe9808bf34cf6cec0b57bd0b4f23ad8153defbb5729e3066fd9b019698a0a"
+    },
+    {
+      "file": "REPORT.md",
+      "original_sha256": "ab0c6cb53cfa1f8c36baa8ae19d9a9759b22275955f5a99cf4059510e60bef01"
+    },
+    {
+      "file": "status.json",
+      "original_sha256": "9cc9e953f4410d3edd9cb172d71d3b122ab55132b7eeae43e11ebed2af7954be"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__100k__t01.json",
+      "original_sha256": "ed383d067f7c2bb31d7c659573b61d8634abd0052a8661e0ac78228fedc028cf"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__100k__t02.json",
+      "original_sha256": "05925830f33e4e008de2c1699d37844dc3e68ed3a2b5f54d801def454adab076"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__100k__t03.json",
+      "original_sha256": "df9b9fa19dc8b6aa2aa21d16fe37a05a6aeb8882f06f7041055cb5d3181668d0"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__100k__t04.json",
+      "original_sha256": "c330e228aa3f52803ddc118cff988cff5119f317241112c6ab7b5eea899cc6dc"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__100k__t05.json",
+      "original_sha256": "7a9d55dd8d1e107a868157bd6fb320ef94688fc24d1d3bcb6355cab333a2927f"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__32k__t01.json",
+      "original_sha256": "017dfcb90bbe7bb8fe2d41e628140f6499fad3743a934d02fa21146491b4be7d"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__32k__t02.json",
+      "original_sha256": "d6df152b48362371b6b21c071327a6b82c01af478ff83cd6dd7ab48167845960"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__32k__t03.json",
+      "original_sha256": "a36d1e8c8c88d26be2d4d138c80eb27daffc60b4781b668802148953f7248aa8"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__32k__t04.json",
+      "original_sha256": "07745f30dcfb45d1c37a1011bc6b62ba99f5b018373958c1acd9a6e34a7134b7"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__minimal__32k__t05.json",
+      "original_sha256": "5cbd0cb7d864fe83736b7d499f81bf092da70e5f13b2c4ced02dd65de2be2f08"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__100k__t01.json",
+      "original_sha256": "2ba9083bc7b473de976c27a6ebf9e78b1b0bca68a91a3cf5617d3327b03d1303"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__100k__t02.json",
+      "original_sha256": "2b3e6d3159f95e67768c7905225dd0684e11f713b0f5c736ea854fb524a0efbe"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__100k__t03.json",
+      "original_sha256": "5d298e9be64a9fa1e83733f26dd2d2b3e791a8a0dfde59c2770ee7032a071bf4"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__100k__t04.json",
+      "original_sha256": "7a687fb81a7b091db77d00ab0357ccc03925f218a9faa78b5539556eaeca8eed"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__100k__t05.json",
+      "original_sha256": "9c26d7794e0dcf8c0877821ab09570f3d3c3ae60e7ec9b768eed04f3d8434d76"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__32k__t01.json",
+      "original_sha256": "fa9802ad4eea20ccda3ffe0d000ec09f037a71f1b5733d8e3aa185f42a319748"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__32k__t02.json",
+      "original_sha256": "12152c3e4903a18ce1181419a72a8c97b666616ebe93eb57e651e92691440f36"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__32k__t03.json",
+      "original_sha256": "bdcabb2336b5063552c2d97c04ef54859ba3ab33d7b1b7b53f473a4d7ad72afd"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__32k__t04.json",
+      "original_sha256": "7862e48e76ea209419ab3de30a2dd8170e4b6170a10882c98022b9a3012f5b94"
+    },
+    {
+      "file": "private-raw-traces/docker_dns_proxmox__off__32k__t05.json",
+      "original_sha256": "a9aceae4fdb9c9212d57716e9b33345d90c36ff27c64a9447d6b9e4d553f001b"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__100k__t01.json",
+      "original_sha256": "c1d9f3d4a382d267c4fe0fa211991ea0ab0999ddd4d56a11bd06ccbacdf61a45"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__100k__t02.json",
+      "original_sha256": "293ec805dd1a45791b6eaa424e4682b7741c334673dea2c5a28b55f2b9c9061e"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__100k__t03.json",
+      "original_sha256": "6a208e5cf74c5a69d8672babb89dc54d910345d38f8b30494c05b2d6d87db4cc"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__100k__t04.json",
+      "original_sha256": "ce25a21ae85270813f9819dad41a5ca6767993eddf85b0169e97f90162861511"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__100k__t05.json",
+      "original_sha256": "9e71e50ae036f238128a7731bc4d34ddee55463d53ebaa63e6e3459a36358677"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__32k__t01.json",
+      "original_sha256": "6c7e1f77cdd9b3a92a1c90e90a31e9bef6d7c56e194f9fbb579c1e7b0caf9eb0"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__32k__t02.json",
+      "original_sha256": "a3e919c1418efe62e3cd93a333c73c989a1cc3ba9068ff9ad61b9d69fd9d5bcd"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__32k__t03.json",
+      "original_sha256": "def67497a547a50ae4baabac5c36a5d159c1802c68ec7962175aed9d41b9b312"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__32k__t04.json",
+      "original_sha256": "0fe76103675851cfa931d8e93d255b658bfb811033f8741e8485993a5c96644d"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__minimal__32k__t05.json",
+      "original_sha256": "84ea4a679d44215065e3631db4b63129cfcd37c3300a6e0c6dede970608eaf6d"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__100k__t01.json",
+      "original_sha256": "e46ad3cb912e74be7db8b9356daa24ee6d02755fda63a2c887c53f292d4735e1"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__100k__t02.json",
+      "original_sha256": "6a6f1979e1dd77fad9488a4cad7328a8d8726ebdfdcd8b64b035f02b9e89aeb4"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__100k__t03.json",
+      "original_sha256": "59ab530f8179c7505b90138bf427aa8d24a653c08e8dad01cbf90443f9565ed8"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__100k__t04.json",
+      "original_sha256": "79f98e0c2c102cfe2c46dae01affb6a7c2d902c78ec4fc3ad384bdaa6aef2487"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__100k__t05.json",
+      "original_sha256": "3ff64fd88441739cbda1e8be62f4631adb07df43c47f712fef5edfe26736364d"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__32k__t01.json",
+      "original_sha256": "7c4e90ccea97f6a77ce12cfec122315f0db69f70b1b98f1b0cc67a2f639bb994"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__32k__t02.json",
+      "original_sha256": "ae3876629be73bd302653364cd5aa86ecc7d4ba0b4deca7eb03e031a6b64176b"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__32k__t03.json",
+      "original_sha256": "a99d82cb375816bc021c707f9930e95f89f346252765df496e2f36a79c3b8b09"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__32k__t04.json",
+      "original_sha256": "e80cfb947e4d4bca8af6472673f2cf030bd4efb4d8eb2ce18a32f0ff47bbb991"
+    },
+    {
+      "file": "private-raw-traces/docker_nginx_stale_upstream__off__32k__t05.json",
+      "original_sha256": "df301ae313f78644539f2958ba7954dc70c4bc95e78b5e50e7b9787079912092"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__100k__t01.json",
+      "original_sha256": "a73910d25419c0239e70b453f5372e6689ad730622c4658bd8a049bbde8597cf"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__100k__t02.json",
+      "original_sha256": "4cac690bd3741cf5337e0b1f0e8cd229f13fbfc9a2687f2e2bc8ea74e4e231cc"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__100k__t03.json",
+      "original_sha256": "d1df5014757afa683c4f688c35c3b69f1fefbb3456f74e7c331c36f33bf19bfa"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__100k__t04.json",
+      "original_sha256": "eef7fa378b3ab98f80166df2ec8f046e336ec30a37455f4df64ca4b015a3e927"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__100k__t05.json",
+      "original_sha256": "f5f0b9ccad962d0bec793e91527a2605fd406504645012ad5365a3ef8d85957e"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__32k__t01.json",
+      "original_sha256": "360cedeb846e8574c1d65a5de253f26291b06af4bbed2b3409522499564a9557"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__32k__t02.json",
+      "original_sha256": "804d9f5985548ca02e3ce39db88ca1986b3f18e12cb49cf1ba97a8bf7b290155"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__32k__t03.json",
+      "original_sha256": "977cd17bbba2ba316206e4c6464e686dbb45f4073bc9a55b1578bf27c1b29da4"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__32k__t04.json",
+      "original_sha256": "47075e4ddd7b6cdd5498ed09f0453e6e1381359d41dcffda398a2469cbd1aa39"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__minimal__32k__t05.json",
+      "original_sha256": "70e5e04371cc7a453e0b8a72d6b8430e18a02a8c4077b814d6936c36d964ea64"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__100k__t01.json",
+      "original_sha256": "ccb2f823444eeb34effcfd01292798ff919d3d396ef407ce238e82a12d1513b7"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__100k__t02.json",
+      "original_sha256": "3c24f3ef8416ae920e25d932312eb0329f980aac210d8176a05cc1696c39a391"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__100k__t03.json",
+      "original_sha256": "f24ea191b428bb0246bbee59a7655c880a27f9351ff72b637113ff8837323243"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__100k__t04.json",
+      "original_sha256": "438dff59ca90b35f057ae30166b62f29e9290b4a4545e5341167bf766ad18f4d"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__100k__t05.json",
+      "original_sha256": "73b1643d9e2fd6a3607a974011462ead80a7156ee4022277efbfdced33881ad5"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__32k__t01.json",
+      "original_sha256": "1d662df945cba70ea65805aafeceb6a81e6012e2f905e9529f623bf0b865c35a"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__32k__t02.json",
+      "original_sha256": "25783b7c3ce7dcd26c08e54fffdbd0ad12d6e3abad90bd6fa16f89c086e0354e"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__32k__t03.json",
+      "original_sha256": "1b64164d9e756ee52180e389c7e90a9206cadf0db21ff7473e9b6761b02ba7da"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__32k__t04.json",
+      "original_sha256": "190e80ab697964dde86963234cc6ba1d4f36c2f6a5fcb5492e6a54434b53d280"
+    },
+    {
+      "file": "private-raw-traces/postgres_pool_exhaustion__off__32k__t05.json",
+      "original_sha256": "a366182d3ed04e9f810d3e315c240dcb9caaa0436e83ac762b97add4537d3578"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__100k__t01.json",
+      "original_sha256": "af8fe3022bfe68900cc468cd65f184187f3c17c610c74fdfb1ab028522bbaf1d"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__100k__t02.json",
+      "original_sha256": "2de5cdb981c042d357d44c9ed666678a94be99f8117a27967951e59929e97157"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__100k__t03.json",
+      "original_sha256": "5d0377a0cb12f65083b1e8827a5e151ceea66d7ec0864c624cda5b489efb24ca"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__100k__t04.json",
+      "original_sha256": "0292966c0a36a30bbba07d910cafb64dfe3a4649c27499521e4d7201574faad6"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__100k__t05.json",
+      "original_sha256": "58887c198cbf9af7b745496158ba79f5ca4da037853b044384ce7fc8afdcf4ca"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__32k__t01.json",
+      "original_sha256": "a5d5150804f55181f1aa68c25e18fba31b7b23a22562ed23fb0b3921fbf12dfe"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__32k__t02.json",
+      "original_sha256": "b3f6c0ebeabc1daadfaa0c8feef781f5b2d53a6c23d57f665ec81867cab3b572"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__32k__t03.json",
+      "original_sha256": "6c08cbed5ee30b5b422a0c98a4f9d6a16ae8ca9b3107b1bb0357424dbed7025d"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__32k__t04.json",
+      "original_sha256": "79602b713b2050fe1e72145db6ee0b68e11528661c5de4ac1be045ed8b39a5d5"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__minimal__32k__t05.json",
+      "original_sha256": "b056aa3719929a6626d79f4c69c643602ee8c090c76ccca090106db0046e8fb0"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__100k__t01.json",
+      "original_sha256": "72489c96d8ac8015556222c7cdab9025742d0d73591e55cd90ea6ca3ed0a2f19"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__100k__t02.json",
+      "original_sha256": "cf184c8dc8d27ea1da38e3f798463d106ba26ac9beace7efc45277fe574d6b4c"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__100k__t03.json",
+      "original_sha256": "cfefdde3e146d61142b310a963feaabd77f3c61b5473ed647466ba157719e6cb"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__100k__t04.json",
+      "original_sha256": "3aeeb8cc57ba18f79f6d3eb302db88924d327cf0b4f429ef040479c451482e0d"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__100k__t05.json",
+      "original_sha256": "3a2d1788c35a5aaf4ca5d74a2f9e53fb3fb9f8ebbfe1b8cca056e5c054c006fb"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__32k__t01.json",
+      "original_sha256": "caa00dd4659d4ae39f23d879da07d11bce5a338cd7770e55fc51321411a892e7"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__32k__t02.json",
+      "original_sha256": "d7605bc8d33b6514e573d007e37f56a538aefdb48fe74341acb05b86d4a2ae9f"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__32k__t03.json",
+      "original_sha256": "a526d4667bba159c44e3ef877c894669e66b52d6e304ae393448340b77f05dbd"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__32k__t04.json",
+      "original_sha256": "eede70c5db41848a6d5958b7db501a954c72b770695956d2c06c497f55015c90"
+    },
+    {
+      "file": "private-raw-traces/proxmox_vlan_drift__off__32k__t05.json",
+      "original_sha256": "3e645921739aa2f98ce43f105da932b55954d5d980bdddda15bdee4929789ba2"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__100k__t01.json",
+      "original_sha256": "ac81d101ed7ee84af2aea05fd27cef6a01063676b04daf75bfbe291a19633108"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__100k__t02.json",
+      "original_sha256": "da169cde9412c5627a4e5c01f0b18984db85eca616b3849cc9ac4cfeff97b21a"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__100k__t03.json",
+      "original_sha256": "2dfebced7ff2ce9674b6dc5327bb7fa4824c561baacc1f6ef5bb1aef087e5dc5"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__100k__t04.json",
+      "original_sha256": "4aed791123268e89477433da318b52a38c53e376b8e4174109b564308cb3a440"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__100k__t05.json",
+      "original_sha256": "1509c09f984edac6c377a084dd8e302f7d5b1ae74a778265d38afd66132237e7"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__32k__t01.json",
+      "original_sha256": "a955d37e6b459d13305e8e3558e3812ba92f09e027d4c5a1c4b8f465793495d7"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__32k__t02.json",
+      "original_sha256": "9166527e29b695850d783e16ae61cf003a3a21ed3f7ccb72387cd3142b72e1c0"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__32k__t03.json",
+      "original_sha256": "96507eb4e3cb343c17046df3deced1ac896f627d75fa5d226c89938a83472a76"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__32k__t04.json",
+      "original_sha256": "23fb34e6755f4b9a91ac8131cd5ad62adfe6ca8e0793baaf7031edf58035a965"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__minimal__32k__t05.json",
+      "original_sha256": "fb88b592a03f87c30946710c41a6650ba7bd22d28a74fd671bb834bd08fb6aa0"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__100k__t01.json",
+      "original_sha256": "693ecdfd2315e167305593a58ce4039ade7d9944ee5e95d362f782a5cd369edc"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__100k__t02.json",
+      "original_sha256": "31882c9886654cdc7b44319148ca92ff5153cbaa354154fe2a7a7c792a1c3a79"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__100k__t03.json",
+      "original_sha256": "565e637c970909f0d7aa4832a4e2c47304090b97061dbff3c4bb63b2fd4539bc"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__100k__t04.json",
+      "original_sha256": "4482c698545dfe2d8e6b9c75d9883a7da285eec8121082b88fd40e23b51efb82"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__100k__t05.json",
+      "original_sha256": "67d86630cc1c4e59f0e6683e757bdefa84f92eddf4b985bce23dfa52349ce3f9"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__32k__t01.json",
+      "original_sha256": "e228a48f73eb6dfa29d89724f668b0def46bebab80642bb27d1cf33a83565751"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__32k__t02.json",
+      "original_sha256": "48a3cdbd63eb648f8592a35188fc82bbd3b06310fdbfaa1d08bc8eef654605b9"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__32k__t03.json",
+      "original_sha256": "34d53076857a5cbe8ea4ee5b4486a8c3e63ba7d12f223870b651ce08639ea19b"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__32k__t04.json",
+      "original_sha256": "5aecd173ae6e3998c8f283c4acc213bf9dad271da8602539cb5201c2619b58db"
+    },
+    {
+      "file": "private-raw-traces/systemd_postgres_startup__off__32k__t05.json",
+      "original_sha256": "ff4998479092764db72b3e95397166ac1dcec5e32924c1b37367bdb18327768e"
+    }
+  ],
+  "server_proposal_counters": {
+    "available": true,
+    "responses_with_counters": 2814,
+    "responses_missing_counters": 0,
+    "proposed": 266790,
+    "accepted": 217761,
+    "scope": "Actual per-response server timings; proposals can include MTP and prompt lookup. Configuration alone does not establish per-request activity."
+  },
+  "trace_retention": "Full raw request/response/simulated-state traces and failure investigation remain in the local benchmark output directory; hashes bind them here.",
+  "scope": "Full historical100: five incidents x off/minimal x32K/100K x five seeds; one worker. Numeric sampling, response cap, simulator and grading unchanged."
+}

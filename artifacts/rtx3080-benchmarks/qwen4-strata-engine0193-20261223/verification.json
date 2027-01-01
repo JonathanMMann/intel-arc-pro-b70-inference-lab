@@ -1,0 +1,34 @@
+{
+  "default_runtime": "Official0.2.41 / Control0.1.93 / Qwen4 engine0.1.93",
+  "functional_checks": {
+    "legacy_completion_capability": true,
+    "nonstreaming_chat": true,
+    "streaming_chat": true,
+    "coding": true,
+    "tool_call": true,
+    "conversation_history": true,
+    "native_tokenization": true
+  },
+  "mtp_observed": [
+    {
+      "check": "coding",
+      "proposed": 14,
+      "accepted": 13
+    },
+    {
+      "check": "tool_call",
+      "proposed": 23,
+      "accepted": 19
+    }
+  ],
+  "authentication": {
+    "missing": 401,
+    "valid": 200
+  },
+  "pi_check_exit": 0,
+  "hermes_check_exit": 0,
+  "client_configs_written": false,
+  "legacy_completions": "Unsupported; capability test records404. Chat completions supported.",
+  "full_benchmarks": "Paused: approximately100tok/s target remains unmet. No full ProxBench score fabricated.",
+  "coexistence": "B70 container identity/start time unchanged; gateway and Blender remain running. Shared-host performance interference is not ruled out."
+}

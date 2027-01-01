@@ -1,0 +1,8 @@
+{
+  "accepted": false,
+  "source_tree": "329353803c78326ff50b5f2125b3dffc424ed17c",
+  "binary_sha256": "4ef7a57cf6808efd3c5c688dd2944497bfeb47253f53f4645d0ae1d03b4fbe3a",
+  "reason": "Serial MTP-disabled canary1/4 exact:greedy1/2,sampled0/2. All optimization rollback switches retained same1/4 result. No timed speed claim or promotion. CPU and dual-SKU compiler gates passed but are insufficient for model acceptance. Kernel/source isolation controls follow separately.",
+  "receipt": "serial-canary/parity_receipt.json",
+  "rollback_receipt": "../nemo-f9-all-rollback-probe/parity_receipt.json"
+}

@@ -1,0 +1,13 @@
+{
+  "raw_depth_status": "failed and retained",
+  "reason": "xe-serve v0.20.1 HTTP sets stop_on_eos=true unconditionally; ignore_eos is not supported. The raw instruction prompt emitted EOS as its first token. No result from this failed or skipped sweep is accepted.",
+  "native_depth_adaptation": "Same owner prompt_for() cyclic MoE vocabulary and question inside the model-native chat template; exact native token calibration to512/8192/32768/65536/120000, output256,warmup1, measured3. Explicit native thinkingoff. EarlyEOS still fails; outputusage is never reconstructed.",
+  "compatibility_probe": {
+    "native_prompt_tokens": 512,
+    "completion_tokens": 256,
+    "decode_tps": 119.39106981109317
+  },
+  "standard_suite_status": "36/36 HTTP requests complete; strict stream audit valid36/36.18actual outputs ended before requested cap; their actual usage is retained. Historical rates and fresh sampled qualification remain separate.",
+  "standard_raw_evidence": "repo-suite/http-audit",
+  "native_depth_evidence": "native-depth/"
+}

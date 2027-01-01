@@ -1,0 +1,146 @@
+{
+  "gpu-stage-trace": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-gpu-trace.json",
+    "source_sha256": "64efcef02a1b8b4f7e973f257a9a3319a35f48019223eb0663d1543028958b7a",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "reference0177-standard": {
+    "source": "data-reference0177/state/strata/launch/qwen4-iq4xs-3080-64k-reference0177-verified.json",
+    "source_sha256": "206a582ead800cd53d4fbf8990b64ce679f9278aa64cb98f1e8804b979ff602d",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "mtp3": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-mtp3.json",
+    "source_sha256": "591bc855352b48660cf915be0521f9baa9b503e716b5156ddedde3600f818576",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "zero-copy": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-zero-copy.json",
+    "source_sha256": "98382def8fefafedc6e3e5db37482b1d6879e6d50519751fb4873edcc81fa6fd",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "async-launch": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-async-launch.json",
+    "source_sha256": "4bbb9b18aeebb12b6346eb994067532fab03e20ff3ee6b5b9417a8808460e3f6",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "mtp6": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-mtp6.json",
+    "source_sha256": "734e3d74b2e55b4fe618ff5eb933cdeae4d5fd72f995a9d8c33c82e4731f7518",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "mtp2": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-mtp2.json",
+    "source_sha256": "653a1e099cb35c376b28eb3d4949fee6541be55878761fcf652f41f386f18385",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "prefill1024": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-prefill1024.json",
+    "source_sha256": "45e90fa76e8d18540bf37f7262cee6e9be6b4c98229f1318dd2a2c9743e9d76e",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "prefill640": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-prefill640.json",
+    "source_sha256": "fe01d5ed13e3b38cc2ec71cb20095aa982a25bae22af681a4b238e166a09835d",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "balanced-control": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k.json",
+    "source_sha256": "e002f73ecb2d9e9b23e77476d3e831165832172f78e0aa5eac0dff3eb1f5855c",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "performance-hold": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k.json",
+    "source_sha256": "e002f73ecb2d9e9b23e77476d3e831165832172f78e0aa5eac0dff3eb1f5855c",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "tasks8": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-tasks8.json",
+    "source_sha256": "647f2195e5ece698e8016c17993b9b80caca66fdfd742896d22863d4a1f5ef51",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "dedicated-helpers": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-dedicated-helpers.json",
+    "source_sha256": "ac0050069ce6563560837574312c1ad9f0eb097278b24071e9405e404dba7865",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "ram11": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-ram11.json",
+    "source_sha256": "40192dd5d4a49af3d21f358125d47024a78f4c53cb57a3179ed93d6349ccde18",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "full-ram": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-full-ram.json",
+    "source_sha256": "0cec418b6bbc80b785b28a803fc3522306cb094e212e5a19dd9d07125f352c1b",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "force-avx2-settled": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k-followup-force-avx2.json",
+    "source_sha256": "1c8062becd77941749008e097d510da39dac6e10b387ff8f25ef1ce85c0a42ea",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "cuda12": {
+    "source": "data-cuda12/state/strata/launch/qwen4-iq4xs-3080-64k-followup-cuda12.json",
+    "source_sha256": "9372903895ba15ecba4a1ffed6caf93f1f4ce9e709a0296f046e12cb2c5e635e",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  },
+  "final-control": {
+    "source": "data/state/strata/launch/qwen4-iq4xs-3080-64k.json",
+    "source_sha256": "e002f73ecb2d9e9b23e77476d3e831165832172f78e0aa5eac0dff3eb1f5855c",
+    "reasoning_defaults": {
+      "thinking": "on",
+      "effort": "high"
+    }
+  }
+}

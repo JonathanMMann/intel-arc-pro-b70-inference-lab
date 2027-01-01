@@ -1,0 +1,300 @@
+{
+  "scope": "Timestamp-attributed decode only;profiling disables graph replay. These times are not production throughput. Amdahl ceilings are diagnostic, not measured gains.",
+  "groups": {
+    "code-depth-4096": {
+      "profiled_steps": 61,
+      "native_prompt_tokens": 4074,
+      "median_gpu_active_ms": 13.369,
+      "median_host_wall_ms": 14.048,
+      "top_kernels": [
+        {
+          "kernel": "nc_fp8_u8_gemv_bf16",
+          "total_ms": 395.6920000000001,
+          "fraction_gpu_active": 0.46882882840186224,
+          "idealized_infinite_kernel_speedup_ceiling": 1.8826322915667548
+        },
+        {
+          "kernel": "exl3_mul1_moe_dec_b6",
+          "total_ms": 203.72600000000006,
+          "fraction_gpu_active": 0.2413812305909591,
+          "idealized_infinite_kernel_speedup_ceiling": 1.3181851548162902
+        },
+        {
+          "kernel": "exl3_mul1_lmhead_dec_b8",
+          "total_ms": 43.24500000000002,
+          "fraction_gpu_active": 0.05123809095012923,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0540052150717572
+        },
+        {
+          "kernel": "nc_dsa_mqa_attn_fp8_splitk",
+          "total_ms": 24.206999999999997,
+          "fraction_gpu_active": 0.02868124563833455,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0295281497546944
+        },
+        {
+          "kernel": "nc_fp8_narrow_gemv_bf16",
+          "total_ms": 20.084999999999994,
+          "fraction_gpu_active": 0.023797365168998608,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0243774850834308
+        },
+        {
+          "kernel": "nc_wide_write_read_rmsnorm_bf16",
+          "total_ms": 15.118999999999993,
+          "fraction_gpu_active": 0.01791348588449539,
+          "idealized_infinite_kernel_speedup_ceiling": 1.018240232023376
+        },
+        {
+          "kernel": "nc_router_sigmoid_topk_f32",
+          "total_ms": 14.827000000000007,
+          "fraction_gpu_active": 0.017567514730432793,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0178816508959518
+        },
+        {
+          "kernel": "nc_fp8_smallk_gemv_bf16",
+          "total_ms": 14.771,
+          "fraction_gpu_active": 0.017501164098146806,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0178129107726444
+        },
+        {
+          "kernel": "nc_dsa_topk_sorted",
+          "total_ms": 13.798000000000002,
+          "fraction_gpu_active": 0.01634832186217789,
+          "idealized_infinite_kernel_speedup_ceiling": 1.016620031486275
+        },
+        {
+          "kernel": "nc_gdp_recur_tree_bf16",
+          "total_ms": 13.630999999999997,
+          "fraction_gpu_active": 0.016150454798039334,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0164155737803628
+        },
+        {
+          "kernel": "nc_bf16_narrow_gemv_f32",
+          "total_ms": 13.347999999999999,
+          "fraction_gpu_active": 0.015815147138451256,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0160692852490751
+        },
+        {
+          "kernel": "nc_wide_write_read2_rmsnorm_bf16",
+          "total_ms": 11.258999999999999,
+          "fraction_gpu_active": 0.013340031587640298,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0135203940716333
+        },
+        {
+          "kernel": "nc_moe_latent_reduce_rmsnorm_bf16",
+          "total_ms": 9.648000000000001,
+          "fraction_gpu_active": 0.011431266076698964,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0115634509614038
+        },
+        {
+          "kernel": "nc_exl3_expert_rot_f16_wg",
+          "total_ms": 7.566000000000001,
+          "fraction_gpu_active": 0.00896444435492375,
+          "idealized_infinite_kernel_speedup_ceiling": 1.009045532527931
+        },
+        {
+          "kernel": "nc_dsa_mqa_splitk_reduce",
+          "total_ms": 7.216999999999998,
+          "fraction_gpu_active": 0.008550937735855762,
+          "idealized_infinite_kernel_speedup_ceiling": 1.008624686896499
+        }
+      ]
+    },
+    "code-depth-32768": {
+      "profiled_steps": 58,
+      "native_prompt_tokens": 32735,
+      "median_gpu_active_ms": 14.721,
+      "median_host_wall_ms": 15.1845,
+      "top_kernels": [
+        {
+          "kernel": "nc_fp8_u8_gemv_bf16",
+          "total_ms": 379.03999999999996,
+          "fraction_gpu_active": 0.44192762712239864,
+          "idealized_infinite_kernel_speedup_ceiling": 1.791882287316387
+        },
+        {
+          "kernel": "exl3_mul1_moe_dec_b6",
+          "total_ms": 203.957,
+          "fraction_gpu_active": 0.23779609815587555,
+          "idealized_infinite_kernel_speedup_ceiling": 1.3119848869581179
+        },
+        {
+          "kernel": "nc_dsa_topk_blockmax",
+          "total_ms": 41.879,
+          "fraction_gpu_active": 0.0488272665055375,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0513337533616567
+        },
+        {
+          "kernel": "exl3_mul1_lmhead_dec_b8",
+          "total_ms": 41.21699999999999,
+          "fraction_gpu_active": 0.048055432163106544,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0504813345091122
+        },
+        {
+          "kernel": "nc_dsa_mqa_attn_fp8_splitk",
+          "total_ms": 24.374000000000002,
+          "fraction_gpu_active": 0.028417961121468306,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0292491626896174
+        },
+        {
+          "kernel": "nc_fp8_narrow_gemv_bf16",
+          "total_ms": 19.549000000000003,
+          "fraction_gpu_active": 0.022792431359792566,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0233240430091106
+        },
+        {
+          "kernel": "nc_wide_write_read_rmsnorm_bf16",
+          "total_ms": 14.447999999999997,
+          "fraction_gpu_active": 0.01684510963661992,
+          "idealized_infinite_kernel_speedup_ceiling": 1.017133729183195
+        },
+        {
+          "kernel": "nc_fp8_smallk_gemv_bf16",
+          "total_ms": 14.381000000000004,
+          "fraction_gpu_active": 0.016766993472053654,
+          "idealized_infinite_kernel_speedup_ceiling": 1.017052919664752
+        },
+        {
+          "kernel": "nc_dsa_idx_score_fp8_bm",
+          "total_ms": 14.167000000000002,
+          "fraction_gpu_active": 0.016517488110603162,
+          "idealized_infinite_kernel_speedup_ceiling": 1.016794897632568
+        },
+        {
+          "kernel": "nc_router_sigmoid_topk_f32",
+          "total_ms": 14.164000000000001,
+          "fraction_gpu_active": 0.01651399037189124,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0167912814317874
+        },
+        {
+          "kernel": "nc_gdp_recur_tree_bf16",
+          "total_ms": 13.733,
+          "fraction_gpu_active": 0.01601148191027834,
+          "idealized_infinite_kernel_speedup_ceiling": 1.016272021081468
+        },
+        {
+          "kernel": "nc_bf16_narrow_gemv_f32",
+          "total_ms": 12.614,
+          "fraction_gpu_active": 0.014706825370731157,
+          "idealized_infinite_kernel_speedup_ceiling": 1.014926344512906
+        },
+        {
+          "kernel": "nc_wide_write_read2_rmsnorm_bf16",
+          "total_ms": 10.722,
+          "fraction_gpu_active": 0.01250091815641188,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0126591693969715
+        },
+        {
+          "kernel": "nc_moe_latent_reduce_rmsnorm_bf16",
+          "total_ms": 9.224,
+          "fraction_gpu_active": 0.010754380626258457,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0108712946670078
+        },
+        {
+          "kernel": "nc_exl3_expert_rot_f16_wg",
+          "total_ms": 7.5710000000000015,
+          "fraction_gpu_active": 0.008827126595989028,
+          "idealized_infinite_kernel_speedup_ceiling": 1.008905738678737
+        }
+      ]
+    },
+    "code-depth-102400": {
+      "profiled_steps": 59,
+      "native_prompt_tokens": 102375,
+      "median_gpu_active_ms": 15.566,
+      "median_host_wall_ms": 16.023,
+      "top_kernels": [
+        {
+          "kernel": "nc_fp8_u8_gemv_bf16",
+          "total_ms": 386.3140000000001,
+          "fraction_gpu_active": 0.4198485643829603,
+          "idealized_infinite_kernel_speedup_ceiling": 1.7236878832100382
+        },
+        {
+          "kernel": "exl3_mul1_moe_dec_b6",
+          "total_ms": 213.13800000000006,
+          "fraction_gpu_active": 0.2316397627718783,
+          "idealized_infinite_kernel_speedup_ceiling": 1.3014728659144628
+        },
+        {
+          "kernel": "nc_dsa_topk_blockmax",
+          "total_ms": 55.513000000000005,
+          "fraction_gpu_active": 0.06033188896750123,
+          "idealized_infinite_kernel_speedup_ceiling": 1.064205529866507
+        },
+        {
+          "kernel": "exl3_mul1_lmhead_dec_b8",
+          "total_ms": 42.16400000000001,
+          "fraction_gpu_active": 0.045824109063205415,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0480248028675467
+        },
+        {
+          "kernel": "nc_dsa_idx_score_fp8_bm",
+          "total_ms": 39.186,
+          "fraction_gpu_active": 0.04258759932052858,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0444819800644993
+        },
+        {
+          "kernel": "nc_dsa_mqa_attn_fp8_splitk",
+          "total_ms": 25.544999999999998,
+          "fraction_gpu_active": 0.02776247191963718,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0285552358531693
+        },
+        {
+          "kernel": "nc_fp8_narrow_gemv_bf16",
+          "total_ms": 20.245000000000005,
+          "fraction_gpu_active": 0.022002397495128397,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0224973941027824
+        },
+        {
+          "kernel": "nc_wide_write_read_rmsnorm_bf16",
+          "total_ms": 14.945000000000006,
+          "fraction_gpu_active": 0.016242323070619607,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0165104918126964
+        },
+        {
+          "kernel": "nc_fp8_smallk_gemv_bf16",
+          "total_ms": 14.675000000000004,
+          "fraction_gpu_active": 0.015948885316918213,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0162073748801703
+        },
+        {
+          "kernel": "nc_router_sigmoid_topk_f32",
+          "total_ms": 14.60599999999999,
+          "fraction_gpu_active": 0.015873895668750065,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0161299406639934
+        },
+        {
+          "kernel": "nc_gdp_recur_tree_bf16",
+          "total_ms": 14.178000000000004,
+          "fraction_gpu_active": 0.015408742488808616,
+          "idealized_infinite_kernel_speedup_ceiling": 1.015649887576453
+        },
+        {
+          "kernel": "nc_bf16_narrow_gemv_f32",
+          "total_ms": 12.956999999999997,
+          "fraction_gpu_active": 0.014081751758181205,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0142828797248586
+        },
+        {
+          "kernel": "nc_wide_write_read2_rmsnorm_bf16",
+          "total_ms": 11.145999999999997,
+          "fraction_gpu_active": 0.012113545195391503,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0122620824857724
+        },
+        {
+          "kernel": "nc_moe_latent_reduce_rmsnorm_bf16",
+          "total_ms": 9.574,
+          "fraction_gpu_active": 0.010405085384952295,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0105144895464624
+        },
+        {
+          "kernel": "nc_exl3_expert_rot_f16_wg",
+          "total_ms": 8.093,
+          "fraction_gpu_active": 0.008795524965575405,
+          "idealized_infinite_kernel_speedup_ceiling": 1.0088735726957547
+        }
+      ]
+    }
+  },
+  "unmatched_sections": 0
+}

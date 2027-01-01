@@ -1,0 +1,4 @@
+{
+  "scope": "File edits with supplied source, not fresh generation. Native off,T1/P1/K0/min_p0.005; natural EOS;actual usage and complete SSE. ABBA,three seeds,one excluded warmup per seed. Expert counts reset per arm.",
+  "quality_check": "AST structural completeness only. Generated code is never executed; functional equivalence is not established by this check."
+}

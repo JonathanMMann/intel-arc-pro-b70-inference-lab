@@ -1,0 +1,6 @@
+{
+  "passed": true,
+  "expected_nonzero": true,
+  "actual_returncode": 1,
+  "scope": "Read-only verification rejects an intentionally altered expected executable checksum before any stop/start action."
+}

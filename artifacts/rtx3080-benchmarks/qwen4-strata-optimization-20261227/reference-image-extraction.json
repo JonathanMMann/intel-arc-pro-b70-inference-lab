@@ -1,0 +1,8 @@
+{
+  "at": "2026-12-27T17:34:14.153434+00:00",
+  "state": "cancelled_after_stalled_extraction",
+  "cancelled_pull_client_pids": [
+    2410042
+  ],
+  "reason": "No extraction progress for more than ten minutes; Docker daemon and all unrelated services preserved; proceeding with the official signed engine component"
+}

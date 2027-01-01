@@ -1,0 +1,540 @@
+{
+  "request": {
+    "model": "muse-glimmer-1.5-30b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 23 multiplied by 29? Give a brief explanation."
+      }
+    ],
+    "reasoning_effort": "low",
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "request_sha256": "2cc4ef97d0fb852f367d4739b29e614a6299065bcce9a170aac98a1dc385998f",
+  "events": [
+    {
+      "seconds": 0.0003564849976100959,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "role": "assistant",
+              "content": ""
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.09796054800244747,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "What is 23 multiplied by 29? Give brief explanation.\n\nWe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.13392887500231154,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " need answer: 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.16862079199927393,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\n23"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2029954870013171,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "*29 = 23*("
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.238309432999813,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "30-1)=690-23=667.\n\nBrief explanation.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.27299358600430423,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Probably simple.\n\nEnsure"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.30857817699870793,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " format?"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3086208969980362,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "23 \u00d7"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3434156549992622,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " 29 = **667**\n\nExplanation"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3790331979980692,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": ": 23"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.41441606300213607,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u00d7 29 = 23 \u00d7 (30 \u2212"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.45015097400028026,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " 1) = 690 \u2212"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.48462717900110874,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " 23 = 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4846558119970723,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {},
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4846719019988086,
+      "event": {
+        "id": "chatcmpl-703dd8c0c3abad2f3c5c9b7978e844b6",
+        "object": "chat.completion.chunk",
+        "created": 1798699099,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 166,
+          "total_tokens": 256,
+          "completion_tokens": 90,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    }
+  ],
+  "output": "What is 23 multiplied by 29? Give brief explanation.\n\nWe need answer: 667.\n\n23*29 = 23*(30-1)=690-23=667.\n\nBrief explanation.\n\nProbably simple.\n\nEnsure format?23 \u00d7 29 = **667**\n\nExplanation: 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667",
+  "valid": true,
+  "usage": {
+    "prompt_tokens": 166,
+    "total_tokens": 256,
+    "completion_tokens": 90,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "elapsed_s": 0.48473295599978883,
+  "ttft_s": 0.09796054800244747,
+  "completion_tokens": 90,
+  "prompt_tokens": 166,
+  "decode_tps": 230.17243502532324,
+  "effective_prefill_tps": 1694.5597323103239,
+  "e2e_output_tps": 185.66924094189133,
+  "content_events": 13,
+  "server_timings": null,
+  "cached_tokens": 0,
+  "native_tokenization": {
+    "count": 166,
+    "max_model_len": 524288,
+    "tokens": [
+      200000,
+      200022,
+      15651,
+      200023,
+      4662,
+      583,
+      315,
+      3224,
+      4263,
+      4625,
+      7475,
+      1565,
+      29328,
+      618,
+      24227,
+      101712,
+      17553,
+      71234,
+      368,
+      111198,
+      67059,
+      38,
+      220,
+      837,
+      34,
+      25,
+      2974,
+      25,
+      1675,
+      1574,
+      8048,
+      4282,
+      38,
+      220,
+      837,
+      34,
+      25,
+      738,
+      25,
+      2330,
+      1574,
+      34956,
+      300,
+      9762,
+      38,
+      220,
+      36,
+      1574,
+      7533,
+      290,
+      10116,
+      41712,
+      393,
+      1789,
+      3623,
+      4568,
+      25,
+      392,
+      2540,
+      1217,
+      1566,
+      35538,
+      341,
+      7935,
+      14479,
+      335,
+      25,
+      392,
+      13929,
+      811,
+      1217,
+      1941,
+      130639,
+      26001,
+      18870,
+      2467,
+      290,
+      43910,
+      917,
+      6639,
+      6050,
+      24,
+      4414,
+      12485,
+      4298,
+      328,
+      290,
+      1941,
+      3020,
+      537,
+      1867,
+      7935,
+      13915,
+      335,
+      25,
+      392,
+      1556,
+      1217,
+      12485,
+      511,
+      1352,
+      290,
+      43910,
+      4651,
+      24,
+      2203,
+      486,
+      262,
+      13544,
+      3495,
+      537,
+      113026,
+      4097,
+      511,
+      110118,
+      393,
+      290,
+      46103,
+      22383,
+      39,
+      641,
+      702,
+      1161,
+      393,
+      853,
+      55985,
+      18870,
+      537,
+      10453,
+      20276,
+      1574,
+      15,
+      14757,
+      73965,
+      38,
+      392,
+      2540,
+      706,
+      392,
+      13929,
+      811,
+      706,
+      392,
+      1556,
+      4205,
+      200008,
+      200022,
+      1556,
+      200023,
+      3668,
+      373,
+      220,
+      1504,
+      31142,
+      618,
+      220,
+      1813,
+      43,
+      22609,
+      262,
+      17867,
+      20966,
+      26,
+      200008,
+      200022,
+      140680
+    ]
+  },
+  "expected_answer": "667",
+  "answer_text": "23 \u00d7 29 = **667**\n\nExplanation: 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667",
+  "correct_answer_present": true,
+  "native_usage_agree": true
+}

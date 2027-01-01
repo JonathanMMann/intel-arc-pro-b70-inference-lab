@@ -1,0 +1,823 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 17 multiplied by 19? Explain the multiplication in one sentence."
+      }
+    ],
+    "reasoning_effort": "off",
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "request_sha256": "9e4b447a87340e6895723543bac6a10c379bf8375b64b778129dc9aa466595ce",
+  "events": [
+    {
+      "seconds": 0.29115185799309984,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "role": "assistant",
+              "content": ""
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2911920030019246,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "17"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3183207580004819,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " multiplied"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.31834917099331506,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " by"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3398375179967843,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.33986366700264625,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "19"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3398692780028796,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " is"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.33987275400431827,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " **"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.35785361200396437,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "323"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3578682189981919,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "**,"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38080464699305594,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " because"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38082108700473327,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.38083109600120224,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "17"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4015132200001972,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u00d7"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4015359430050012,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.42515986200305633,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "19"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.42518175300210714,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " ="
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.42519283399451524,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4251978730026167,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "17"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4524125379975885,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u00d7"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4524364329990931,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " ("
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4524475340003846,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "20"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.481046389992116,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u2212"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4810715369967511,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4810852119990159,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "1"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4810933569970075,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": ")"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5077292130008573,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " ="
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5077473870042013,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5077517549943877,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "340"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5321233190043131,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u2212"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5321432960045058,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5321660990011878,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "17"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5505170160031412,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " ="
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5505345790006686,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " "
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5505555379932048,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "323"
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5686657070036745,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "."
+            },
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5686867059994256,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {},
+            "finish_reason": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5686994499992579,
+      "event": {
+        "id": "chatcmpl-6b364ef0-1",
+        "object": "chat.completion.chunk",
+        "created": 1798721264,
+        "model": "nemochonk-exl3",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 33,
+          "completion_tokens": 36,
+          "total_tokens": 69,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          }
+        },
+        "timings": {
+          "prompt_n": 33,
+          "cache_n": 0,
+          "prompt_ms": 290.72,
+          "prompt_per_token_ms": 8.81,
+          "prompt_per_second": 113.51,
+          "predicted_n": 36,
+          "predicted_ms": 277.53,
+          "predicted_per_token_ms": 7.93,
+          "predicted_per_second": 126.11,
+          "spec_drafted": 30,
+          "spec_accepted": 23,
+          "spec_accept_rate": 76.67,
+          "draft_n": 30,
+          "draft_n_accepted": 23,
+          "draft_rounds": 12,
+          "cache_status": "miss",
+          "cache_matched": 0,
+          "cache_miss_pos": 0,
+          "cache_miss_reason": "empty"
+        }
+      }
+    }
+  ],
+  "output": "17 multiplied by 19 is **323**, because 17 \u00d7 19 = 17 \u00d7 (20 \u2212 1) = 340 \u2212 17 = 323.",
+  "valid": true,
+  "usage": {
+    "prompt_tokens": 33,
+    "completion_tokens": 36,
+    "total_tokens": 69,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "completion_tokens_details": {
+      "reasoning_tokens": 0
+    }
+  },
+  "elapsed_s": 0.5687485410016961,
+  "ttft_s": 0.2911920030019246,
+  "completion_tokens": 36,
+  "prompt_tokens": 33,
+  "decode_tps": 126.13807901515337,
+  "effective_prefill_tps": 113.32728804294082,
+  "e2e_output_tps": 63.29686567036423,
+  "content_events": 35,
+  "server_timings": {
+    "prompt_n": 33,
+    "cache_n": 0,
+    "prompt_ms": 290.72,
+    "prompt_per_token_ms": 8.81,
+    "prompt_per_second": 113.51,
+    "predicted_n": 36,
+    "predicted_ms": 277.53,
+    "predicted_per_token_ms": 7.93,
+    "predicted_per_second": 126.11,
+    "spec_drafted": 30,
+    "spec_accepted": 23,
+    "spec_accept_rate": 76.67,
+    "draft_n": 30,
+    "draft_n_accepted": 23,
+    "draft_rounds": 12,
+    "cache_status": "miss",
+    "cache_matched": 0,
+    "cache_miss_pos": 0,
+    "cache_miss_reason": "empty"
+  },
+  "cached_tokens": 0,
+  "native_tokenization": {
+    "count": 33,
+    "max_model_len": 524288,
+    "remaining_tokens": 524255,
+    "fits": true,
+    "compact_at_tokens": 445644,
+    "compact_recommended": false,
+    "tokens": [
+      1,
+      36,
+      3745,
+      69242,
+      1322,
+      7435,
+      1719,
+      1449,
+      1557,
+      1418,
+      2358,
+      23665,
+      37,
+      3,
+      14603,
+      1460,
+      1032,
+      2098,
+      123925,
+      1834,
+      1032,
+      2130,
+      1063,
+      114556,
+      1327,
+      62622,
+      1320,
+      2906,
+      32276,
+      1046,
+      4,
+      34,
+      35
+    ]
+  },
+  "expected_answer": "323",
+  "answer_text": "17 multiplied by 19 is **323**, because 17 \u00d7 19 = 17 \u00d7 (20 \u2212 1) = 340 \u2212 17 = 323.",
+  "correct_answer_present": true,
+  "native_usage_agree": true
+}

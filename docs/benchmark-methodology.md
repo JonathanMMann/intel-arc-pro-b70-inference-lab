@@ -25,6 +25,21 @@ The canonical schema supports GPU/VRAM, negotiated PCIe generation/width, CPU/RA
 
 An optimization must pass deterministic correctness, a relevant microbenchmark, and a real-runtime test. Bonsai changes additionally must preserve packed weights and the Paris oracle. A throughput claim requires raw output or one of my articles with enough configuration detail to interpret the result.
 
+## Concurrency sweeps
+
+The six-cell standard retains its original C1/C4 cells. The common runner's
+optional `--concurrency-sweep` adds a separately versioned chat stage at
+C1/2/3/4/5/6/8 and 8K/32K native prompt tokens. Fresh and exact cached-replay bursts
+remain separate, with cache claims verified against usage counters. It retains
+fixed saved request corpora for deployment comparisons, synchronized batch wall
+time, per-stream timing and incomplete/error records. See the
+[runner contract](../benchmarks/README.md#concurrency-scaling).
+
+Distinguish configured slots, concurrent clients, overlapping streamed output
+windows and actually active model decodes. Idle agents using tools do not consume
+a decode stream. A perceived subagent limit is not a measured scheduler limit;
+an aggregate throughput plateau can coincide with lower per-agent speed.
+
 
 ## Depth throughput
 
@@ -48,3 +63,20 @@ content event)`; a separately labeled legacy rate uses `completion_tokens /
 may contain speculative bursts, so these are client timing estimates. Effective
 prefill `actual_prompt_tokens / TTFT` includes non-device overhead. Depth sweeps
 measure generation speed; retrieval and task correctness need separate controls.
+
+## Proxbench dashboard registration
+
+Every Proxbench incident-run producer must save its full immutable selection plan
+and use the shared `qwen_tool_bench.runner.run_matrix` or `run_trial` lifecycle.
+Dashboard registration is mandatory preflight, before native tokenization or
+generation. The common runner enforces registration and stops on a registry
+error. A custom output directory must not require a manual dashboard `--run`
+entry, result copying, or a service restart.
+
+New wrappers register when creating their output directory, then retain the
+normal committed results, status, progress and scoring files. Direct loops that
+bypass the shared lifecycle must explicitly register and check discovery before
+model work. Live projections remain labeled as projections; final grades require
+the declared complete matrix and verification. High50 is50 native-HIGH trials,
+distinct from a100-trial off/high matrix. Cache and raw-speed tests must not be
+presented as Proxbench incident runs.

@@ -20,6 +20,14 @@ SOURCE = None
 CACHE_STATE = "unknown"
 
 
+def request_headers(accept="application/json"):
+    headers = {"Content-Type": "application/json", "Accept": accept}
+    key = os.environ.get("INFERENCE_BENCH_API_KEY")
+    if key:
+        headers["Authorization"] = "Bearer " + key
+    return headers
+
+
 def atomic_json(path, value):
     temp = path.with_suffix(path.suffix + ".tmp")
     temp.write_text(json.dumps(value, indent=2) + "\n")
@@ -27,7 +35,8 @@ def atomic_json(path, value):
 
 
 def identity():
-    with urllib.request.urlopen(BASE + "/v1/models", timeout=30) as response:
+    request = urllib.request.Request(BASE + "/v1/models", headers=request_headers())
+    with urllib.request.urlopen(request, timeout=30) as response:
         data = json.load(response)
     model = next((item for item in data.get("data", []) if item.get("id") == MODEL), None)
     if model is None:
@@ -48,7 +57,7 @@ TASK = ("Write a complete, production-quality Python module ttl_cache.py that im
 
 
 def post(path, payload):
-    request = urllib.request.Request(BASE + path, data=json.dumps(payload).encode(), headers={"Content-Type": "application/json"})
+    request = urllib.request.Request(BASE + path, data=json.dumps(payload).encode(), headers=request_headers())
     with urllib.request.urlopen(request, timeout=1800) as response:
         return json.load(response)
 
@@ -96,7 +105,7 @@ def calibrate(code, nonce):
 def stream(payload, calibrated):
     record = {"request": payload, "started_at": datetime.now(timezone.utc).isoformat(), "native_prompt_tokens": calibrated,
               "response_lines": [], "response_events": [], "content_event_timings": []}
-    request = urllib.request.Request(BASE + "/v1/chat/completions", data=json.dumps(payload).encode(), headers={"Content-Type": "application/json", "Accept": "text/event-stream"})
+    request = urllib.request.Request(BASE + "/v1/chat/completions", data=json.dumps(payload).encode(), headers=request_headers("text/event-stream"))
     start, first, last = time.perf_counter(), None, None
     usage, finish, parts, done = {}, None, [], False
     try:

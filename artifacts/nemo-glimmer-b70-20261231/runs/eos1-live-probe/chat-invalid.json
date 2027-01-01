@@ -1,0 +1,26 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is two plus two? Reply with only the number."
+      }
+    ],
+    "temperature": 0,
+    "max_tokens": 256,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    },
+    "chat_template_kwargs": {
+      "enable_thinking": false
+    },
+    "ignore_eos": "yes"
+  },
+  "endpoint": "/v1/chat/completions",
+  "http_status": 400,
+  "body": "{\"error\":{\"message\":\"ignore_eos must be a boolean\",\"type\":\"invalid_request_error\"}}",
+  "label": "chat",
+  "flag": "invalid"
+}

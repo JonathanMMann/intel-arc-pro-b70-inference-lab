@@ -1,0 +1,19 @@
+{
+  "target": "<WORKSPACE>/native_code_document.py",
+  "target_sha256": "cd279363455cfb1ec7e25618e63594322bc3a98bba050b23d2f0b392b7a35fe3",
+  "argv": [
+    "--url",
+    "http://127.0.0.1:8002",
+    "--model",
+    "muse-glimmer-1.5-30b",
+    "--source-dir",
+    "<USER_HOME>/Desktop/AI Scripts/xenithium-qwen4/source",
+    "--out-dir",
+    "<WORKSPACE>/runs/glimmer-full-first-clock1/speed/public-code-120k",
+    "--engine-prefix-cache",
+    "disabled",
+    "--effort",
+    "low"
+  ],
+  "note": "Unchanged owner runner retains historical timing. Raw copies permit strict validity and first-to-last SSE analysis."
+}

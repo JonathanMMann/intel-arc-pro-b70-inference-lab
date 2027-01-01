@@ -1,0 +1,18 @@
+{
+  "profiles": [
+    "nemo-f9-ref-524288.json",
+    "nemo-f9-ref-vocab16384.json",
+    "nemo-f9-ref-vocab8192.json",
+    "nemo-f9-ref-mtp2.json",
+    "nemo-f9-ref-copy0.json",
+    "nemo-f9-ref-262144.json",
+    "nemo-f9-ref-1048576.json",
+    "nemo-f9-ref-rule0.json",
+    "nemo-f9-ref-mtp1.json",
+    "nemo-f9-ref-uncompressed.json",
+    "nemo-f9-ref-262k-uncompressed.json",
+    "nemo-f9-ref-uncompressed-wide64k.json"
+  ],
+  "unsupported": "Nemo MTP4 excluded from reference-pack screen: source kNemoChonkMtpMaxK=3 and CLI rejects4; copied proposals have a separate15-token cap.",
+  "method": "Exploratory proposal-only screens;reset same initial expert counts per launch. Fresh mixed512,native high,T1/P1/K0/min_p0.005,three seeds. Fixed4K/32K/100K holdout separately. Confirm selected gains with ABBA; do not accept a screen maximum."
+}

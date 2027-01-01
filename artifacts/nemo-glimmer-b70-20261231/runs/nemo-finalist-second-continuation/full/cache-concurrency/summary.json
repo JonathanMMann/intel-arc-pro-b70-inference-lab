@@ -1,0 +1,72 @@
+{
+  "valid": true,
+  "histories": 8,
+  "retention": {
+    "cold": {
+      "cache_hits": 0,
+      "cached_tokens": 0,
+      "median_ttft_s": 7.176228905496828,
+      "median_decode_tps": 120.32377538812588
+    },
+    "followup": {
+      "cache_hits": 0,
+      "cached_tokens": 0,
+      "median_ttft_s": 7.280700821502251,
+      "median_decode_tps": 143.68546381099998
+    }
+  },
+  "c4": [
+    {
+      "repeat": 1,
+      "cold_wall_s": 37.54317309100588,
+      "followup_wall_s": 35.47075207000307,
+      "cold_aggregate_output_tps": 27.275265133231823,
+      "followup_aggregate_output_tps": 28.868855049340127,
+      "cold_median_ttft_s": 21.31730431550386,
+      "followup_median_ttft_s": 20.660509836998244,
+      "followup_cached_tokens": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "repeat": 2,
+      "cold_wall_s": 37.09586782500264,
+      "followup_wall_s": 35.87236878200201,
+      "cold_aggregate_output_tps": 27.604152700528637,
+      "followup_aggregate_output_tps": 28.54564766054045,
+      "cold_median_ttft_s": 21.04611202799424,
+      "followup_median_ttft_s": 20.27579164099734,
+      "followup_cached_tokens": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "repeat": 3,
+      "cold_wall_s": 37.49979413600522,
+      "followup_wall_s": 29.396204135991866,
+      "cold_aggregate_output_tps": 27.306816573075853,
+      "followup_aggregate_output_tps": 34.83442948153445,
+      "cold_median_ttft_s": 21.035175983000954,
+      "followup_median_ttft_s": 14.054958255001111,
+      "followup_cached_tokens": [
+        0,
+        0,
+        0,
+        32755
+      ]
+    }
+  ],
+  "configured_slots": "1",
+  "runtime_metrics": {
+    "samples": 717,
+    "max_requests_in_decode": 1.0,
+    "max_requests_waiting": 3.0,
+    "scope": "Backend live request gauges sampled every0.5s. Configured slots alone do not prove simultaneous decode."
+  }
+}

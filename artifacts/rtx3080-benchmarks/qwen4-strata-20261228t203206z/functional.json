@@ -1,0 +1,720 @@
+{
+  "at": "2026-12-28T20:31:56.200520+00:00",
+  "checks": {
+    "legacy_completion_capability": {
+      "ok": true,
+      "seconds": 0.998048285022378,
+      "evidence": {
+        "id": "cmpl-a3c3c3dcb9d04ca7870ae91b",
+        "object": "text_completion",
+        "created": 1798489916,
+        "model": "qwen4-35b-a3b-ud-iq4_xs",
+        "choices": [
+          {
+            "text": " 5\n\nThe equation 2 + 2 = 5 is mathematically incorrect under standard arithmetic. In conventional mathematics, 2 + 2 equals",
+            "index": 0,
+            "logprobs": null,
+            "finish_reason": "length"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 5,
+          "completion_tokens": 32,
+          "total_tokens": 37
+        }
+      }
+    },
+    "nonstreaming_chat": {
+      "ok": true,
+      "seconds": 0.5581602710299194,
+      "evidence": {
+        "id": "chatcmpl-8a1410ab5a7a4e5784438b6b",
+        "object": "chat.completion",
+        "created": 1798489917,
+        "model": "qwen4-35b-a3b-ud-iq4_xs",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": "4"
+            },
+            "finish_reason": "stop"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 37,
+          "completion_tokens": 2,
+          "total_tokens": 39,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 37,
+          "prompt_ms": 490.5,
+          "prompt_per_token_ms": 13.257,
+          "prompt_per_second": 75.4,
+          "predicted_n": 2,
+          "predicted_ms": 65.5,
+          "predicted_per_token_ms": 32.75,
+          "predicted_per_second": 30.5,
+          "draft_n": 3,
+          "draft_n_accepted": 0
+        }
+      }
+    },
+    "streaming_chat": {
+      "ok": true,
+      "seconds": 0.6236799849430099,
+      "evidence": {
+        "events": [
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "role": "assistant",
+                  "content": ""
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "1"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": ","
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": " "
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "2"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": ","
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": " "
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "3"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": ","
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": " "
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "4"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": ","
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": " "
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "5"
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {
+                  "content": "."
+                },
+                "finish_reason": null
+              }
+            ]
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [
+              {
+                "index": 0,
+                "delta": {},
+                "finish_reason": "stop"
+              }
+            ],
+            "timings": {
+              "cache_n": 0,
+              "prompt_n": 29,
+              "prompt_ms": 396.8,
+              "prompt_per_token_ms": 13.683,
+              "prompt_per_second": 73.1,
+              "predicted_n": 15,
+              "predicted_ms": 225.1,
+              "predicted_per_token_ms": 15.007,
+              "predicted_per_second": 66.6,
+              "draft_n": 15,
+              "draft_n_accepted": 9
+            }
+          },
+          {
+            "id": "chatcmpl-95d02e3d13014d7a83234a10",
+            "object": "chat.completion.chunk",
+            "created": 1798489917,
+            "model": "qwen4-35b-a3b-ud-iq4_xs",
+            "choices": [],
+            "usage": {
+              "prompt_tokens": 29,
+              "completion_tokens": 15,
+              "total_tokens": 44,
+              "prompt_tokens_details": {
+                "cached_tokens": 0
+              },
+              "completion_tokens_details": {
+                "reasoning_tokens": 0
+              },
+              "service_tier": "standard"
+            }
+          }
+        ],
+        "complete": true
+      }
+    },
+    "coding": {
+      "ok": true,
+      "seconds": 1.3767678150907159,
+      "evidence": {
+        "response": {
+          "id": "chatcmpl-3f05c854a9254280a0a2f337",
+          "object": "chat.completion",
+          "created": 1798489918,
+          "model": "qwen4-35b-a3b-ud-iq4_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "```python\ndef is_even(n):\n    return n % 2 == 0\n```"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 21,
+            "total_tokens": 75,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 54,
+            "prompt_ms": 824.8,
+            "prompt_per_token_ms": 15.274,
+            "prompt_per_second": 65.5,
+            "predicted_n": 21,
+            "predicted_ms": 547.7,
+            "predicted_per_token_ms": 26.081,
+            "predicted_per_second": 38.3,
+            "draft_n": 26,
+            "draft_n_accepted": 14
+          }
+        },
+        "passed_inputs": [
+          -4,
+          -3,
+          0,
+          1,
+          2,
+          100000000000000
+        ]
+      }
+    },
+    "tool_call": {
+      "ok": true,
+      "seconds": 1.226633972954005,
+      "evidence": {
+        "id": "chatcmpl-ba7215d2643f4dc280d3fe63",
+        "object": "chat.completion",
+        "created": 1798489919,
+        "model": "qwen4-35b-a3b-ud-iq4_xs",
+        "choices": [
+          {
+            "index": 0,
+            "message": {
+              "role": "assistant",
+              "content": null,
+              "tool_calls": [
+                {
+                  "id": "call_b47855a3c6f448aebfbddad0",
+                  "type": "function",
+                  "function": {
+                    "name": "lookup_weather",
+                    "arguments": "{\"city\":\"Austin\"}"
+                  }
+                }
+              ]
+            },
+            "finish_reason": "tool_calls"
+          }
+        ],
+        "usage": {
+          "prompt_tokens": 188,
+          "completion_tokens": 27,
+          "total_tokens": 215,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          },
+          "completion_tokens_details": {
+            "reasoning_tokens": 0
+          },
+          "service_tier": "standard"
+        },
+        "timings": {
+          "cache_n": 0,
+          "prompt_n": 188,
+          "prompt_ms": 922.0,
+          "prompt_per_token_ms": 4.904,
+          "prompt_per_second": 203.9,
+          "predicted_n": 27,
+          "predicted_ms": 302.0,
+          "predicted_per_token_ms": 11.185,
+          "predicted_per_second": 89.4,
+          "draft_n": 21,
+          "draft_n_accepted": 19
+        }
+      }
+    },
+    "conversation_history": {
+      "ok": true,
+      "seconds": 1.0034412660170346,
+      "evidence": {
+        "messages": [
+          {
+            "role": "user",
+            "content": "The project codeword is cobalt. Reply with only ACK."
+          },
+          {
+            "role": "assistant",
+            "content": "The project codeword is cobalt. Reply with only ACK."
+          },
+          {
+            "role": "user",
+            "content": "Read my first message. What is the project codeword? Reply with only that word."
+          }
+        ],
+        "first": {
+          "id": "chatcmpl-5e06d359ce0046c392f1e430",
+          "object": "chat.completion",
+          "created": 1798489920,
+          "model": "qwen4-35b-a3b-ud-iq4_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "The project codeword is cobalt. Reply with only ACK."
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 37,
+            "completion_tokens": 15,
+            "total_tokens": 52,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "timings": {
+            "cache_n": 0,
+            "prompt_n": 37,
+            "prompt_ms": 444.8,
+            "prompt_per_token_ms": 12.022,
+            "prompt_per_second": 83.2,
+            "predicted_n": 15,
+            "predicted_ms": 231.1,
+            "predicted_per_token_ms": 15.407,
+            "predicted_per_second": 64.9,
+            "draft_n": 21,
+            "draft_n_accepted": 9
+          }
+        },
+        "second": {
+          "id": "chatcmpl-fc9848fc35cd470ab6fff4c2",
+          "object": "chat.completion",
+          "created": 1798489921,
+          "model": "qwen4-35b-a3b-ud-iq4_xs",
+          "choices": [
+            {
+              "index": 0,
+              "message": {
+                "role": "assistant",
+                "content": "cobalt"
+              },
+              "finish_reason": "stop"
+            }
+          ],
+          "usage": {
+            "prompt_tokens": 82,
+            "completion_tokens": 3,
+            "total_tokens": 85,
+            "prompt_tokens_details": {
+              "cached_tokens": 51
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "timings": {
+            "cache_n": 51,
+            "prompt_n": 31,
+            "prompt_ms": 273.1,
+            "prompt_per_token_ms": 8.81,
+            "prompt_per_second": 113.5,
+            "predicted_n": 3,
+            "predicted_ms": 50.6,
+            "predicted_per_token_ms": 16.867,
+            "predicted_per_second": 59.3,
+            "draft_n": 3,
+            "draft_n_accepted": 1
+          }
+        }
+      }
+    },
+    "native_tokenization": {
+      "ok": true,
+      "seconds": 0.0023625580361112952,
+      "evidence": {
+        "off": {
+          "count": 31,
+          "tokens": [
+            248045,
+            8678,
+            198,
+            24342,
+            286,
+            4879,
+            369,
+            716,
+            310,
+            974,
+            13,
+            248046,
+            198,
+            248045,
+            846,
+            198,
+            814,
+            20139,
+            220,
+            17,
+            478,
+            220,
+            17,
+            13,
+            248046,
+            198,
+            248045,
+            74455,
+            198,
+            248068,
+            248069
+          ],
+          "max_model_len": 65536,
+          "token_strs": null
+        },
+        "low": {
+          "count": 30,
+          "tokens": [
+            248045,
+            8678,
+            198,
+            24342,
+            286,
+            4879,
+            369,
+            716,
+            310,
+            3238,
+            13,
+            248046,
+            198,
+            248045,
+            846,
+            198,
+            814,
+            20139,
+            220,
+            17,
+            478,
+            220,
+            17,
+            13,
+            248046,
+            198,
+            248045,
+            74455,
+            198,
+            248068
+          ],
+          "max_model_len": 65536,
+          "token_strs": null
+        },
+        "high": {
+          "count": 30,
+          "tokens": [
+            248045,
+            8678,
+            198,
+            24342,
+            286,
+            4879,
+            369,
+            716,
+            310,
+            1496,
+            13,
+            248046,
+            198,
+            248045,
+            846,
+            198,
+            814,
+            20139,
+            220,
+            17,
+            478,
+            220,
+            17,
+            13,
+            248046,
+            198,
+            248045,
+            74455,
+            198,
+            248068
+          ],
+          "max_model_len": 65536,
+          "token_strs": null
+        }
+      }
+    }
+  },
+  "model": "qwen4-35b-a3b-ud-iq4_xs",
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "qwen4-35b-a3b-ud-iq4_xs",
+        "object": "model",
+        "created": 1798489913,
+        "owned_by": "strata",
+        "status": {
+          "value": "loaded"
+        },
+        "max_model_len": 65536,
+        "context_length": 65536,
+        "max_context_length": 65536,
+        "limit": {
+          "context": 65536,
+          "output": 65528
+        },
+        "meta": {
+          "n_ctx": 65536,
+          "llamaswap": {
+            "max_output_tokens": 65528
+          }
+        },
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        }
+      }
+    ]
+  },
+  "ok": true
+}

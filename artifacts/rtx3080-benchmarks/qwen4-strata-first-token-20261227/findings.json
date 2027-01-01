@@ -1,0 +1,88 @@
+{
+  "working_preset_profile_unchanged": true,
+  "native_stage_interpretation": "Copy waits dominate the original profile. Native combine includes CPU completion waits and CPU-result uploads. Profiling does not isolate pure GPU arithmetic.",
+  "trace_cache_restoration": {
+    "short_slots": 327,
+    "short_milliseconds": [
+      681.0,
+      679.0
+    ],
+    "4k_slots": 948,
+    "4k_milliseconds": [
+      1990.4
+    ]
+  },
+  "clean_short_specialist": {
+    "source": "owned-shared-clean/client.json",
+    "short_ttft_seconds": 2.176389463,
+    "four_k_ttft_seconds": 12.839,
+    "sixteen_k_ttft_seconds": 48.991,
+    "generation_tps": 89.4128804713765,
+    "decision_so_far": "Do not replace the current all-depth preset: longer-prompt first-token latency regresses."
+  },
+  "cpu_quota_check": {
+    "source": "cutoff128-traffic/results.json",
+    "measured_prefill_throttled_seconds": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "conclusion": "CPU quota throttling was absent during these observed requests; increasing the CPU quota is not supported by this evidence."
+  },
+  "observed_request_comparison": {
+    "control-traffic": {
+      "ttft_seconds": [
+        3.280180985981133,
+        3.2844462450011633,
+        3.2405153709696606
+      ],
+      "cpu_throttled_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "average_cpu_cores": [
+        3.8342902582974556,
+        3.792089463773699,
+        3.8192316910061876
+      ],
+      "storage_read_bytes": [
+        1541148672,
+        1539756032,
+        1507225600
+      ],
+      "sampled_h2d_kb_per_second_mean": [
+        679911.0392156863,
+        651961.0769230769,
+        667677.2156862745
+      ]
+    },
+    "cutoff128-traffic": {
+      "ttft_seconds": [
+        2.4426864580018446,
+        2.4419243930024095,
+        2.3777471489738673
+      ],
+      "cpu_throttled_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "average_cpu_cores": [
+        5.004229241111537,
+        4.957658408545188,
+        4.991960985053611
+      ],
+      "storage_read_bytes": [
+        281583616,
+        123650048,
+        24477696
+      ],
+      "sampled_h2d_kb_per_second_mean": [
+        473414.4358974359,
+        489987.1842105263,
+        516861.08108108107
+      ]
+    }
+  }
+}

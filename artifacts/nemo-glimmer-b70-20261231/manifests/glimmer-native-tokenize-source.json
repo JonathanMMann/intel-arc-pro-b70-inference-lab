@@ -1,0 +1,18 @@
+{
+  "base": "013c4c798388e708ea31a69fe035ced1b661410c",
+  "author_tree": "90f66f95ddd75d48d552ec3de7f69d7e94d5dbe7",
+  "candidate_tree": "a1cb809f209f4bd515b7e476cfc655e78bc51a22",
+  "patch": "patches/0002-bline-native-tokenize.patch",
+  "patch_sha256": "4eaef24ae0e2ace5281caf67b21f2c31cdf5c88fdaf482a32cd201161cbf7e52",
+  "files": {
+    "src/server/server.cpp": "8e8a5f06c2a6027d9ea181089efc9865533f3d96999cd22065ad27f6459c12c8",
+    "tests/test_server.cpp": "bd67f2c6d8d52bc88812f8e24327b53d58f56a239675a7684b94b62ebb87480e"
+  },
+  "origin_patch_sha256": "f3da38d5687a444cd5aeb5eb9584273fc41ebf93eb09c90c2bb1058e007f257e",
+  "scope": "Native text-only counting via existing chat/raw prepare path; authenticated alias; generation and kernels unchanged.",
+  "rebuilt_runtime": {
+    "server_sha256": "40df18522d0cb4a608c3a1cb672e297ba319846fb40b3017a22d8b9b46f25ce4",
+    "kernel_so_sha256": "be5853d96d153280b80162a881a0faa56f5e180ee380fc666a7313fb93dfac78",
+    "note": "The isolated source was recompiled. Kernel source is unchanged, but the rebuilt SYCL library is not byte-identical to the reference library; both binary hashes are retained. Real-model regression remains required."
+  }
+}

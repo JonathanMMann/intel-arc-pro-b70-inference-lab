@@ -1,0 +1,7 @@
+{
+  "reviewed_pr544_merge": "085f066fd202c6936c26e12a0e7a3056ddfcb4b4",
+  "reviewed_pr544_head": "eba0960fc5ce90331bff9a05479b48a1f65fb616",
+  "main_observed": "d071af4730ad5add36a3a84db2d00871ee24aca8",
+  "latest_release_observed": "v0.20.1",
+  "note": "Read-only upstream state check. No PR, issue, message or push was created. Rejected original recipe remains separate."
+}

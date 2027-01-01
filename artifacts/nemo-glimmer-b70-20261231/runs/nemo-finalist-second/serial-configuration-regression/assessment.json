@@ -1,0 +1,26 @@
+{
+  "passed": true,
+  "checks": {
+    "long": {
+      "passed": true,
+      "canonical_returncode": 0,
+      "greedy": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8
+      },
+      "sampled": {
+        "passed": 8,
+        "failed": 0,
+        "total": 8
+      },
+      "request_safety_and_native_counts": true
+    }
+  },
+  "sampled_trajectory_equivalence_claimed": true,
+  "proposal_list": {
+    "source_sha256": "12f6b3adfd30ac8f7c6afcfde2ee9eeedf3a4d71fbf1c5ee4fd223a395f3a1d8",
+    "bytes": 131072,
+    "test_path": "/xe/build/parity-draft-list-12f6b3adfd30ac8f.i32"
+  }
+}

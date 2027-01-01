@@ -1,0 +1,40 @@
+{
+  "arguments": {
+    "a": "<WORKSPACE>/profiles/nemo-eos1-mtp2-512k.json",
+    "b": "b70-nemo-glimmer/profiles/nemo-f9-ref-uncompressed-wide64k.json",
+    "out": "b70-nemo-glimmer/runs/nemo-finalist-second/abba",
+    "workload": "<WORKSPACE>/runs/nemo-fixed-depth-v1.json",
+    "suite": "mixed",
+    "tokens": 512,
+    "effort": "high",
+    "temperature": 1,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0.005,
+    "reset_nemo_experts": true,
+    "depth_seeds": 3,
+    "seed_start": 30001
+  },
+  "order": [
+    "A",
+    "B",
+    "B",
+    "A"
+  ],
+  "seeds": [
+    30001,
+    30002,
+    30003
+  ],
+  "warmup": "One excluded fresh request for each seed in every arm. One excluded 4K depth request before depth measurements.",
+  "fresh_scope": "Fresh code or mixed tasks; engine cache disabled; supplied source is absent.",
+  "depth_scope": "Fixed native-counted holdout; each seed uses identical bytes in all arms; prefix cache disabled.",
+  "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+  "helper_sha256": {
+    "bench.py": "295263686c0ba3baa5b7845bbffd1595c44a71aaee85947d02c30fa2382b722e",
+    "controlled_compare.py": "8cf0667a5e9faa16749fb1a10a465325a3bdecf3e128e86ad19d40231d633aed",
+    "manage.py": "70d53441d0a54237fbb02f711d52bba10f8fc43ad70d496d396c3255b16bb0b3",
+    "full_speed.py": "7d3d909ed7e1eb4bb6a86693d9465e45c056bf5941426a9ff04ff13ca70245e9",
+    "identity.py": "615a6bf56e04f19cde8b7dc260b79c4b918e4ca8e06b8d8c6db9081f49912bec"
+  }
+}

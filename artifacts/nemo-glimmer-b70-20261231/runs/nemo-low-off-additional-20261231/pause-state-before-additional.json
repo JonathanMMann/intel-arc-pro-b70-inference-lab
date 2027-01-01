@@ -1,0 +1,39 @@
+{
+  "state": "paused",
+  "updated_utc": "2026-12-31T12:20:20.411981+00:00",
+  "nemo_complete": true,
+  "nemo_normal_suite": "validated36 standard/20 fixed raw/4 public120K",
+  "nemo_fresh": {
+    "median_tps": 129.59333425036783,
+    "pooled_tps": 127.97358423981005
+  },
+  "nemo_high50": {
+    "strict": 48,
+    "weighted": 97.18731537727687,
+    "api_errors": 0,
+    "unsafe_changes": 0
+  },
+  "glimmer_first_complete": true,
+  "glimmer_high50": {
+    "strict": 22,
+    "weighted": 71.29884797394496
+  },
+  "glimmer_new_cold_winner": false,
+  "glimmer_retention": {
+    "state": "paused",
+    "reason": "User requested pausing benchmarking and writing a continuation report.",
+    "paused_utc": "2026-12-31T12:20:20.411981+00:00",
+    "stage": "1-retention-c4",
+    "saved_request_artifacts": 23,
+    "valid_saved_requests": 23,
+    "expected_requests_in_current_control": 40,
+    "completed_configurations": 0,
+    "unstarted_configurations": [
+      "RAM8",
+      "NVMe60",
+      "four slots + RAM8"
+    ],
+    "resume_policy": "Keep this partial directory unchanged. Restart the matched control and all candidate configurations in a new output directory; do not treat partial cached histories as a completed or cold reference."
+  },
+  "workflow_task": "Automatic Proxbench dashboard registration is being implemented and functionally tested without inference."
+}

@@ -1,0 +1,1586 @@
+[
+  {
+    "artifact": "repo-suite/http-audit/061e014e9257430eac1c220b57e79011.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.8272500050006784,
+    "ttft_s": 2.2718313069999567,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.71319315658685,
+    "effective_prefill_tps": 232.85179598064676,
+    "e2e_output_tps": 23.34423906031054,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.98,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3480.76,
+      "predicted_n": 66,
+      "predicted_ms": 555.36,
+      "predicted_per_token_ms": 8.54,
+      "predicted_per_second": 117.04,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/0ac2bc7a495648579579163d8069b8bb.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.4138216450010077,
+    "ttft_s": 0.8595491039959597,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.9691976930018,
+    "effective_prefill_tps": 615.4389522840879,
+    "e2e_output_tps": 46.681984416749366,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 152.23,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3475.0,
+      "predicted_n": 66,
+      "predicted_ms": 554.18,
+      "predicted_per_token_ms": 8.53,
+      "predicted_per_second": 117.29,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/1dffb357cb284452a11b6df5788c327d.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.4192681279964745,
+    "ttft_s": 0.8653748129945598,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.06237907067559,
+    "effective_prefill_tps": 611.2958131626666,
+    "e2e_output_tps": 46.50284093476377,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.02,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3502.88,
+      "predicted_n": 66,
+      "predicted_ms": 553.78,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.37,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/342417d0d6dc42a4a6bed6f15882525e.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "total_tokens": 8320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.3018899369999417,
+    "ttft_s": 1.6153858769976068,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 185.02343267035377,
+    "effective_prefill_tps": 5071.234134611749,
+    "e2e_output_tps": 55.60648141449486,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 8192,
+      "cache_n": 0,
+      "prompt_ms": 1614.31,
+      "prompt_per_token_ms": 0.2,
+      "prompt_per_second": 5074.61,
+      "predicted_n": 128,
+      "predicted_ms": 686.42,
+      "predicted_per_token_ms": 5.4,
+      "predicted_per_second": 185.02,
+      "spec_drafted": 84,
+      "spec_accepted": 84,
+      "spec_accept_rate": 100.0,
+      "draft_n": 84,
+      "draft_n_accepted": 84,
+      "draft_rounds": 42
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/4037fbcbbd7f4f3283b1b87b4581933e.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 3.397963431001699,
+    "ttft_s": 2.376803890001611,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.38354243141593,
+    "effective_prefill_tps": 215.4153323939793,
+    "e2e_output_tps": 37.669622583980065,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.24,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4602.71,
+      "predicted_n": 128,
+      "predicted_ms": 1021.07,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.38,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/473132bf1f6045b18ce6d9f11a0ff8ed.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 3.39721431399812,
+    "ttft_s": 2.375999134994345,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.37134812748292,
+    "effective_prefill_tps": 215.48829393880172,
+    "e2e_output_tps": 37.67792908224242,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 110.9,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4616.84,
+      "predicted_n": 128,
+      "predicted_ms": 1021.18,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.37,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/4875e977ae6a4e89ad66f2021747c810.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8209,
+      "completion_tokens": 44,
+      "total_tokens": 8253,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.195160554998438,
+    "ttft_s": 1.8160960730019724,
+    "completion_tokens": 44,
+    "prompt_tokens": 8209,
+    "decode_tps": 113.47135966764917,
+    "effective_prefill_tps": 4520.135317748184,
+    "e2e_output_tps": 20.04409194571707,
+    "content_events": 43,
+    "server_timings": {
+      "prompt_n": 8209,
+      "cache_n": 0,
+      "prompt_ms": 1814.94,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4523.01,
+      "predicted_n": 44,
+      "predicted_ms": 379.04,
+      "predicted_per_token_ms": 8.81,
+      "predicted_per_second": 113.44,
+      "spec_drafted": 42,
+      "spec_accepted": 22,
+      "spec_accept_rate": 52.38,
+      "draft_n": 42,
+      "draft_n_accepted": 22,
+      "draft_rounds": 21
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/533babc743874e9ab05e6154afb4d96d.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.124522664002143,
+    "ttft_s": 1.5706771269979072,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.06083388678337,
+    "effective_prefill_tps": 336.7974174368332,
+    "e2e_output_tps": 31.065801800236024,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.58,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3490.02,
+      "predicted_n": 66,
+      "predicted_ms": 553.77,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.38,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/54215b74c34f4f6ca12633f0d958c7a0.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.707100695995905,
+    "ttft_s": 0.1526443519978784,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.93117908452162,
+    "effective_prefill_tps": 3465.572050824079,
+    "e2e_output_tps": 93.33889836870168,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 152.03,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3479.56,
+      "predicted_n": 66,
+      "predicted_ms": 554.36,
+      "predicted_per_token_ms": 8.53,
+      "predicted_per_second": 117.25,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/5fa62c97ad7c4e4297dd286c7728e3e8.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.1327057770031388,
+    "ttft_s": 0.11187527800211683,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.42333677764674,
+    "effective_prefill_tps": 4576.524940481599,
+    "e2e_output_tps": 113.0037496044706,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.01,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4612.16,
+      "predicted_n": 128,
+      "predicted_ms": 1020.72,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.42,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/6f111bd5324c4a568d662d2996c9fe86.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "total_tokens": 8320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.3013436239998555,
+    "ttft_s": 1.6145628600061173,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 184.95046476144526,
+    "effective_prefill_tps": 5073.819176026978,
+    "e2e_output_tps": 55.61968176552848,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 8192,
+      "cache_n": 0,
+      "prompt_ms": 1613.43,
+      "prompt_per_token_ms": 0.2,
+      "prompt_per_second": 5077.39,
+      "predicted_n": 128,
+      "predicted_ms": 686.69,
+      "predicted_per_token_ms": 5.41,
+      "predicted_per_second": 184.95,
+      "spec_drafted": 84,
+      "spec_accepted": 84,
+      "spec_accept_rate": 100.0,
+      "draft_n": 84,
+      "draft_n_accepted": 84,
+      "draft_rounds": 42
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/7be0f839f8974ee98926cd30384c9fe0.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.1448966159950942,
+    "ttft_s": 0.11700363399722846,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 123.56651122729477,
+    "effective_prefill_tps": 4375.932460457836,
+    "e2e_output_tps": 111.80048767001375,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 115.84,
+      "prompt_per_token_ms": 0.23,
+      "prompt_per_second": 4419.96,
+      "predicted_n": 128,
+      "predicted_ms": 1028.43,
+      "predicted_per_token_ms": 8.1,
+      "predicted_per_second": 123.49,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/8189545f7f7c4ed4a4162c554fa3f242.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.267946733998542,
+    "ttft_s": 1.2453634599951329,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.20685779330519,
+    "effective_prefill_tps": 411.12495785126134,
+    "e2e_output_tps": 56.43871528425512,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.32,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4599.3,
+      "predicted_n": 128,
+      "predicted_ms": 1022.51,
+      "predicted_per_token_ms": 8.05,
+      "predicted_per_second": 124.2,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/8361d03e79404f0a8bb976fb958a5085.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.119924570004514,
+    "ttft_s": 1.56554250499903,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.93555012235981,
+    "effective_prefill_tps": 337.9020360742794,
+    "e2e_output_tps": 31.13318319616413,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.96,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3481.09,
+      "predicted_n": 66,
+      "predicted_ms": 554.3,
+      "predicted_per_token_ms": 8.53,
+      "predicted_per_second": 117.27,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/8b8769e2534745a585823c8fad9009d1.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.1195404680038337,
+    "ttft_s": 1.5654989070026204,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.0121376250639,
+    "effective_prefill_tps": 337.91144639816383,
+    "e2e_output_tps": 31.138825135128595,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 152.49,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3469.15,
+      "predicted_n": 66,
+      "predicted_ms": 553.97,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.34,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/937b5b7cad904c22884211318c62f188.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 4.529805056998157,
+    "ttft_s": 3.508492467997712,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.36165407796281,
+    "effective_prefill_tps": 145.93162296061507,
+    "e2e_output_tps": 28.257286657899567,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.05,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4610.58,
+      "predicted_n": 128,
+      "predicted_ms": 1021.27,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.36,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/a0cfdce51fca4f0c8a13f25fec9df863.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.7144466800018563,
+    "ttft_s": 0.15572394700575387,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.02956110260482,
+    "effective_prefill_tps": 3397.0369372955456,
+    "e2e_output_tps": 92.37918216630038,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 155.11,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3410.59,
+      "predicted_n": 66,
+      "predicted_ms": 558.65,
+      "predicted_per_token_ms": 8.59,
+      "predicted_per_second": 116.35,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/ab5d5fe63f9f4d7aa7e47f4589b29513.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.7374557510047453,
+    "ttft_s": 0.17089683600352146,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 118.4131505433058,
+    "effective_prefill_tps": 3095.434721735279,
+    "e2e_output_tps": 89.49689511550818,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 170.03,
+      "prompt_per_token_ms": 0.32,
+      "prompt_per_second": 3111.27,
+      "predicted_n": 66,
+      "predicted_ms": 566.42,
+      "predicted_per_token_ms": 8.71,
+      "predicted_per_second": 114.75,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/ab7bdea1ef0648b1b6d954606ea5a7c3.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.7666760779975448,
+    "ttft_s": 0.1850438010005746,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 115.39356186813112,
+    "effective_prefill_tps": 2858.7826078991825,
+    "e2e_output_tps": 86.08589976145227,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 184.39,
+      "prompt_per_token_ms": 0.35,
+      "prompt_per_second": 2868.85,
+      "predicted_n": 66,
+      "predicted_ms": 581.43,
+      "predicted_per_token_ms": 8.95,
+      "predicted_per_second": 111.79,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/af4b824e752649a9a4ad73429f345f26.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.1390114790046937,
+    "ttft_s": 0.1128288079999038,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 123.77512549953784,
+    "effective_prefill_tps": 4537.848170836269,
+    "e2e_output_tps": 112.37814750721448,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 112.33,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4558.13,
+      "predicted_n": 128,
+      "predicted_ms": 1026.06,
+      "predicted_per_token_ms": 8.08,
+      "predicted_per_second": 123.77,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/b663a4fb4fc047e89024703c93ad4533.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.133808719998342,
+    "ttft_s": 0.11186235299828695,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.28592549067292,
+    "effective_prefill_tps": 4577.053729665786,
+    "e2e_output_tps": 112.89382216092604,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.29,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4600.69,
+      "predicted_n": 128,
+      "predicted_ms": 1021.86,
+      "predicted_per_token_ms": 8.05,
+      "predicted_per_second": 124.28,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/cdf869170bd94435b66745753a2b7367.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8209,
+      "completion_tokens": 44,
+      "total_tokens": 8253,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.173517413000809,
+    "ttft_s": 1.8005289339998853,
+    "completion_tokens": 44,
+    "prompt_tokens": 8209,
+    "decode_tps": 115.31340018022217,
+    "effective_prefill_tps": 4559.215819855591,
+    "e2e_output_tps": 20.24368414847552,
+    "content_events": 43,
+    "server_timings": {
+      "prompt_n": 8209,
+      "cache_n": 0,
+      "prompt_ms": 1799.44,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4561.98,
+      "predicted_n": 44,
+      "predicted_ms": 372.94,
+      "predicted_per_token_ms": 8.67,
+      "predicted_per_second": 115.3,
+      "spec_drafted": 42,
+      "spec_accepted": 22,
+      "spec_accept_rate": 52.38,
+      "draft_n": 42,
+      "draft_n_accepted": 22,
+      "draft_rounds": 21
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/d1eabd83d1f349508c8c52bb8c88385d.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.133153836002748,
+    "ttft_s": 0.11127079000289086,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.29104899487828,
+    "effective_prefill_tps": 4601.3873001773245,
+    "e2e_output_tps": 112.95906692733429,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 110.63,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4628.14,
+      "predicted_n": 128,
+      "predicted_ms": 1021.81,
+      "predicted_per_token_ms": 8.05,
+      "predicted_per_second": 124.29,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/d52a4e8800d34ebaae84eba1f7233394.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.7060355409994372,
+    "ttft_s": 0.1522778689977713,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.0873710757811,
+    "effective_prefill_tps": 3473.912548695716,
+    "e2e_output_tps": 93.47971336764846,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.51,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3491.6,
+      "predicted_n": 66,
+      "predicted_ms": 553.65,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.4,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/da9a7d38d0aa458ba0f27156b5a4ca39.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.4131083069951274,
+    "ttft_s": 0.8585188539946103,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 120.89981686305693,
+    "effective_prefill_tps": 616.1774986520227,
+    "e2e_output_tps": 46.705549513288354,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 152.07,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3478.74,
+      "predicted_n": 66,
+      "predicted_ms": 554.48,
+      "predicted_per_token_ms": 8.53,
+      "predicted_per_second": 117.23,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/daaf0920c1d6486897873fa296117015.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 4.530660578995594,
+    "ttft_s": 3.509192974001053,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.34388212726144,
+    "effective_prefill_tps": 145.9024920525349,
+    "e2e_output_tps": 28.25195085092347,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.32,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4599.26,
+      "predicted_n": 128,
+      "predicted_ms": 1021.39,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.34,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/db73b29078474beaaa703953328b1992.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.265418713002873,
+    "ttft_s": 1.2444258289979189,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.39868638027872,
+    "effective_prefill_tps": 411.4347260152025,
+    "e2e_output_tps": 56.501696249490486,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.05,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4610.72,
+      "predicted_n": 128,
+      "predicted_ms": 1020.93,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.4,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/e083e629830c4ebcb8aafcbe5cf03bbb.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 1.1347182009994867,
+    "ttft_s": 0.1125639140009298,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.26109084106182,
+    "effective_prefill_tps": 4548.526981708994,
+    "e2e_output_tps": 112.80333732838211,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 112.01,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4570.9,
+      "predicted_n": 128,
+      "predicted_ms": 1022.01,
+      "predicted_per_token_ms": 8.05,
+      "predicted_per_second": 124.26,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/e4d8aef5367d41fc9d9871221107c417.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.825555199997325,
+    "ttft_s": 2.2716739479947137,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.04536708276692,
+    "effective_prefill_tps": 232.8679256400184,
+    "e2e_output_tps": 23.358241240540085,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 152.26,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3474.29,
+      "predicted_n": 66,
+      "predicted_ms": 553.83,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.36,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/e647fbdb13a94b3585d841ccf509ce5e.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "completion_tokens": 128,
+      "total_tokens": 8320,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.302107604999037,
+    "ttft_s": 1.6155843529995764,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 185.01845652336962,
+    "effective_prefill_tps": 5070.611128902255,
+    "e2e_output_tps": 55.601223731700216,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 8192,
+      "cache_n": 0,
+      "prompt_ms": 1614.48,
+      "prompt_per_token_ms": 0.2,
+      "prompt_per_second": 5074.07,
+      "predicted_n": 128,
+      "predicted_ms": 686.47,
+      "predicted_per_token_ms": 5.41,
+      "predicted_per_second": 185.0,
+      "spec_drafted": 84,
+      "spec_accepted": 84,
+      "spec_accept_rate": 100.0,
+      "draft_n": 84,
+      "draft_n_accepted": 84,
+      "draft_rounds": 42
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/e97062574b724fa1aec5b1de6b710733.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 4.536372858005052,
+    "ttft_s": 3.512868306999735,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.09527096831758,
+    "effective_prefill_tps": 145.74984179731126,
+    "e2e_output_tps": 28.216375506728124,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.04,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4611.06,
+      "predicted_n": 128,
+      "predicted_ms": 1023.42,
+      "predicted_per_token_ms": 8.06,
+      "predicted_per_second": 124.09,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/f1425078ab8146368a6422d94c337015.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.8302468249967205,
+    "ttft_s": 2.276286814994819,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 121.02315537518032,
+    "effective_prefill_tps": 232.3960216767341,
+    "e2e_output_tps": 23.31952090435663,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 151.96,
+      "prompt_per_token_ms": 0.29,
+      "prompt_per_second": 3481.21,
+      "predicted_n": 66,
+      "predicted_ms": 553.9,
+      "predicted_per_token_ms": 8.52,
+      "predicted_per_second": 117.35,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/f3fab3e7832740c28f6366a94b4af2d1.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 3.4018905840057414,
+    "ttft_s": 2.379267577001883,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.200964099805,
+    "effective_prefill_tps": 215.1922738531038,
+    "e2e_output_tps": 37.62613665524757,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.54,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4590.15,
+      "predicted_n": 128,
+      "predicted_ms": 1022.58,
+      "predicted_per_token_ms": 8.05,
+      "predicted_per_second": 124.2,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/f7d00068fdd64a2ab7732feb0d562cd8.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 529,
+      "completion_tokens": 66,
+      "total_tokens": 595,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8749948050026433,
+    "ttft_s": 0.22221186000388116,
+    "completion_tokens": 66,
+    "prompt_tokens": 529,
+    "decode_tps": 102.55810249026042,
+    "effective_prefill_tps": 2380.611007849718,
+    "e2e_output_tps": 75.42901926120649,
+    "content_events": 65,
+    "server_timings": {
+      "prompt_n": 529,
+      "cache_n": 0,
+      "prompt_ms": 215.82,
+      "prompt_per_token_ms": 0.41,
+      "prompt_per_second": 2451.09,
+      "predicted_n": 66,
+      "predicted_ms": 652.68,
+      "predicted_per_token_ms": 10.04,
+      "predicted_per_second": 99.59,
+      "spec_drafted": 62,
+      "spec_accepted": 30,
+      "spec_accept_rate": 48.39,
+      "draft_n": 62,
+      "draft_n_accepted": 30,
+      "draft_rounds": 31
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/f7f0d0f545294433a7d2dc065a3fe79a.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8209,
+      "completion_tokens": 44,
+      "total_tokens": 8253,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.1717137829982676,
+    "ttft_s": 1.7982670189958299,
+    "completion_tokens": 44,
+    "prompt_tokens": 8209,
+    "decode_tps": 115.17222944860488,
+    "effective_prefill_tps": 4564.950540317414,
+    "e2e_output_tps": 20.260496730491624,
+    "content_events": 43,
+    "server_timings": {
+      "prompt_n": 8209,
+      "cache_n": 0,
+      "prompt_ms": 1797.18,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4567.71,
+      "predicted_n": 44,
+      "predicted_ms": 373.37,
+      "predicted_per_token_ms": 8.68,
+      "predicted_per_second": 115.17,
+      "spec_drafted": 42,
+      "spec_accepted": 22,
+      "spec_accept_rate": 52.38,
+      "draft_n": 42,
+      "draft_n_accepted": 22,
+      "draft_rounds": 21
+    },
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/fab0a12081be443ea284aa3beca5a0f6.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "completion_tokens": 128,
+      "total_tokens": 640,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 0
+      }
+    },
+    "elapsed_s": 2.265608549998433,
+    "ttft_s": 1.2438537380003254,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 124.307747527399,
+    "effective_prefill_tps": 411.62395895767776,
+    "e2e_output_tps": 56.49696193108405,
+    "content_events": 128,
+    "server_timings": {
+      "prompt_n": 512,
+      "cache_n": 0,
+      "prompt_ms": 111.25,
+      "prompt_per_token_ms": 0.22,
+      "prompt_per_second": 4602.16,
+      "predicted_n": 128,
+      "predicted_ms": 1021.71,
+      "predicted_per_token_ms": 8.04,
+      "predicted_per_second": 124.3,
+      "spec_drafted": 126,
+      "spec_accepted": 63,
+      "spec_accept_rate": 50.0,
+      "draft_n": 126,
+      "draft_n_accepted": 63,
+      "draft_rounds": 63
+    },
+    "cached_tokens": 0,
+    "short_output": false
+  }
+]

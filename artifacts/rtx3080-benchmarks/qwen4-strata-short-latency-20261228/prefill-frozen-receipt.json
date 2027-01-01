@@ -1,0 +1,13 @@
+{
+  "source": "data/Strata-data/models/qwen4-35b-a3b/expert-profile-under1s-prefill.bin",
+  "frozen": "data/Strata-data/models/qwen4-35b-a3b/expert-profile-under1s-prefill-frozen.bin",
+  "sha256": "52488e26b64ec2977234252a46cb19bf30b424252e5e5247e8859ee6c3d18057",
+  "header": [
+    1,
+    40,
+    256,
+    10240,
+    10240
+  ],
+  "bytes": 81944
+}

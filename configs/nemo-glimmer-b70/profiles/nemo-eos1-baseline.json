@@ -1,0 +1,35 @@
+{
+  "name": "nemo-mtp2-http-eos1-131k",
+  "container": "b70-nemo-exl3",
+  "image": "b70-nemo-glimmer/xe-serve:v0.20.1-http-eos1",
+  "model": "nemochonk-exl3",
+  "port": 8001,
+  "environment": {
+    "ZE_AFFINITY_MASK": "0",
+    "ZE_FLAT_DEVICE_HIERARCHY": "FLAT"
+  },
+  "args": [
+    "serve",
+    "--model",
+    "/models/nemo-exl3-sc-3.12bpw",
+    "--served-model-name",
+    "nemochonk-exl3",
+    "--device",
+    "0",
+    "--mtp-k",
+    "2",
+    "--max-concurrent",
+    "1",
+    "--max-seq",
+    "131072",
+    "--moe-host-gb",
+    "24",
+    "--no-vision",
+    "--no-prefix-cache",
+    "--no-update-check",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000"
+  ]
+}

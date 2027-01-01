@@ -1,0 +1,607 @@
+{
+  "kind": "Input-focused cache-placement warmup, not a benchmark; model weights unchanged",
+  "held_out": "Pinned standard-1 passage is not used",
+  "output_tokens": 1,
+  "rows": [
+    {
+      "index": 0,
+      "domain": 0,
+      "duration_seconds": 3.9128888269187883,
+      "usage": {
+        "prompt_tokens": 569,
+        "completion_tokens": 1,
+        "total_tokens": 570,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.905,
+        "hit_rate": 0.691,
+        "file_mb": 1.7,
+        "ram_blobs": 92,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 1,
+      "domain": 1,
+      "duration_seconds": 3.2694071400910616,
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 1,
+        "total_tokens": 553,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.267,
+        "hit_rate": 0.706,
+        "file_mb": 0,
+        "ram_blobs": 88,
+        "file_blobs": 0,
+        "reused": 0
+      }
+    },
+    {
+      "index": 2,
+      "domain": 2,
+      "duration_seconds": 3.8154191200155765,
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 1,
+        "total_tokens": 553,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.813,
+        "hit_rate": 0.656,
+        "file_mb": 1.7,
+        "ram_blobs": 102,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 3,
+      "domain": 3,
+      "duration_seconds": 3.6094904330093414,
+      "usage": {
+        "prompt_tokens": 546,
+        "completion_tokens": 1,
+        "total_tokens": 547,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.607,
+        "hit_rate": 0.613,
+        "file_mb": 0,
+        "ram_blobs": 119,
+        "file_blobs": 0,
+        "reused": 0
+      }
+    },
+    {
+      "index": 4,
+      "domain": 4,
+      "duration_seconds": 3.0060327019309625,
+      "usage": {
+        "prompt_tokens": 534,
+        "completion_tokens": 1,
+        "total_tokens": 535,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.003,
+        "hit_rate": 0.619,
+        "file_mb": 0,
+        "ram_blobs": 115,
+        "file_blobs": 0,
+        "reused": 0
+      }
+    },
+    {
+      "index": 5,
+      "domain": 5,
+      "duration_seconds": 3.0894307179842144,
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 1,
+        "total_tokens": 548,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.087,
+        "hit_rate": 0.616,
+        "file_mb": 0,
+        "ram_blobs": 120,
+        "file_blobs": 0,
+        "reused": 0
+      }
+    },
+    {
+      "index": 6,
+      "domain": 6,
+      "duration_seconds": 2.894634869066067,
+      "usage": {
+        "prompt_tokens": 548,
+        "completion_tokens": 1,
+        "total_tokens": 549,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.892,
+        "hit_rate": 0.591,
+        "file_mb": 0,
+        "ram_blobs": 126,
+        "file_blobs": 0,
+        "reused": 0
+      }
+    },
+    {
+      "index": 7,
+      "domain": 7,
+      "duration_seconds": 2.896988017950207,
+      "usage": {
+        "prompt_tokens": 542,
+        "completion_tokens": 1,
+        "total_tokens": 543,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.895,
+        "hit_rate": 0.575,
+        "file_mb": 0,
+        "ram_blobs": 130,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 8,
+      "domain": 0,
+      "duration_seconds": 3.047981839044951,
+      "usage": {
+        "prompt_tokens": 567,
+        "completion_tokens": 1,
+        "total_tokens": 568,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 3.045,
+        "hit_rate": 0.581,
+        "file_mb": 0,
+        "ram_blobs": 132,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 9,
+      "domain": 1,
+      "duration_seconds": 2.6112744469428435,
+      "usage": {
+        "prompt_tokens": 551,
+        "completion_tokens": 1,
+        "total_tokens": 552,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.609,
+        "hit_rate": 0.678,
+        "file_mb": 0,
+        "ram_blobs": 102,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 10,
+      "domain": 2,
+      "duration_seconds": 2.73981332895346,
+      "usage": {
+        "prompt_tokens": 552,
+        "completion_tokens": 1,
+        "total_tokens": 553,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.737,
+        "hit_rate": 0.569,
+        "file_mb": 0,
+        "ram_blobs": 133,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 11,
+      "domain": 3,
+      "duration_seconds": 2.959480421966873,
+      "usage": {
+        "prompt_tokens": 545,
+        "completion_tokens": 1,
+        "total_tokens": 546,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.957,
+        "hit_rate": 0.559,
+        "file_mb": 1.7,
+        "ram_blobs": 140,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 12,
+      "domain": 4,
+      "duration_seconds": 2.613810910959728,
+      "usage": {
+        "prompt_tokens": 535,
+        "completion_tokens": 1,
+        "total_tokens": 536,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.611,
+        "hit_rate": 0.588,
+        "file_mb": 0,
+        "ram_blobs": 131,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 13,
+      "domain": 5,
+      "duration_seconds": 2.44153433595784,
+      "usage": {
+        "prompt_tokens": 545,
+        "completion_tokens": 1,
+        "total_tokens": 546,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.439,
+        "hit_rate": 0.625,
+        "file_mb": 0,
+        "ram_blobs": 118,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 14,
+      "domain": 6,
+      "duration_seconds": 2.58207946899347,
+      "usage": {
+        "prompt_tokens": 548,
+        "completion_tokens": 1,
+        "total_tokens": 549,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.58,
+        "hit_rate": 0.6,
+        "file_mb": 0,
+        "ram_blobs": 126,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 15,
+      "domain": 7,
+      "duration_seconds": 2.6491207310464233,
+      "usage": {
+        "prompt_tokens": 544,
+        "completion_tokens": 1,
+        "total_tokens": 545,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.647,
+        "hit_rate": 0.572,
+        "file_mb": 0,
+        "ram_blobs": 135,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 16,
+      "domain": 0,
+      "duration_seconds": 2.809252035105601,
+      "usage": {
+        "prompt_tokens": 569,
+        "completion_tokens": 1,
+        "total_tokens": 570,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.807,
+        "hit_rate": 0.572,
+        "file_mb": 0,
+        "ram_blobs": 134,
+        "file_blobs": 2,
+        "reused": 0
+      }
+    },
+    {
+      "index": 17,
+      "domain": 1,
+      "duration_seconds": 2.53295609599445,
+      "usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 1,
+        "total_tokens": 554,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.531,
+        "hit_rate": 0.591,
+        "file_mb": 0,
+        "ram_blobs": 129,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 18,
+      "domain": 2,
+      "duration_seconds": 2.5591170280240476,
+      "usage": {
+        "prompt_tokens": 553,
+        "completion_tokens": 1,
+        "total_tokens": 554,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.556,
+        "hit_rate": 0.556,
+        "file_mb": 0,
+        "ram_blobs": 139,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 19,
+      "domain": 3,
+      "duration_seconds": 2.8130265249637887,
+      "usage": {
+        "prompt_tokens": 545,
+        "completion_tokens": 1,
+        "total_tokens": 546,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.811,
+        "hit_rate": 0.566,
+        "file_mb": 0,
+        "ram_blobs": 138,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 20,
+      "domain": 4,
+      "duration_seconds": 2.4675879589049146,
+      "usage": {
+        "prompt_tokens": 536,
+        "completion_tokens": 1,
+        "total_tokens": 537,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.465,
+        "hit_rate": 0.594,
+        "file_mb": 0,
+        "ram_blobs": 127,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 21,
+      "domain": 5,
+      "duration_seconds": 2.4020011940738186,
+      "usage": {
+        "prompt_tokens": 547,
+        "completion_tokens": 1,
+        "total_tokens": 548,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.4,
+        "hit_rate": 0.634,
+        "file_mb": 0,
+        "ram_blobs": 116,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 22,
+      "domain": 6,
+      "duration_seconds": 2.5660174869699404,
+      "usage": {
+        "prompt_tokens": 550,
+        "completion_tokens": 1,
+        "total_tokens": 551,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.564,
+        "hit_rate": 0.588,
+        "file_mb": 0,
+        "ram_blobs": 130,
+        "file_blobs": 1,
+        "reused": 0
+      }
+    },
+    {
+      "index": 23,
+      "domain": 7,
+      "duration_seconds": 2.564693153020926,
+      "usage": {
+        "prompt_tokens": 544,
+        "completion_tokens": 1,
+        "total_tokens": 545,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "completion_tokens_details": {
+          "reasoning_tokens": 1
+        },
+        "service_tier": "standard"
+      },
+      "native": {
+        "first_engine_token_s": 2.562,
+        "hit_rate": 0.581,
+        "file_mb": 0,
+        "ram_blobs": 132,
+        "file_blobs": 2,
+        "reused": 0
+      }
+    }
+  ]
+}

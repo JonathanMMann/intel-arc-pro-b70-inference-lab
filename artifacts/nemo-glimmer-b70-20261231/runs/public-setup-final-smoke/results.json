@@ -1,0 +1,37 @@
+[
+  {
+    "stage": "verify-nemo",
+    "returncode": 0,
+    "elapsed_s": 0.11376043800555635
+  },
+  {
+    "stage": "verify-glimmer",
+    "returncode": 0,
+    "elapsed_s": 0.16401987199787982
+  },
+  {
+    "stage": "setup-glimmer-base",
+    "returncode": 0,
+    "elapsed_s": 24.754417685006047
+  },
+  {
+    "stage": "setup-glimmer-native",
+    "returncode": 0,
+    "elapsed_s": 1.4159113749919925
+  },
+  {
+    "stage": "dry-setup-all",
+    "returncode": 0,
+    "elapsed_s": 0.03163549899181817
+  },
+  {
+    "stage": "dry-start-nemo",
+    "returncode": 0,
+    "elapsed_s": 0.03151692800747696
+  },
+  {
+    "stage": "dry-start-glimmer",
+    "returncode": 0,
+    "elapsed_s": 0.03159337099350523
+  }
+]

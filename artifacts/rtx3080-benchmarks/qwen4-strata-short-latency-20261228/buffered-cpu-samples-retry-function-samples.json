@@ -1,0 +1,126 @@
+{
+  "method": "Map perf image-relative instruction addresses to the exact unmodified official binary nm symbol ranges; sum rounded perf instruction percentages. Sampling includes worker idle spins.",
+  "resolved_sample_percent_approx": 88.84,
+  "top_functions": [
+    {
+      "function": "strata::kernels::cpu::ExpertPool::worker(int)",
+      "percent_all_sampled_cycles_approx": 55.53
+    },
+    {
+      "function": "strata::quant::avx512::dot_q4_K_q8_K_zmm(int, float*, void const*, void const*)",
+      "percent_all_sampled_cycles_approx": 12.07
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 8, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 9.66
+    },
+    {
+      "function": "void strata::kernels::cpu::native_down_rows_impl<(strata::kernels::cpu::NativeArithmetic)0>(strata::kernels::cpu::NativeFmt const&, unsigned char const*, void const* const*, int, float* const*, int, int)",
+      "percent_all_sampled_cycles_approx": 3.6
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 1, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 1.24
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 4, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.84
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 3, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.79
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 6, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.79
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 2, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.79
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 7, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.76
+    },
+    {
+      "function": "void strata::kernels::cpu::(anonymous namespace)::row_dot<23, 5, true, strata::kernels::cpu::(anonymous namespace)::Fmt<23> >(unsigned char const*, int, block_q8_K const* const*, float*)",
+      "percent_all_sampled_cycles_approx": 0.7
+    },
+    {
+      "function": "strata::kernels::cpu::(anonymous namespace)::Fmt<23>::decode(unsigned char const*, int, long long __vector(8)&, unsigned long long&, long long __vector(8)&)",
+      "percent_all_sampled_cycles_approx": 0.7
+    },
+    {
+      "function": "strata::kernels::cpu::q8k_quant_avx2(float const*, void*, long)",
+      "percent_all_sampled_cycles_approx": 0.29
+    },
+    {
+      "function": "strata::kernels::cpu::iq512_reference_gu_rows(int, unsigned char const*, unsigned long, unsigned long, int, void const* const*, int, float* const*, int, int)",
+      "percent_all_sampled_cycles_approx": 0.26
+    },
+    {
+      "function": "strata::core::Verifier::run(int, int const*, long, void (*)(void*, float const*, int const*, long, long, float*, long), void*, int*, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)",
+      "percent_all_sampled_cycles_approx": 0.25
+    },
+    {
+      "function": "strata::kernels::cpu::ExpertPool::dep_task(int)",
+      "percent_all_sampled_cycles_approx": 0.22
+    },
+    {
+      "function": "strata::kernels::cpu::ExpertPool::wait_done(int)",
+      "percent_all_sampled_cycles_approx": 0.2
+    },
+    {
+      "function": "_init",
+      "percent_all_sampled_cycles_approx": 0.05
+    },
+    {
+      "function": "strata::core::SessionHasher::update(void const*, unsigned long)",
+      "percent_all_sampled_cycles_approx": 0.03
+    },
+    {
+      "function": "strata::kernels::cpu::ExpertPool::drain(int, strata::kernels::cpu::ExpertScratch&, unsigned int)",
+      "percent_all_sampled_cycles_approx": 0.02
+    },
+    {
+      "function": "void strata::kernels::cpu::native_gu_rows_impl<(strata::kernels::cpu::NativeArithmetic)0>(strata::kernels::cpu::NativeFmt const&, unsigned char const*, void const* const*, int, float* const*, int, int)",
+      "percent_all_sampled_cycles_approx": 0.02
+    },
+    {
+      "function": "strata::kernels::cpu::bf16_rows_dot_multi(unsigned short const*, int, int, float const*, int, float*)",
+      "percent_all_sampled_cycles_approx": 0.02
+    },
+    {
+      "function": "strata::kernels::cpu::native_quant_act(strata::kernels::cpu::NativeFmt const&, float const*, void*)",
+      "percent_all_sampled_cycles_approx": 0.01
+    },
+    {
+      "function": "main",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "strata::ngram::PleReader::Impl::finish(strata::platform::Completion const&)",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "std::thread::_State_impl<std::thread::_Invoker<std::tuple<strata::platform::DirectFile::open(std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> > const&, std::__cxx11::basic_string<char, std::char_traits<char>, std::allocator<char> >&)::{lambda()#1}> > >::_M_run()",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "strata::core::RouterLookahead::run()",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "strata::platform::DirectFile::wait(strata::platform::Completion*, int, int)",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "strata::core::BackgroundWriter<strata::core::SavedConversation>::run()",
+      "percent_all_sampled_cycles_approx": 0.0
+    },
+    {
+      "function": "main::{lambda()#252}::operator()() const",
+      "percent_all_sampled_cycles_approx": 0.0
+    }
+  ]
+}

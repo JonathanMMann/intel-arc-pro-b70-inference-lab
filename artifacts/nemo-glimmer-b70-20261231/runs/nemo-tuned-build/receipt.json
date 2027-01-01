@@ -1,0 +1,41 @@
+{
+  "source_tree": "e50c9389c369bdc39859f2e954aab4730b45fef7",
+  "image": "b70-nemo-glimmer/nemo-tuned-build:pinned",
+  "image_id": "sha256:6e06036788d81f434a57e9f55f96322185697feea60a05d72bab8b9c0112f421",
+  "compiler_targets": [
+    "bmg_g21",
+    "bmg_g31"
+  ],
+  "spill_and_fp64_gate": "build_all.sh passed all selected dispatched modules; compiler logs retained",
+  "files": {
+    "build/xe-serve": "ec4ccd2b997b48585133183d0113ce98992194a2567047772ae7966c789b8d01",
+    "kernels/nemochonk_ops_bmg_g21.bin": "12eb416abd2c3e32e4420e4afbbb669169afdf665782578f030d2f37e4d8d2d1",
+    "kernels/nemochonk_ops_bmg_g31.bin": "505dfe48e7f2e0280db41fa13706eb93444acfef84ac13eb31d678626427e309",
+    "kernels/nemochonk_ops.spv": "2ed3a189d6d9c2e68bd04bab76bab442ae713faf93776cc1d71694bc7e56d3ca",
+    "kernels/nemochonk_ops_decode128_bmg_g21.bin": "f27a23a9a507149bd13685d9c9dd1c303cea0bc44a16876295493dfb835da9e6",
+    "kernels/nemochonk_ops_decode128_bmg_g31.bin": "1bde57f67dc3bff4a4175f0bc6425846cc2a438f5face4c59440ae59e6883f3a",
+    "kernels/nemochonk_ops_decode128.spv": "538249c869b6b6ebd893c31c6560013d2137177b4e3ef5615bd1c03c5abb812f",
+    "kernels/nemochonk_exl3_ops_bmg_g21.bin": "e0b22c0479b1b3f2a27e54c84e5cf0885f6dffeae309b1fda69d21d76a6d0c27",
+    "kernels/nemochonk_exl3_ops_bmg_g31.bin": "ae3bcb69472acb23ad1e2aa12565f2ae4cf45502d8ce0cd8ac294a2272ea30bd",
+    "kernels/nemochonk_exl3_ops.spv": "e90ce3f3c6501fc79054bde14733629a436949b2edb6a3ce0c84950e9b4c95d9",
+    "kernels/nemochonk_vision_bmg_g21.bin": "5311edd0566390e94823ec0da7b9168e90be8452e0f7bd8ce0f09ba492cb4d1c",
+    "kernels/nemochonk_vision_bmg_g31.bin": "4449d1caa9b91cac4f4b4f38a489cd0e240de319d71fa3231fef6a1b41dbd867",
+    "kernels/nemochonk_vision.spv": "ff35add5cc61522201858a764a2d19670baf2f2f89160d94ed22f1ad49f1eb3a",
+    "kernels/qwen4_exl3_bmg_g21.bin": "11117a15b21ba0e4de847ba480f15d9edcf1477258875686f35d280a0390cdda",
+    "kernels/qwen4_exl3_bmg_g31.bin": "ab30ec9fdf0c7b76357406778cdd32b311eca414ab3ccbdd3f3e6f6781d81bab",
+    "kernels/qwen4_exl3.spv": "6e94c82ed0b616dd3120abac4f488d37489a8f68c6b9fecc404a502374104519",
+    "kernels/qwen4_exl3_decode128_bmg_g21.bin": "5a336ae4102bda5f62d89b181c4e9e60d10939d8c7bfe62503681770207485a8",
+    "kernels/qwen4_exl3_decode128_bmg_g31.bin": "890dcdd9a786b8b0e5a5ccd896c869ca93a2d8aa0421132992b233bda07d746a",
+    "kernels/qwen4_exl3_decode128.spv": "edf59a61d3987d969b75f898f545ad5566e2f2e5ed2601e57a9c9841f10a38b9",
+    "kernels/exl3_dense_prefill_l2_bmg_g21.bin": "7a1ce64d2279a08757109e99c7f9a7d64cacb05eae7a38dc5c00f96b3af385c4",
+    "kernels/exl3_dense_prefill_l2_bmg_g31.bin": "0e3536509f784693a0ce2e45a44f7d245d438b0507d8913d1cdd639e8e5bbfd2",
+    "kernels/exl3_dense_prefill_l2.spv": "7f0cfa4ee83c54bb1892811c80525094bbb46c3d78a817b3402cf3b9461f0b78",
+    "kernels/xe2_ops_bmg_g21.bin": "5236524b1eb0882b16b42c2505d2b4810cf813e9e6aaef9141ceff366a18f47a",
+    "kernels/xe2_ops_bmg_g31.bin": "f553f765a1b17ba8079ed6857c6fa3c720d4208f196026c5d5df4fbce3c018dc",
+    "kernels/xe2_ops.spv": "181578bee4dc7a7a36ca305fd26658eb51263773f65958743cfde0e46638f66a",
+    "kernels/xe2_ops_decode128_bmg_g21.bin": "9c586826c7db8e473a28fbce1a9e34eca345b3584aea5599c6ed3c324a06addd",
+    "kernels/xe2_ops_decode128_bmg_g31.bin": "47358e126dfbb0ab0ce476b3f2b338ecf1650427e3c7e6a6c1b882b24988bab5",
+    "kernels/xe2_ops_decode128.spv": "46f32a591b3b6656efdc7ff24cea7f50b0a14456b53055477e9fdf7cc0db8053"
+  },
+  "note": "Compile evidence on both SKUs; real-model runtime validation on the B70 is a separate gate. No B60 hardware performance claim."
+}

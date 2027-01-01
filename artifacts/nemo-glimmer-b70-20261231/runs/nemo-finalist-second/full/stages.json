@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "stop-before-cold",
+    "returncode": 0,
+    "elapsed_s": 0.6145831809990341
+  },
+  {
+    "stage": "start-cold",
+    "returncode": 0,
+    "elapsed_s": 20.62149851900176
+  },
+  {
+    "stage": "mixed-holdout",
+    "returncode": 0,
+    "elapsed_s": 78.41893578400777
+  },
+  {
+    "stage": "preflight",
+    "returncode": 0,
+    "elapsed_s": 2.216920423001284
+  },
+  {
+    "stage": "speed",
+    "returncode": 1,
+    "elapsed_s": 287.411814881998
+  }
+]

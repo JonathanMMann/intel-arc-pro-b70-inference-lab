@@ -1,0 +1,24 @@
+{
+  "decision": "Reject external affinity watcher: no reliable latency improvement. All moved surviving thread masks restored after each request; native binary unchanged.",
+  "new_prompt_helper_threads_confirmed_host_mask": true,
+  "samples": [
+    {
+      "apply": false,
+      "median_seconds": 1.5652172130066901,
+      "range_seconds": [
+        1.5328000229783356,
+        1.710230530006811
+      ],
+      "samples": 3
+    },
+    {
+      "apply": true,
+      "median_seconds": 1.5909096614923328,
+      "range_seconds": [
+        1.513399105053395,
+        2.033224639017135
+      ],
+      "samples": 4
+    }
+  ]
+}

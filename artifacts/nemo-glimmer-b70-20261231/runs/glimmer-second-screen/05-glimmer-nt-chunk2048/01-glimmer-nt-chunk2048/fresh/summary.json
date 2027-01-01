@@ -1,0 +1,12 @@
+{
+  "measured": 9,
+  "median_decode_tps": 147.94448220668812,
+  "min_decode_tps": 135.2772666143953,
+  "max_decode_tps": 177.8050960253814,
+  "pooled_decode_tps": 150.5446625935746,
+  "all_cached_tokens_zero": true,
+  "all_fixed_output_length": true,
+  "domains": {
+    "code": 147.94448220668812
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "status": "rejected_not_promoted",
+  "reason": "Serial target output differs from the accepted release;kernel-level equality was insufficient.",
+  "canonical_long": {
+    "all_passed": false,
+    "total": {
+      "passed": 2,
+      "failed": 14,
+      "total": 16
+    },
+    "greedy": {
+      "passed": 2,
+      "failed": 6,
+      "total": 8
+    },
+    "sampled": {
+      "passed": 0,
+      "failed": 8,
+      "total": 8
+    },
+    "thinking_off": {
+      "passed": 0,
+      "failed": 8,
+      "total": 8
+    },
+    "thinking_on": {
+      "passed": 2,
+      "failed": 6,
+      "total": 8
+    },
+    "per_axis": {
+      "base_vs_candidate": {
+        "passed": 2,
+        "failed": 14,
+        "total": 16
+      }
+    },
+    "per_depth": {
+      "8192": {
+        "passed": 1,
+        "failed": 3,
+        "total": 4
+      },
+      "32768": {
+        "passed": 0,
+        "failed": 4,
+        "total": 4
+      },
+      "65536": {
+        "passed": 1,
+        "failed": 3,
+        "total": 4
+      },
+      "131072": {
+        "passed": 0,
+        "failed": 4,
+        "total": 4
+      }
+    }
+  },
+  "all_prompt_counts_equal": true,
+  "all_http_200": true,
+  "all_new_path_rollbacks_probe": {
+    "all_passed": false,
+    "total": {
+      "passed": 1,
+      "failed": 3,
+      "total": 4
+    },
+    "greedy": {
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    "sampled": {
+      "passed": 0,
+      "failed": 2,
+      "total": 2
+    },
+    "thinking_off": {
+      "passed": 0,
+      "failed": 2,
+      "total": 2
+    },
+    "thinking_on": {
+      "passed": 1,
+      "failed": 1,
+      "total": 2
+    },
+    "per_axis": {
+      "base_vs_candidate": {
+        "passed": 1,
+        "failed": 3,
+        "total": 4
+      }
+    },
+    "per_depth": {
+      "8192": {
+        "passed": 1,
+        "failed": 3,
+        "total": 4
+      }
+    }
+  },
+  "next": "Port reviewedPR544 and0072/0073 onto acceptedf9 source;repeat all gates before timing."
+}

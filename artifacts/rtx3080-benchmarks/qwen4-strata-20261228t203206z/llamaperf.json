@@ -1,0 +1,172 @@
+{
+  "format": "llamaperf-bench/1",
+  "version": "1.1.0",
+  "endpoint": "http://127.0.0.1:8091/v1",
+  "model": "qwen4-35b-a3b-ud-iq4_xs",
+  "server": {
+    "engine": "llama.cpp",
+    "build": "Strata 0.1.93",
+    "contextTokens": 65536
+  },
+  "workload": "standard-1",
+  "promptWords": 450,
+  "maxTokens": 256,
+  "warmup": 1,
+  "runs": 5,
+  "results": [
+    {
+      "index": 1,
+      "promptTokens": 583,
+      "genTokens": 256,
+      "ttftMs": 974.1289660000002,
+      "promptTps": 598.4833839752589,
+      "genTps": 91.63193680909853
+    },
+    {
+      "index": 2,
+      "promptTokens": 583,
+      "genTokens": 256,
+      "ttftMs": 1021.5971080000008,
+      "promptTps": 570.6750689039729,
+      "genTps": 102.92244504856232
+    },
+    {
+      "index": 3,
+      "promptTokens": 583,
+      "genTokens": 256,
+      "ttftMs": 1025.2852140000014,
+      "promptTps": 568.62226436048,
+      "genTps": 93.16275811028471
+    },
+    {
+      "index": 4,
+      "promptTokens": 583,
+      "genTokens": 256,
+      "ttftMs": 985.7433710000005,
+      "promptTps": 591.4318240949142,
+      "genTps": 97.52796054343354
+    },
+    {
+      "index": 5,
+      "promptTokens": 583,
+      "genTokens": 256,
+      "ttftMs": 1000.6263339999969,
+      "promptTps": 582.6350758424092,
+      "genTps": 93.66432396875545
+    }
+  ],
+  "failures": [],
+  "median": {
+    "ttftMs": 1000.6263339999969,
+    "promptTps": 582.6350758424092,
+    "genTps": 93.66432396875545
+  },
+  "depthRuns": 3,
+  "depths": [
+    {
+      "targetTokens": 4000,
+      "runs": [
+        {
+          "index": 1,
+          "promptTokens": 4003,
+          "genTokens": 256,
+          "ttftMs": 6716.9815180000005,
+          "promptTps": 595.9522129505433,
+          "genTps": 95.02868339444322
+        },
+        {
+          "index": 2,
+          "promptTokens": 4004,
+          "genTokens": 256,
+          "ttftMs": 6712.957485999996,
+          "promptTps": 596.4584176721543,
+          "genTps": 99.67846085630178
+        },
+        {
+          "index": 3,
+          "promptTokens": 4003,
+          "genTokens": 256,
+          "ttftMs": 6477.755548000001,
+          "promptTps": 617.9609542746517,
+          "genTps": 106.25773547459453
+        }
+      ],
+      "failures": [],
+      "median": {
+        "ttftMs": 6712.957485999996,
+        "promptTps": 596.4584176721543,
+        "genTps": 99.67846085630178
+      }
+    },
+    {
+      "targetTokens": 16000,
+      "runs": [
+        {
+          "index": 1,
+          "promptTokens": 15989,
+          "genTokens": 256,
+          "ttftMs": 26449.164698,
+          "promptTps": 604.5181457548653,
+          "genTps": 91.32122718861784
+        },
+        {
+          "index": 2,
+          "promptTokens": 15989,
+          "genTokens": 256,
+          "ttftMs": 25482.093532999992,
+          "promptTps": 627.4602194397339,
+          "genTps": 91.58726722836518
+        },
+        {
+          "index": 3,
+          "promptTokens": 15988,
+          "genTokens": 256,
+          "ttftMs": 24865.191524999987,
+          "promptTps": 642.9872049819254,
+          "genTps": 93.84059888920024
+        }
+      ],
+      "failures": [],
+      "median": {
+        "ttftMs": 25482.093532999992,
+        "promptTps": 627.4602194397339,
+        "genTps": 91.58726722836518
+      }
+    },
+    {
+      "targetTokens": 32000,
+      "runs": [
+        {
+          "index": 1,
+          "promptTokens": 31968,
+          "genTokens": 256,
+          "ttftMs": 47221.87510099998,
+          "promptTps": 676.9743880696309,
+          "genTps": 89.31149850907923
+        },
+        {
+          "index": 2,
+          "promptTokens": 31968,
+          "genTokens": 256,
+          "ttftMs": 47563.56632499999,
+          "promptTps": 672.1110814433869,
+          "genTps": 89.68431197099025
+        },
+        {
+          "index": 3,
+          "promptTokens": 31968,
+          "genTokens": 256,
+          "ttftMs": 57568.38174199997,
+          "promptTps": 555.304822415691,
+          "genTps": 90.10383359074174
+        }
+      ],
+      "failures": [],
+      "median": {
+        "ttftMs": 47563.56632499999,
+        "promptTps": 672.1110814433869,
+        "genTps": 89.68431197099025
+      }
+    }
+  ]
+}

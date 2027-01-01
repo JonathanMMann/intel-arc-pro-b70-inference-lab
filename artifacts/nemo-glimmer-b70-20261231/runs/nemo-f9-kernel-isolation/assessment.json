@@ -1,0 +1,6 @@
+{
+  "same_image_control_passed": true,
+  "reference_kernel_canary_passed": true,
+  "reference_pack_full_validation_passed": true,
+  "note": "An unchanged-kernel-pack candidate is separate from the rejected rebuilt-kernel candidate. No source or speed acceptance is inferred from a short canary."
+}

@@ -20,6 +20,15 @@ The Xenithium token-count patch retains its upstream license and notices in
 The public-code document benchmark's request artifacts contain excerpts of that
 pinned engine's source, under the same Apache-2.0 license and upstream notices.
 
+The Nemo/Glimmer workflow downloads xe-serve, B-Line, and the public Glimmer
+B70 recipe separately. The HTTP and native-counting patches are adapted
+Apache-2.0 source; their license and attribution are in
+[`configs/nemo-glimmer-b70/patches/`](configs/nemo-glimmer-b70/patches/NATIVE-TOKENIZE-NOTICE.md).
+The Glimmer recipe is MIT licensed, and its engine patches retain Apache-2.0
+terms. The QAT pack manifest contains file names, sizes and hashes only.
+Model checkpoints, tokenizers and derived weight packs are downloaded into
+the private runtime workspace under their publishers' terms.
+
 The AutoRound configuration includes a native-tokenization compatibility patch
 against the pinned upstream Xenithium revision. Its source identity and patch
 hash are recorded in [the configuration](configs/qwen4-autoround-xenithium-b70/README.md).

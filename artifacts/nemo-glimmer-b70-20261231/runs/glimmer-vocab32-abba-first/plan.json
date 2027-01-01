@@ -1,0 +1,19 @@
+{
+  "created_utc": "2026-12-31T06:09:38.474771+00:00",
+  "arguments": {
+    "profiles": "glimmer-nt-baseline.json,glimmer-nt-vocab32k.json,glimmer-nt-vocab32k.json,glimmer-nt-baseline.json",
+    "out": "b70-nemo-glimmer/runs/glimmer-vocab32-abba-first",
+    "workload": "b70-nemo-glimmer/runs/glimmer-fixed-depth-v1.json",
+    "depth_repeats": 1,
+    "fresh_repeats": 3,
+    "suite": "code",
+    "tokens": 1024,
+    "effort": "low",
+    "temperature": 0.7,
+    "ignore_eos": false,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0
+  },
+  "method": "Exploratory serial screen, all raw evidence retained. Selected gains require a subsequent interleaved AB/BA confirmation."
+}

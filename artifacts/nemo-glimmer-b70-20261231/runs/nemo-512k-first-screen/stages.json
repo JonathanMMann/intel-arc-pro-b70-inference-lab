@@ -1,0 +1,70 @@
+[
+  {
+    "profile": "nemo-eos1-mtp2-512k",
+    "profile_sha256": "9a3e066618d804370ee4e077943168340f515c89ccedc4e3b51a4824b181a330",
+    "stage": "launch",
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/manage.py",
+      "start",
+      "--profile",
+      "<WORKSPACE>/profiles/nemo-eos1-mtp2-512k.json"
+    ],
+    "returncode": 0,
+    "elapsed_s": 25.130518000994925
+  },
+  {
+    "profile": "nemo-eos1-mtp2-512k",
+    "profile_sha256": "9a3e066618d804370ee4e077943168340f515c89ccedc4e3b51a4824b181a330",
+    "stage": "fresh",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/bench.py",
+      "--url",
+      "http://127.0.0.1:8001",
+      "--model",
+      "nemochonk-exl3",
+      "--out",
+      "b70-nemo-glimmer/runs/nemo-512k-first-screen/01-nemo-eos1-mtp2-512k/fresh",
+      "--suite",
+      "mixed",
+      "--tokens",
+      "512",
+      "--repeats",
+      "3",
+      "--top-p",
+      "1",
+      "--top-k",
+      "0",
+      "--min-p",
+      "0.005",
+      "--require-length"
+    ],
+    "returncode": 0,
+    "elapsed_s": 89.07985907599505
+  },
+  {
+    "profile": "nemo-eos1-mtp2-512k",
+    "profile_sha256": "9a3e066618d804370ee4e077943168340f515c89ccedc4e3b51a4824b181a330",
+    "stage": "depth",
+    "command": [
+      "/usr/bin/python3",
+      "-u",
+      "<WORKSPACE>/depth_screen.py",
+      "run",
+      "--url",
+      "http://127.0.0.1:8001",
+      "--model",
+      "nemochonk-exl3",
+      "--workload",
+      "b70-nemo-glimmer/runs/nemo-fixed-depth-v1.json",
+      "--out",
+      "b70-nemo-glimmer/runs/nemo-512k-first-screen/01-nemo-eos1-mtp2-512k/depth",
+      "--repeats",
+      "1"
+    ],
+    "returncode": 0,
+    "elapsed_s": 50.085164570002235
+  }
+]

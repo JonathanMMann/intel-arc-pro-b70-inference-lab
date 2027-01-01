@@ -1,0 +1,22 @@
+[
+  {
+    "stage": "stop-glimmer",
+    "returncode": 0,
+    "elapsed_s": 0.1136821210020571
+  },
+  {
+    "stage": "same-image-aa",
+    "returncode": 0,
+    "elapsed_s": 75.34094994800398
+  },
+  {
+    "stage": "new-binary-reference-kernels",
+    "returncode": 0,
+    "elapsed_s": 64.67319321700052
+  },
+  {
+    "stage": "reference-pack-full-validation",
+    "returncode": 0,
+    "elapsed_s": 1570.1724948660049
+  }
+]

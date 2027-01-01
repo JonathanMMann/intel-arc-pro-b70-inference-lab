@@ -1,0 +1,902 @@
+[
+  {
+    "artifact": "repo-suite/http-audit/068e66e42ffc45989479ac44f91ef020.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.901416862005135,
+    "ttft_s": 1.1607733980054036,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.23595629601957,
+    "effective_prefill_tps": 572.0324062741047,
+    "e2e_output_tps": 48.91089474294819,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/06f6141d8fa0436f9699a12cbfe02c02.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.95085129099607,
+    "ttft_s": 0.2107107720003114,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.31549204491867,
+    "effective_prefill_tps": 3151.2389883846026,
+    "e2e_output_tps": 97.80709231890224,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/08efd013a134423a92b47f87dec9673c.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.2117560069964384,
+    "ttft_s": 2.535711534997972,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.88524908586237,
+    "effective_prefill_tps": 201.9157119937972,
+    "e2e_output_tps": 39.85358779470384,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/098b55659e1041edbe5ec3362caa7cef.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "total_tokens": 8320,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 4.380483594999532,
+    "ttft_s": 2.155163700997946,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 57.07306563031487,
+    "effective_prefill_tps": 3801.103366861044,
+    "e2e_output_tps": 29.22051806017862,
+    "content_events": 63,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/0d4ebebd6f7e48e083a59e094e47c84d.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8034368570006336,
+    "ttft_s": 0.1271375110009103,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.81854691017057,
+    "effective_prefill_tps": 4027.13562637178,
+    "e2e_output_tps": 159.3155689643686,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/1a9da2e82b8842ca9d96f98af92c3a49.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.802830177002761,
+    "ttft_s": 3.0620280780058238,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.20259805817221,
+    "effective_prefill_tps": 216.84974242053215,
+    "e2e_output_tps": 24.455470181763122,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/24e994c2847845b48f94454c7ff4b596.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "total_tokens": 8320,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 4.379058412996528,
+    "ttft_s": 2.1533931130034034,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 57.0644925357779,
+    "effective_prefill_tps": 3804.2287543932775,
+    "e2e_output_tps": 29.23002799417133,
+    "content_events": 63,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/2799c2c17fc84d5984f6b7a4ad61333e.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.9513584130036179,
+    "ttft_s": 0.2109053340027458,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.26371939786576,
+    "effective_prefill_tps": 3148.3319430477527,
+    "e2e_output_tps": 97.75495620665346,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/28fcc793aada4ef9a405e774ec549c4a.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.4099861860013334,
+    "ttft_s": 1.7342870690044947,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.9860626661129,
+    "effective_prefill_tps": 295.22217466217705,
+    "e2e_output_tps": 53.11233763226607,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/2dffb2d522bb48528eee86a5fc5573a8.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8344,
+      "total_tokens": 8461,
+      "completion_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.2030687249935,
+    "ttft_s": 2.3365632549976,
+    "completion_tokens": 117,
+    "prompt_tokens": 8344,
+    "decode_tps": 133.886419054245,
+    "effective_prefill_tps": 3571.0567570354824,
+    "e2e_output_tps": 36.52747101148678,
+    "content_events": 26,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/30ef33fc458f483e86f2217a55ff38df.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.8016217020049226,
+    "ttft_s": 3.0612424110004213,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.27286276390184,
+    "effective_prefill_tps": 216.9053968460483,
+    "e2e_output_tps": 24.463244186277947,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/34383e2b3e084329b0f72e297b137d50.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.6067857509988244,
+    "ttft_s": 0.9303282289984054,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.7738014626479,
+    "effective_prefill_tps": 550.3433992873902,
+    "e2e_output_tps": 79.66214532362606,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/36774964ae974ec4bf8b459c6c160bf9.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.851845311000943,
+    "ttft_s": 2.1114465729988297,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.27456294110176,
+    "effective_prefill_tps": 314.4763445550692,
+    "e2e_output_tps": 32.61046440396123,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/3be7ba99c75947529a2dcaedb230a7d7.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.2127700459968764,
+    "ttft_s": 2.536829579003097,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.9085080112758,
+    "effective_prefill_tps": 201.8267227084295,
+    "e2e_output_tps": 39.84100890117812,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/44e5b4db888d4f80a2db6b51bfe5f530.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8192,
+      "total_tokens": 8320,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 4.380800218001241,
+    "ttft_s": 2.1542991300011636,
+    "completion_tokens": 128,
+    "prompt_tokens": 8192,
+    "decode_tps": 57.04200085403427,
+    "effective_prefill_tps": 3802.628839197264,
+    "e2e_output_tps": 29.218406142793828,
+    "content_events": 63,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/4d1985af167c46df978954933c636de3.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8344,
+      "total_tokens": 8461,
+      "completion_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.2055747949998477,
+    "ttft_s": 2.332811918997322,
+    "completion_tokens": 117,
+    "prompt_tokens": 8344,
+    "decode_tps": 132.9264530993085,
+    "effective_prefill_tps": 3576.799283324297,
+    "e2e_output_tps": 36.49891438580692,
+    "content_events": 26,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/54483142767f41eab0ad712507c7fa5b.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.4098199470026884,
+    "ttft_s": 1.7338922630005982,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.92535609585053,
+    "effective_prefill_tps": 295.28939653606574,
+    "e2e_output_tps": 53.11600153331173,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/5b4d0d43cde847b99c130a814d039ec4.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 8344,
+      "total_tokens": 8461,
+      "completion_tokens": 117,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.2068579769984353,
+    "ttft_s": 2.3338202079976327,
+    "completion_tokens": 117,
+    "prompt_tokens": 8344,
+    "decode_tps": 132.88202717354983,
+    "effective_prefill_tps": 3575.253985464018,
+    "e2e_output_tps": 36.4843098257535,
+    "content_events": 26,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/62e702555f8340138b5cb41e54e3ea99.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8022205039960681,
+    "ttft_s": 0.12681514999712817,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 188.05457107927893,
+    "effective_prefill_tps": 4037.3725064520654,
+    "e2e_output_tps": 159.5571284483491,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/6631d21881274623ae85ddbbabdabdd1.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8009634100017138,
+    "ttft_s": 0.1262195290037198,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 188.25132995732184,
+    "effective_prefill_tps": 4056.42458058064,
+    "e2e_output_tps": 159.8075497602645,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/76388c1451bd4232abc9731682b60804.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.606537355997716,
+    "ttft_s": 0.9304539229997317,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.87400240426874,
+    "effective_prefill_tps": 550.2690540003748,
+    "e2e_output_tps": 79.67446229752156,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/8161399376d04c0696897f9bc8a3b88d.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8031277499976568,
+    "ttft_s": 0.127260198998556,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.94196495330263,
+    "effective_prefill_tps": 4023.2531775768284,
+    "e2e_output_tps": 159.37688618077692,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/8984244469ef48ed998e71e95d0a8f0e.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.21276071700413,
+    "ttft_s": 2.5371408479986712,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.99664290619484,
+    "effective_prefill_tps": 201.80196160724466,
+    "e2e_output_tps": 39.84112458874896,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/8a8df2738949423b9201a5c907b1d149.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8017181269970024,
+    "ttft_s": 0.1265021169965621,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 188.11582734037412,
+    "effective_prefill_tps": 4047.3630968082093,
+    "e2e_output_tps": 159.65711100913973,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/9bd72181b3c54127ba406d718cf8de93.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 3.801521909997973,
+    "ttft_s": 3.0612164759950247,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.28784752088082,
+    "effective_prefill_tps": 216.90723449545396,
+    "e2e_output_tps": 24.463886359673666,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/afb94aacd81141cd84b373f6672be133.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.9009008709981572,
+    "ttft_s": 1.1601851919986075,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.22424390134019,
+    "effective_prefill_tps": 572.3224228160956,
+    "e2e_output_tps": 48.924171385731434,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/b901ace2b62842839489fadb397939f7.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.6056173329998273,
+    "ttft_s": 0.9296972029987955,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.9284789677613,
+    "effective_prefill_tps": 550.7169413315567,
+    "e2e_output_tps": 79.72011597611083,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/beaaf290a4b64e3db714b1a95ff3eeb7.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.956437847999041,
+    "ttft_s": 0.21778954099863768,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.5773316265786,
+    "effective_prefill_tps": 3048.8149107406102,
+    "e2e_output_tps": 97.23580073139604,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/c1085991ae994653b113846872509c5b.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 1.9007022489968222,
+    "ttft_s": 1.1608353139963583,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.3657139056392,
+    "effective_prefill_tps": 572.0018955264856,
+    "e2e_output_tps": 48.929283926025114,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/d13059049c6a4b6fac4e540e89bf1f8f.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.9504084159998456,
+    "ttft_s": 0.21049748400400858,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.35066902223258,
+    "effective_prefill_tps": 3154.432002557119,
+    "e2e_output_tps": 97.85266884675305,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/d403373de3924c08be7d204866e46c5c.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.8509727049968205,
+    "ttft_s": 2.1106540269975085,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.289476074352,
+    "effective_prefill_tps": 314.5944297391871,
+    "e2e_output_tps": 32.62044558932518,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/e2ec0067dfcd4cf9983eac612a6e474f.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.8027048730000388,
+    "ttft_s": 0.1277198860043427,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 188.18070285356131,
+    "effective_prefill_tps": 4008.772760591026,
+    "e2e_output_tps": 159.4608483210165,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  },
+  {
+    "artifact": "repo-suite/http-audit/e84ed45fca084a8a819316de29972d64.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.9499130080002942,
+    "ttft_s": 0.20965322999836644,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.30391664449903,
+    "effective_prefill_tps": 3167.1346060596047,
+    "e2e_output_tps": 97.90370193558945,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/ebf9f3d6686f4e4f80f5581b50111230.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.851051069003006,
+    "ttft_s": 2.1104814930004068,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.2449324841381,
+    "effective_prefill_tps": 314.6201481520748,
+    "e2e_output_tps": 32.61954898356889,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/f2ec76cee2d24ef481fd5fe5904058cf.json",
+    "endpoint": "chat",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 664,
+      "total_tokens": 757,
+      "completion_tokens": 93,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 0.9516013150059734,
+    "ttft_s": 0.21144207500037737,
+    "completion_tokens": 93,
+    "prompt_tokens": 664,
+    "decode_tps": 124.31521504305903,
+    "effective_prefill_tps": 3140.339972537703,
+    "e2e_output_tps": 97.73000366168705,
+    "content_events": 23,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": true
+  },
+  {
+    "artifact": "repo-suite/http-audit/f30696190aa84cd286b5b1882829e736.json",
+    "endpoint": "completions",
+    "requested_output": 128,
+    "valid": true,
+    "usage": {
+      "prompt_tokens": 512,
+      "total_tokens": 640,
+      "completion_tokens": 128,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      }
+    },
+    "elapsed_s": 2.4078638310020324,
+    "ttft_s": 1.7321027770012734,
+    "completion_tokens": 128,
+    "prompt_tokens": 512,
+    "decode_tps": 187.9611540884139,
+    "effective_prefill_tps": 295.5944686414088,
+    "e2e_output_tps": 53.15915225435851,
+    "content_events": 20,
+    "server_timings": null,
+    "cached_tokens": 0,
+    "short_output": false
+  }
+]

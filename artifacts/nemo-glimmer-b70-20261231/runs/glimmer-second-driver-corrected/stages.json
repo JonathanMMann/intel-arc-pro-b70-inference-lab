@@ -1,0 +1,16 @@
+[
+  {
+    "profile": "glimmer-nt-known-daily-neo2644-tbb",
+    "profile_sha256": "b5bfc3d8ee1fce43b2cbb5aed0332d57f5063ec1f8d8ba75947449e303fb6a4c",
+    "stage": "launch",
+    "command": [
+      "/usr/bin/python3",
+      "<WORKSPACE>/manage.py",
+      "start",
+      "--profile",
+      "<WORKSPACE>/profiles/glimmer-nt-neo2644-tbb.json"
+    ],
+    "returncode": 1,
+    "elapsed_s": 2.8189852430004976
+  }
+]

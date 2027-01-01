@@ -1,0 +1,26 @@
+{
+  "created_utc": "2026-12-31T09:59:00.875328+00:00",
+  "arguments": {
+    "profiles": "nemo-f9-ref-mtp1.json",
+    "out": "<WORKSPACE>/runs/nemo-f9-ref-proposal-screen/09-nemo-f9-ref-mtp1",
+    "workload": "<WORKSPACE>/runs/nemo-fixed-depth-v1.json",
+    "depth_repeats": 1,
+    "fresh_repeats": 3,
+    "suite": "mixed",
+    "tokens": 512,
+    "effort": "high",
+    "temperature": 1.0,
+    "ignore_eos": false,
+    "reset_nemo_experts": true,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.005
+  },
+  "method": "Exploratory serial screen, all raw evidence retained. Selected gains require a subsequent interleaved AB/BA confirmation.",
+  "helper_sha256": {
+    "bench.py": "295263686c0ba3baa5b7845bbffd1595c44a71aaee85947d02c30fa2382b722e",
+    "depth_screen.py": "8772bea8405ce9705fc8bb1d1a1db2e5c26d3227d94a07ac121a5e61c5ed2a55",
+    "sweep.py": "aa6e8041239b384185d3b3dfb85702d8c6eb1799717967ff6609a14cfe5f68bf",
+    "manage.py": "70d53441d0a54237fbb02f711d52bba10f8fc43ad70d496d396c3255b16bb0b3"
+  }
+}

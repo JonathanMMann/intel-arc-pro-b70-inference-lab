@@ -1,0 +1,20 @@
+{
+  "ok": true,
+  "successful_bytes_by_cuda_direction": [
+    0,
+    36,
+    16,
+    8,
+    0
+  ],
+  "calls_by_direction": [
+    0,
+    2,
+    1,
+    1,
+    0
+  ],
+  "failed_calls": 1,
+  "nested_calls_not_double_counted": true,
+  "CPU_only_no_GPU": true
+}

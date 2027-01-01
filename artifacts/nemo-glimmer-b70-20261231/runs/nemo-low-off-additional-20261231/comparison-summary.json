@@ -1,0 +1,40 @@
+{
+  "scope": "Same cases,seeds,numeric sampling,8192 response cap and optimized model settings; native reasoning differs. Descriptive single-matrix measurements, not proof of universal mode superiority. Grades use the unchanged frozen incident-weighted-v1 policy.",
+  "modes": {
+    "low": {
+      "strict": 48,
+      "score": 97.18583485477063,
+      "mean_trial_seconds": 24.6773
+    },
+    "off": {
+      "strict": 16,
+      "score": 49.025041061541394,
+      "mean_trial_seconds": 13.198080000000001
+    },
+    "high": {
+      "strict": 48,
+      "score": 97.18731537727687,
+      "mean_trial_seconds": 35.437
+    }
+  },
+  "paired_completion_vs_high": {
+    "low": {
+      "both_complete": 46,
+      "high_only_complete": 2,
+      "mode_only_complete": 2,
+      "both_fail": 0,
+      "mean_time_ratio_vs_high": 0.6963710246352682
+    },
+    "off": {
+      "both_complete": 15,
+      "high_only_complete": 33,
+      "mode_only_complete": 1,
+      "both_fail": 1,
+      "mean_time_ratio_vs_high": 0.37243784744758307
+    }
+  },
+  "native_mapping": {
+    "low": "minimal trial key;wire reasoning_effort=low",
+    "off": "native NONE/OFF;enable_thinking=false"
+  }
+}

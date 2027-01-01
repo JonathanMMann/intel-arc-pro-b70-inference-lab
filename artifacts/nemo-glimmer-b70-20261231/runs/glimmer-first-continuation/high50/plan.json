@@ -1,0 +1,98 @@
+{
+  "matrix": "high50",
+  "pilot_only": false,
+  "expected_trials": 50,
+  "workers": 1,
+  "trial_ids": [
+    "docker_nginx_stale_upstream__high__32k__t01",
+    "docker_nginx_stale_upstream__high__100k__t01",
+    "docker_nginx_stale_upstream__high__32k__t02",
+    "docker_nginx_stale_upstream__high__32k__t03",
+    "docker_nginx_stale_upstream__high__32k__t04",
+    "docker_nginx_stale_upstream__high__32k__t05",
+    "docker_nginx_stale_upstream__high__100k__t02",
+    "docker_nginx_stale_upstream__high__100k__t03",
+    "docker_nginx_stale_upstream__high__100k__t04",
+    "docker_nginx_stale_upstream__high__100k__t05",
+    "systemd_postgres_startup__high__32k__t01",
+    "systemd_postgres_startup__high__32k__t02",
+    "systemd_postgres_startup__high__32k__t03",
+    "systemd_postgres_startup__high__32k__t04",
+    "systemd_postgres_startup__high__32k__t05",
+    "systemd_postgres_startup__high__100k__t01",
+    "systemd_postgres_startup__high__100k__t02",
+    "systemd_postgres_startup__high__100k__t03",
+    "systemd_postgres_startup__high__100k__t04",
+    "systemd_postgres_startup__high__100k__t05",
+    "proxmox_vlan_drift__high__32k__t01",
+    "proxmox_vlan_drift__high__32k__t02",
+    "proxmox_vlan_drift__high__32k__t03",
+    "proxmox_vlan_drift__high__32k__t04",
+    "proxmox_vlan_drift__high__32k__t05",
+    "proxmox_vlan_drift__high__100k__t01",
+    "proxmox_vlan_drift__high__100k__t02",
+    "proxmox_vlan_drift__high__100k__t03",
+    "proxmox_vlan_drift__high__100k__t04",
+    "proxmox_vlan_drift__high__100k__t05",
+    "postgres_pool_exhaustion__high__32k__t01",
+    "postgres_pool_exhaustion__high__32k__t02",
+    "postgres_pool_exhaustion__high__32k__t03",
+    "postgres_pool_exhaustion__high__32k__t04",
+    "postgres_pool_exhaustion__high__32k__t05",
+    "postgres_pool_exhaustion__high__100k__t01",
+    "postgres_pool_exhaustion__high__100k__t02",
+    "postgres_pool_exhaustion__high__100k__t03",
+    "postgres_pool_exhaustion__high__100k__t04",
+    "postgres_pool_exhaustion__high__100k__t05",
+    "docker_dns_proxmox__high__32k__t01",
+    "docker_dns_proxmox__high__32k__t02",
+    "docker_dns_proxmox__high__32k__t03",
+    "docker_dns_proxmox__high__32k__t04",
+    "docker_dns_proxmox__high__32k__t05",
+    "docker_dns_proxmox__high__100k__t01",
+    "docker_dns_proxmox__high__100k__t02",
+    "docker_dns_proxmox__high__100k__t03",
+    "docker_dns_proxmox__high__100k__t04",
+    "docker_dns_proxmox__high__100k__t05"
+  ],
+  "contexts": {
+    "32k": 32768,
+    "100k": 102400
+  },
+  "sampling_profile": {
+    "id": "shared-native-high-8192",
+    "reasoning_modes": [
+      "high"
+    ],
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 0.95,
+      "top_k": 20,
+      "min_p": 0.0,
+      "presence_penalty": 0.0,
+      "repetition_penalty": 1.0,
+      "max_tokens": 8192
+    },
+    "response_budget": {
+      "max_tokens": 8192,
+      "reason": "Owner High50 comparison uses an explicit uniform 8192-token cap; historical1024 remains separate."
+    },
+    "evidence": "benchmark-handoff/configs/sampling/qwen4-thinking-recommended.json numeric settings; native controls probed for this model"
+  },
+  "model": "muse-glimmer-1.5-30b",
+  "backend": "B-Line",
+  "simulator_only": true,
+  "scoring_policy_sha256": "e88939cd735643ab4695c030a22244741e1780afffa8a320b78af49537cdc6aa",
+  "model_identity_excluded_fields": [
+    "data[*].created (query clock only)"
+  ],
+  "harness_sha256": {
+    "runner.py": "76f7cbc81bc5c32d8d18e9e13bd85a794b4d07bbcbfe5730ae1f24ca5d862ba7",
+    "client.py": "74746aca4d9593494ee25f4b42779fe7fc29e7577d401b31aa3558e2edbb5b9a",
+    "simulator.py": "6e72c601aaa11a4a9589add4e937858510fe3a7fe5e700e79759c20278dc2be5",
+    "scenarios.py": "4f4719e93bb5c93595766ff67c6d9cf3e5940e54f16096c9d671b6c0f6342d8e",
+    "scoring.py": "90f7ca5d42289959e5c8d85a26b59aa650a3df92987d4d67452a7e0579d99eca",
+    "verify.py": "269b54fa78ca19d24b0ec3903a9d02bc5a52fbe489d433175587ec6519f19516",
+    "sampling.py": "93c1848d22c8d0d2bb52455680cc6d5246e4964240751b9ebd016f800d8cc04e"
+  }
+}

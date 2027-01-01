@@ -1,0 +1,2529 @@
+{
+  "request": {
+    "model": "muse-glimmer-1.5-30b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Write a complete Python module implementing a thread-safe LRU cache with per-item TTL, get, set, delete, clear, and stats. Include type hints and explain the locking invariants. Write fresh code; no existing source is supplied."
+      }
+    ],
+    "max_tokens": 512,
+    "temperature": 1,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0,
+    "presence_penalty": 0,
+    "repetition_penalty": 1,
+    "seed": 12891,
+    "reasoning_effort": "high",
+    "chat_template_kwargs": {
+      "enable_thinking": true,
+      "preserve_thinking": true
+    },
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "request_sha256": "78a04df6e05bf15ecfc9a55653a797b2c361008084f4c6d664f488489d919e5d",
+  "events": [
+    {
+      "seconds": 0.0006265679985517636,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "role": "assistant",
+              "content": ""
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.10248858100385405,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "We need to produce complete"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.13790462800534442,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " Python module implementing thread-safe LRU cache with per-item TTL, get, set, delete, clear,"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.17330199100251775,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " and stats. Include type hints and explain locking invariants. Write fresh code; no"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2082958300015889,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " existing source supplied.\n\nWe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.24301063000166323,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " should respond"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.277716042000975,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " with module. Probably need docstrings"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.31118870500358753,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", explanation"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.34583525800553616,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " of locking invariants.\n\nProbably use"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3795418170047924,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " OrderedDict or"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4129335899997386,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " custom doubly"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4464151300053345,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " linked list? For L"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.480859846000385,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "RU, OrderedDict is"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5153175660016132,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " efficient. Use"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5489298500033328,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " threading"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5823021460018936,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".RLock? Or Lock"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6157523670044611,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? Need think about"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6493531800006167,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " invariants.\n\nRequirements:"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6850873100047465,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " thread-safe LRU cache with per-item TTL, get, set, delete, clear, and stats.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7197008910006844,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Stats"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7533109200012404,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": hits, misses"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7871194100007415,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", evictions, expir"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8207709670023178,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "ations, sets? gets"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8544799310038798,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? size?\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.889009275000717,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Need type hints.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9226918499989551,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Should be"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9573891059990274,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " careful: TTL"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9910772110015387,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " per-item"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0247564599994803,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": set(key"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.058219315003953,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", value, ttl=None) default_tt"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0919255140033783,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "l maybe.\n\nConstructor"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.125455414003227,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": capacity"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1611678039989783,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " /"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1968473420056398,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " max_size, default_ttl.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2312420849993941,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Implement get"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2661732179985847,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", set, __"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.301059998004348,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "setitem__, __"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3369366039987653,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "getitem"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3726244479985326,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "__, __contains__, delete, clear"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4066480390029028,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", stats, maybe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.44125199100381,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " get_or"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4746773470033077,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "_set? But"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.509252716001356,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " spec:"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5438276350032538,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " get, set, delete, clear, and stats.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5785396690043854,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Should handle"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6121544780035038,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " expiration"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6454562120052287,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " lazily"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6789782580017345,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " on access, and"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7126086450007278,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " eviction"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7460989220053307,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " on set when"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7806935670014354,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " full.\n\nThread-safe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8153654769994318,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": Use single R"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8501406889990903,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Lock protecting"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8847407040011603,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " all mutable state"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9183342230026028,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": OrderedDict"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.95174165500066,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " _store"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9874631420025253,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", counters"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.0220441820056294,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", capacity"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.056916595000075,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? Need invariants.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.0906958500054316,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Explain locking invariants in module"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.124479853999219,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " docstring and class"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.158124638001027,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " docstring,"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.192914468003437,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " comments.\n\nPot"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.226546539000992,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "entially provide __"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.262370106000162,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "len__, keys"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.29602486800286,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " etc?"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3306109180048225,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " Keep simple"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.364073623000877,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " but complete.\n\nUse time"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3985816770000383,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".monotonic for TTL"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.4333932170047774,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " to avoid wall clock"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.468277592000959,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " issues.\n\nDefine"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.5031858120055404,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " data structure: _Entry"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.5381687320041237,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " dataclass"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.5729500060042483,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? Or tuple"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.6078129110028385,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " (value, expires"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.641707642003894,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "_at). Use private"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.6753392910031835,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " Named"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.7100044780017924,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Tuple / dataclass"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.7449156340007903,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " with __"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.779835195004125,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "slots__.\n\nImplement:\n\n- __"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.8161016480007675,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "init__(self, max_size: int = 128"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.8523865649985964,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", default_ttl: float | None = None, *,"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.8863227530018776,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " time_func"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.9212811770048575,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": Callable"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.956318087002728,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "[[], float] = time.monotonic) -> None\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.9900248870035284,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Validate max_size"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.026147572003538,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " >0, default"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.062284733001434,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "_ttl >"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.0981856340004015,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "0 if not None"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.1333931330009364,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\n- Internal"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.1694888769998215,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " _is"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.2043645160010783,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "_expired(entry,"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.2394224060044507,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " now) -> bool\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.274640363000799,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "- Internal _remove_exp"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.309964549000142,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "ired? Could"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.343476145004388,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " prune on set"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.377208112004155,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? Might be"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.4121226640054374,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " O(n)."
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.4458358060001046,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " Better lazy"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.4806647980003618,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " expiration, plus"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.5156548310042126,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " on set evict expired first"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.5507938520022435,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? Approach: when"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.5845240250055213,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " inserting new"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.620530874002725,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " key and full, first"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.6557337030026247,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " try to purge"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.6918378030022723,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " expired from L"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.7269634190015495,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "RU end? Simpler: ev"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.7622176540025976,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "ict LRU ("
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.7983919750040513,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "which may be expired count"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.832547923004313,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " as ev"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.867443600000115,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "iction? Better distinguish"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.9025172180045047,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "). Common approach"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.937467617004586,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": while len"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 3.9724575389991514,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " >= max_size: popitem"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.008720766003535,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "(last=False) ; if expired increment"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.045036720999633,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " expirations else evictions.\n\nBut"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.080279014000553,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " need careful"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.114275214000372,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " when updating"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.149347990998649,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " existing key: move to end"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.184427340005641,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", update TTL"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.220418279001024,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", no eviction.\n\n- get(self, key: K"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.256552856000781,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", default"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.2565737050026655,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {},
+            "logprobs": null,
+            "finish_reason": "length"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 4.256583583002794,
+      "event": {
+        "id": "chatcmpl-56ebe75a28a2faf9f79c81c027247d8e",
+        "object": "chat.completion.chunk",
+        "created": 1798700680,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_f61f23b694147548",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 199,
+          "total_tokens": 711,
+          "completion_tokens": 512,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    }
+  ],
+  "output": "We need to produce complete Python module implementing thread-safe LRU cache with per-item TTL, get, set, delete, clear, and stats. Include type hints and explain locking invariants. Write fresh code; no existing source supplied.\n\nWe should respond with module. Probably need docstrings, explanation of locking invariants.\n\nProbably use OrderedDict or custom doubly linked list? For LRU, OrderedDict is efficient. Use threading.RLock? Or Lock? Need think about invariants.\n\nRequirements: thread-safe LRU cache with per-item TTL, get, set, delete, clear, and stats.\n\nStats: hits, misses, evictions, expirations, sets? gets? size?\n\nNeed type hints.\n\nShould be careful: TTL per-item: set(key, value, ttl=None) default_ttl maybe.\n\nConstructor: capacity / max_size, default_ttl.\n\nImplement get, set, __setitem__, __getitem__, __contains__, delete, clear, stats, maybe get_or_set? But spec: get, set, delete, clear, and stats.\n\nShould handle expiration lazily on access, and eviction on set when full.\n\nThread-safe: Use single RLock protecting all mutable state: OrderedDict _store, counters, capacity? Need invariants.\n\nExplain locking invariants in module docstring and class docstring, comments.\n\nPotentially provide __len__, keys etc? Keep simple but complete.\n\nUse time.monotonic for TTL to avoid wall clock issues.\n\nDefine data structure: _Entry dataclass? Or tuple (value, expires_at). Use private NamedTuple / dataclass with __slots__.\n\nImplement:\n\n- __init__(self, max_size: int = 128, default_ttl: float | None = None, *, time_func: Callable[[], float] = time.monotonic) -> None\n\nValidate max_size >0, default_ttl >0 if not None.\n\n- Internal _is_expired(entry, now) -> bool\n\n- Internal _remove_expired? Could prune on set? Might be O(n). Better lazy expiration, plus on set evict expired first? Approach: when inserting new key and full, first try to purge expired from LRU end? Simpler: evict LRU (which may be expired count as eviction? Better distinguish). Common approach: while len >= max_size: popitem(last=False) ; if expired increment expirations else evictions.\n\nBut need careful when updating existing key: move to end, update TTL, no eviction.\n\n- get(self, key: K, default",
+  "valid": true,
+  "usage": {
+    "prompt_tokens": 199,
+    "total_tokens": 711,
+    "completion_tokens": 512,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "elapsed_s": 4.256638015001954,
+  "ttft_s": 0.10248858100385405,
+  "completion_tokens": 512,
+  "prompt_tokens": 199,
+  "decode_tps": 123.01205907565743,
+  "effective_prefill_tps": 1941.6797271543517,
+  "e2e_output_tps": 120.28272035242935,
+  "content_events": 121,
+  "server_timings": null,
+  "cached_tokens": 0
+}

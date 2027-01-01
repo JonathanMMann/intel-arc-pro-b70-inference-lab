@@ -1,2 +1,5 @@
 # Unified-diff context lines must retain their leading space, including blank lines.
 configs/qwen4-autoround-xenithium-b70/tokenize.patch whitespace=-blank-at-eol
+# Preserve unified-diff context and original measured log formatting.
+configs/nemo-glimmer-b70/patches/*.patch whitespace=-blank-at-eol
+artifacts/** whitespace=-blank-at-eol,-blank-at-eof

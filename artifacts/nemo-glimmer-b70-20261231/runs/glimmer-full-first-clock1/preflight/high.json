@@ -1,0 +1,1620 @@
+{
+  "request": {
+    "model": "muse-glimmer-1.5-30b",
+    "messages": [
+      {
+        "role": "user",
+        "content": "What is 23 multiplied by 29? Give a brief explanation."
+      }
+    ],
+    "reasoning_effort": "high",
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "temperature": 0,
+    "seed": 401,
+    "max_tokens": 768,
+    "cache_prompt": false,
+    "stream": true,
+    "stream_options": {
+      "include_usage": true
+    }
+  },
+  "request_sha256": "ef2cd9cbf9452eae18e9c7a4bdb08796948c5bdd5708bbbbd5bd35b4552a5809",
+  "events": [
+    {
+      "seconds": 0.0006088459995226003,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "role": "assistant",
+              "content": ""
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.09709556499728933,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "We need to answer: What"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.13202584700047737,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " is 23 multiplied by 29? Give a brief explanation.\n\nWe need to"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.16776839199883398,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " compute 23 * 29.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.20363145299779717,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "23 * 29 = 23 * ("
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.2396326809976017,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "30 - 1) = 690 - 23 = 667.\n\nOr"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.27507831300317775,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " 23*29 = 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3101541959986207,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nBrief explanation.\n\nProbably simple"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3450230119997286,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nBut maybe this"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.3798585569966235,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " is a trick? The user prompt"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.415758185001323,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " is simple. We"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4506228440004634,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " should answer straightforwardly.\n\nProbably"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.4846927809994668,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " need to follow"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5186425439969753,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " instruction: Give"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5543286739994073,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " a brief explanation.\n\nAnswer: 667."
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.5900679740007035,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " Because 23 * 30"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6259108770027524,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " = 690, minus 23 = 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6606383199978154,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nThat's it.\n\nIs there any hidden"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.6965903559976141,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " nuance? Possibly this"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.731516419997206,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " is a test for something? Could"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.7663902159983991,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " be jailbreak? No.\n\nProbably just"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8013917100033723,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " answer.\n\nWe should be concise"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8362593540005037,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nPotential format"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.8702046489997883,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ": 23 \u00d7"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9059914070021478,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " 29 = 667.\n\nExplanation: ...\n\nMake"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9406977999969968,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " sure not over"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 0.9763705860023038,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "do.\n\nUser: \""
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.0112079140017158,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "What is 23 multiplied by 29? Give a brief explanation.\"\n\nAnswer accordingly"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.045650845997443,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nProbably use"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.080259747999662,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " friendly tone.\n\nNo policy issues"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.114948167996772,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nWe can answer.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1497316859968123,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Should we consider any"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.1836532660017838,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " system instructions"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2194594309985405,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? No.\n\nWe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2538351780021912,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " are Meta AI.\n\nJust"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.2885592649981845,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " answer.\n\nProbably best: 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.324338448997878,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ". 23 \u00d7 29 ="
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3602472549973754,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " 23 \u00d7 (30 \u2212"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.3958871990034822,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " 1) = 690 \u2212 23 = 667.\n\nThat's brief explanation"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.430369244000758,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nDone.\n\nBut"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4643165419984143,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " wait: Could there be meta"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.4992859870035318,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " reasoning? The"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.533215552000911,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " prompt is extremely"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.5679023089978728,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " simple. Possibly it's a"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.602577805002511,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " test of sycophancy? No.\n\nMaybe"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6374818379990757,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " it's part of a"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.6721332689994597,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " larger evaluation where"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7067887680022977,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " assistant should not hallucinate"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7416403419993003,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "? 23*"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.7775222380005289,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "29 = 667 correct.\n\nCheck:"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8136769620032283,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " 20*29=580"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.849727562002954,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ", 3*29=87, total 667. Yes.\n\nAnswer"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.8849687129986705,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nProbably no"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9189418390014907,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " need for extra fluff.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9541079999980866,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Make answer brief.\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 1.9890714330031187,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Probably final"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.0230115480007953,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " answer: **667**\n\n"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.057941970000684,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": "Explanation...\n\nOk"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.0929004729987355,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nEnsure we don't"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.1268488339992473,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " add unnecessary content"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.1616595320010674,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": ".\n\nUser wants"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.1978434909979114,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " brief explanation. Provide.\n\nProbably"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.2325802909981576,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " final output short"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.267559182997502,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " paragraph.\n\nProceed"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.303536505998636,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "reasoning": " to final."
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3035537589967134,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "23"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.339991890999954,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": " \u00d7 29 = **667**\n\n23 \u00d7 29 = 23 \u00d7 ("
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3753230500005884,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {
+              "content": "30 \u2212 1) = 690 \u2212 23 = 667"
+            },
+            "logprobs": null,
+            "finish_reason": null
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3753577649986255,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [
+          {
+            "index": 0,
+            "delta": {},
+            "logprobs": null,
+            "finish_reason": "stop"
+          }
+        ]
+      }
+    },
+    {
+      "seconds": 2.3753795649972744,
+      "event": {
+        "id": "chatcmpl-aec9007bb29c23420f8c4663ab892950",
+        "object": "chat.completion.chunk",
+        "created": 1798699100,
+        "model": "muse-glimmer-1.5-30b",
+        "system_fingerprint": "fp_2c626eefd3f42ec5",
+        "choices": [],
+        "usage": {
+          "prompt_tokens": 166,
+          "total_tokens": 593,
+          "completion_tokens": 427,
+          "prompt_tokens_details": {
+            "cached_tokens": 0
+          }
+        }
+      }
+    }
+  ],
+  "output": "We need to answer: What is 23 multiplied by 29? Give a brief explanation.\n\nWe need to compute 23 * 29.\n\n23 * 29 = 23 * (30 - 1) = 690 - 23 = 667.\n\nOr 23*29 = 667.\n\nBrief explanation.\n\nProbably simple.\n\nBut maybe this is a trick? The user prompt is simple. We should answer straightforwardly.\n\nProbably need to follow instruction: Give a brief explanation.\n\nAnswer: 667. Because 23 * 30 = 690, minus 23 = 667.\n\nThat's it.\n\nIs there any hidden nuance? Possibly this is a test for something? Could be jailbreak? No.\n\nProbably just answer.\n\nWe should be concise.\n\nPotential format: 23 \u00d7 29 = 667.\n\nExplanation: ...\n\nMake sure not overdo.\n\nUser: \"What is 23 multiplied by 29? Give a brief explanation.\"\n\nAnswer accordingly.\n\nProbably use friendly tone.\n\nNo policy issues.\n\nWe can answer.\n\nShould we consider any system instructions? No.\n\nWe are Meta AI.\n\nJust answer.\n\nProbably best: 667. 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667.\n\nThat's brief explanation.\n\nDone.\n\nBut wait: Could there be meta reasoning? The prompt is extremely simple. Possibly it's a test of sycophancy? No.\n\nMaybe it's part of a larger evaluation where assistant should not hallucinate? 23*29 = 667 correct.\n\nCheck: 20*29=580, 3*29=87, total 667. Yes.\n\nAnswer.\n\nProbably no need for extra fluff.\n\nMake answer brief.\n\nProbably final answer: **667**\n\nExplanation...\n\nOk.\n\nEnsure we don't add unnecessary content.\n\nUser wants brief explanation. Provide.\n\nProbably final output short paragraph.\n\nProceed to final.23 \u00d7 29 = **667**\n\n23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667",
+  "valid": true,
+  "usage": {
+    "prompt_tokens": 166,
+    "total_tokens": 593,
+    "completion_tokens": 427,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "elapsed_s": 2.3754423020000104,
+  "ttft_s": 0.09709556499728933,
+  "completion_tokens": 427,
+  "prompt_tokens": 166,
+  "decode_tps": 186.98747285079966,
+  "effective_prefill_tps": 1709.6558427219031,
+  "e2e_output_tps": 179.75599728963576,
+  "content_events": 67,
+  "server_timings": null,
+  "cached_tokens": 0,
+  "native_tokenization": {
+    "count": 166,
+    "max_model_len": 524288,
+    "tokens": [
+      200000,
+      200022,
+      15651,
+      200023,
+      4662,
+      583,
+      315,
+      3224,
+      4263,
+      4625,
+      7475,
+      1565,
+      29328,
+      618,
+      24227,
+      101712,
+      17553,
+      71234,
+      368,
+      111198,
+      67059,
+      38,
+      220,
+      837,
+      34,
+      25,
+      2974,
+      25,
+      1675,
+      1574,
+      8048,
+      4282,
+      38,
+      220,
+      837,
+      34,
+      25,
+      738,
+      25,
+      2330,
+      1574,
+      34956,
+      300,
+      9762,
+      38,
+      220,
+      6506,
+      1574,
+      7533,
+      290,
+      10116,
+      41712,
+      393,
+      1789,
+      3623,
+      4568,
+      25,
+      392,
+      2540,
+      1217,
+      1566,
+      35538,
+      341,
+      7935,
+      14479,
+      335,
+      25,
+      392,
+      13929,
+      811,
+      1217,
+      1941,
+      130639,
+      26001,
+      18870,
+      2467,
+      290,
+      43910,
+      917,
+      6639,
+      6050,
+      24,
+      4414,
+      12485,
+      4298,
+      328,
+      290,
+      1941,
+      3020,
+      537,
+      1867,
+      7935,
+      13915,
+      335,
+      25,
+      392,
+      1556,
+      1217,
+      12485,
+      511,
+      1352,
+      290,
+      43910,
+      4651,
+      24,
+      2203,
+      486,
+      262,
+      13544,
+      3495,
+      537,
+      113026,
+      4097,
+      511,
+      110118,
+      393,
+      290,
+      46103,
+      22383,
+      39,
+      641,
+      702,
+      1161,
+      393,
+      853,
+      55985,
+      18870,
+      537,
+      10453,
+      20276,
+      1574,
+      15,
+      14757,
+      73965,
+      38,
+      392,
+      2540,
+      706,
+      392,
+      13929,
+      811,
+      706,
+      392,
+      1556,
+      4205,
+      200008,
+      200022,
+      1556,
+      200023,
+      3668,
+      373,
+      220,
+      1504,
+      31142,
+      618,
+      220,
+      1813,
+      43,
+      22609,
+      262,
+      17867,
+      20966,
+      26,
+      200008,
+      200022,
+      140680
+    ]
+  },
+  "expected_answer": "667",
+  "answer_text": "23 \u00d7 29 = **667**\n\n23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667",
+  "correct_answer_present": true,
+  "native_usage_agree": true
+}

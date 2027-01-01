@@ -1,0 +1,198 @@
+{
+  "request": {
+    "model": "nemochonk-exl3",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Call get_service_status for postgresql. Use the tool now."
+      }
+    ],
+    "tools": [
+      {
+        "type": "function",
+        "function": {
+          "name": "get_service_status",
+          "description": "Return the status of a simulated service.",
+          "parameters": {
+            "type": "object",
+            "properties": {
+              "service": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "service"
+            ]
+          }
+        }
+      }
+    ],
+    "tool_choice": "auto",
+    "reasoning_effort": "low",
+    "temperature": 0,
+    "max_tokens": 1536,
+    "chat_template_kwargs": {
+      "enable_thinking": true
+    },
+    "cache_prompt": false
+  },
+  "native": {
+    "count": 90,
+    "max_model_len": 524288,
+    "remaining_tokens": 524198,
+    "fits": true,
+    "compact_at_tokens": 445644,
+    "compact_recommended": false,
+    "tokens": [
+      1,
+      5,
+      1091,
+      3745,
+      4999,
+      1557,
+      1418,
+      3980,
+      1588,
+      1418,
+      3980,
+      1557,
+      6333,
+      2061,
+      1557,
+      1418,
+      1751,
+      45925,
+      17467,
+      1588,
+      1418,
+      8490,
+      1557,
+      1418,
+      16237,
+      1327,
+      6352,
+      1398,
+      1263,
+      83090,
+      6185,
+      11069,
+      1418,
+      27766,
+      1557,
+      6333,
+      4999,
+      1557,
+      1418,
+      6692,
+      1588,
+      1418,
+      58455,
+      1557,
+      6333,
+      23824,
+      1557,
+      6333,
+      4999,
+      1557,
+      1418,
+      3711,
+      23665,
+      2424,
+      1418,
+      21036,
+      1557,
+      10003,
+      23824,
+      6230,
+      3500,
+      11686,
+      6,
+      36,
+      3745,
+      69242,
+      1322,
+      7435,
+      1719,
+      1449,
+      1557,
+      1418,
+      2358,
+      23665,
+      37,
+      3,
+      10611,
+      2210,
+      45925,
+      17467,
+      1476,
+      4516,
+      83486,
+      1046,
+      11624,
+      1327,
+      6689,
+      5693,
+      1046,
+      4
+    ]
+  },
+  "response": {
+    "id": "chatcmpl-6b364ef2-4",
+    "object": "chat.completion",
+    "created": 1798721266,
+    "model": "nemochonk-exl3",
+    "choices": [
+      {
+        "index": 0,
+        "message": {
+          "role": "assistant",
+          "content": null,
+          "tool_calls": [
+            {
+              "id": "call_6b364ef30001",
+              "type": "function",
+              "function": {
+                "name": "get_service_status",
+                "arguments": "{\"service\":\"postgresql\"}"
+              }
+            }
+          ],
+          "reasoning_content": "I should call the tool."
+        },
+        "finish_reason": "tool_calls"
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 90,
+      "completion_tokens": 20,
+      "total_tokens": 110,
+      "prompt_tokens_details": {
+        "cached_tokens": 0
+      },
+      "completion_tokens_details": {
+        "reasoning_tokens": 6
+      }
+    },
+    "timings": {
+      "prompt_n": 90,
+      "cache_n": 0,
+      "prompt_ms": 138.8,
+      "prompt_per_token_ms": 1.54,
+      "prompt_per_second": 648.42,
+      "predicted_n": 20,
+      "predicted_ms": 162.0,
+      "predicted_per_token_ms": 8.53,
+      "predicted_per_second": 117.29,
+      "spec_drafted": 18,
+      "spec_accepted": 10,
+      "spec_accept_rate": 55.56,
+      "draft_n": 18,
+      "draft_n_accepted": 10,
+      "draft_rounds": 9,
+      "cache_status": "miss",
+      "cache_matched": 0,
+      "cache_miss_pos": 1,
+      "cache_miss_reason": "token_mismatch"
+    }
+  }
+}

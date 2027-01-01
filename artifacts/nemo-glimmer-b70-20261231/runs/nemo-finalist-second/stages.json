@@ -1,0 +1,47 @@
+[
+  {
+    "stage": "diagnostic-attribution",
+    "returncode": 0,
+    "elapsed_s": 60.02869082199322
+  },
+  {
+    "stage": "diagnostic-attribution-summary",
+    "returncode": 0,
+    "elapsed_s": 0.0315854569998919
+  },
+  {
+    "stage": "selected-serial-configuration-regression",
+    "returncode": 0,
+    "elapsed_s": 806.4381777269955
+  },
+  {
+    "stage": "selected-policy-law",
+    "returncode": 0,
+    "elapsed_s": 445.2123775430009
+  },
+  {
+    "stage": "selected-policy-native-audit",
+    "returncode": 0,
+    "elapsed_s": 0.06382736800151179
+  },
+  {
+    "stage": "selected-speculation-regression",
+    "returncode": 0,
+    "elapsed_s": 981.0493234609967
+  },
+  {
+    "stage": "held-seed-abba",
+    "returncode": 0,
+    "elapsed_s": 1055.5337330729963
+  },
+  {
+    "stage": "supplied-source-edits",
+    "returncode": 0,
+    "elapsed_s": 147.4891446900001
+  },
+  {
+    "stage": "full-owner-suite-high50",
+    "returncode": 1,
+    "elapsed_s": 389.3803864569927
+  }
+]

@@ -28,6 +28,36 @@
       "commit": "e5e5d69",
       "license": "MIT"
     },
+    "nemo-glimmer-lab-config": {
+      "repository": "This repository: Nemo/Glimmer local setup and owner benchmark publication",
+      "commit": null,
+      "license": "MIT for original workflow code and owner data",
+      "upstream_references": [
+        "SergiioB/xe-serve@f9e3671593f67f44bc0eec80a515ec83f71067aa (Apache-2.0)",
+        "otaliptus/glimmer-1.5-b70@b7b277cd4e1c14b7ece198c6bb799db77116b066 (MIT; engine patches Apache-2.0)",
+        "nxtlvlyt/qwen4-b70-xenithium@ef30542bbd7c4f1a3e9e35d90d9673c3b69f4c6d (unofficial Niluthon/Xenithium port) (Apache-2.0 public-code workload)"
+      ]
+    },
+    "xe-serve-nemo": {
+      "repository": "https://github.com/SergiioB/xe-serve",
+      "commit": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+      "license": "Apache-2.0"
+    },
+    "glimmer-b70-recipe": {
+      "repository": "https://github.com/otaliptus/glimmer-1.5-b70",
+      "commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT for recipe, Apache-2.0 for engine patches"
+    },
+    "b-line-glimmer": {
+      "repository": "https://github.com/nxtlvlyt/b-line",
+      "commit": "013c4c798388e708ea31a69fe035ced1b661410c",
+      "license": "Apache-2.0"
+    },
+    "nemo-b70-recipe": {
+      "repository": "https://github.com/otaliptus/mistral-5-nano-b70",
+      "commit": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+      "license": "MIT for recipe; Apache-2.0 for xe-serve patches"
+    },
     "xenithium-autoround": {
       "repository": "https://github.com/Niluthon/Xenithium",
       "commit": "4acc33f37174a05d2a7ad1612480ff121a3c6e0c",
@@ -243,7 +273,7 @@
       "source_path": "inference-bench/benchmark-suite-openai.py plus benchmark-openai.py",
       "source_commit": "working-tree source audited 2026-10-29",
       "license": "MIT",
-      "local_modifications": "standard-library-only public harness; server process management removed; corrected request-vs-engine cache report wording 2026-12-04; optional explicit chat-template kwargs recorded in metadata for backend parity"
+      "local_modifications": "standard-library-only public harness; server process management removed; corrected request-vs-engine cache report wording 2026-12-04; optional explicit chat-template kwargs recorded in metadata for backend parity; optional INFERENCE_BENCH_API_KEY authentication excluded from metadata; actual server prompt usage retained (2026-12-23) Incrementally retain flushed per-worker rows and running/final metadata so long bounded-offload runs preserve completed evidence if interrupted; workload unchanged."
     },
     {
       "path": "configs/qwen38-vllm-xpu/launch.sh",
@@ -317,7 +347,7 @@
     },
     {
       "path": "tools/validate_repo.py",
-      "sha256": "1ce43fc147be475d8dab7d5b099b7b2cae11af12ba42b880075371693797ea9d",
+      "sha256": "1d4230bcc76f8c5ea86961811568647b4701c02c73e701f2b976a1fddebce58c",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "tools/validate_repo.py",
@@ -503,7 +533,7 @@
       "source_path": "vllm-depth-bench.py and qwen3.8/exl3-xpu-mtp3-fp8kv/benchmark-depth-qwen38.sh",
       "source_commit": null,
       "license": "MIT",
-      "local_modifications": "Standard-library portable port; actual token calibration, raw trial evidence, explicit cache declarations, output/context budgets and error handling; uncommitted my work 2026-12-04"
+      "local_modifications": "Standard-library portable port; actual token calibration, raw trial evidence, explicit cache declarations, output/context budgets and error handling; uncommitted my work 2026-12-04; optional INFERENCE_BENCH_API_KEY authentication excluded from recorded requests and metadata (2026-12-23)"
     },
     {
       "path": "benchmarks/suites/openai-decode-depth-v1.json",
@@ -687,7 +717,7 @@
     },
     {
       "path": "benchmarks/run_code_document_depth.py",
-      "sha256": "e93beee8e3412eb30f6e19e8a7d58f8b66153ff8601ffe86e9d78664bca0dd48",
+      "sha256": "e2b519f73b65b1cbe69153b73837ae2178b7acbf4f815cb83fb6a74b789ad199",
       "classification": "original",
       "source_repository": "lab-config-sources",
       "source_path": "Public-code document throughput control",
@@ -716,8 +746,378 @@
       "local_modifications": "Offline public summary verification of weighted scores, strict counts and cache accounting"
     },
     {
+      "path": "configs/nemo-glimmer-b70/README.md",
+      "sha256": "ee3c58a84cb046fb587ccb2e8c0cf07a492d13ae527cba4f1bda14de6635c838",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/README.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/manage.py",
+      "sha256": "a8d4f68898bad2e719477d1fc653a22f10770367a0dac9bda4bc97d664045458",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/manage.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/0001-http-ignore-eos.patch",
+      "sha256": "411eca73dc15a87e2b839c0e1b7ceb07309e5089fae718abb0cbcc7429044b09",
+      "classification": "adapted",
+      "source_repository": "xe-serve-nemo",
+      "source_path": "src/http_server.cpp; src/sampling_filter_json.hpp; tests; docs",
+      "source_commit": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+      "license": "Apache-2.0",
+      "local_modifications": "Add typed HTTP ignore_eos handling with default-preserving semantics, regression tests and documentation."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/LICENSE",
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "classification": "third-party-unmodified",
+      "source_repository": "xe-serve-nemo",
+      "source_path": "LICENSE",
+      "source_commit": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+      "license": "Apache-2.0",
+      "local_modifications": "None."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/NOTICE",
+      "sha256": "1c35eed7b21a83f0bbc6091dc525b06a7dfe1f944954ca7f614ce305dd698f29",
+      "classification": "third-party-unmodified",
+      "source_repository": "xe-serve-nemo",
+      "source_path": "NOTICE",
+      "source_commit": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+      "license": "Apache-2.0",
+      "local_modifications": "None."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/pins.json",
+      "sha256": "dd43341630647913cf142f9b074856565c5380d160604d128feb1fb4ea367cdf",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/pins.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/glimmer-1m-cache4-vision.json",
+      "sha256": "379b31fcc57bf8286b3b491ff5d7abc379efcfc0b0eca935deaaf5b441d72347",
+      "classification": "adapted",
+      "source_repository": "glimmer-b70-recipe",
+      "source_path": "scripts/serve-b70.sh",
+      "source_commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT",
+      "local_modifications": "Isolate and pin the published B70 launch recipe; keep weights, source and keys outside this repository."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/glimmer-baseline.json",
+      "sha256": "f26a3423f50114f0bbf86fb9e635656fe220035aaea4b6da497731341e148289",
+      "classification": "adapted",
+      "source_repository": "glimmer-b70-recipe",
+      "source_path": "scripts/serve-b70.sh",
+      "source_commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT",
+      "local_modifications": "Isolate and pin the published B70 launch recipe; keep weights, source and keys outside this repository."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-baseline.json",
+      "sha256": "1b0c8a1cee5ff434f3e05434a15ba615f51706827bdc92d6412c951840a49f45",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/profiles/nemo-baseline.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-baseline.json",
+      "sha256": "14e2309c9ecdc6007571972cdf0bcab70f804a9b63918e7aba3f4ca78baf0bce",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-baseline.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-mtp2-512k-cache4.json",
+      "sha256": "f82c5157cea2dbc8bd299bd6b7597a990b509aa2ce67cadbc55a27a320d2d444",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-mtp2-512k-cache4.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-mtp2-cache4-256k.json",
+      "sha256": "ade72721888b277201ab1997dda37704a821531901178751df22a7e91846ea69",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/profiles/nemo-mtp2-cache4-256k.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/run.py",
+      "sha256": "98d6b035e423cecf1c48da1d4bbbd2e82f4b720b0e7daf2ee0f85ac003652c7b",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/run.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/setup.py",
+      "sha256": "81abf00a2c3e9df26854e7a95481fbc0bd469af03f91da32b8da2cf55123801f",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/setup.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup/publication workflow; pins and CLI configuration reference the credited upstream projects."
+    },
+    {
+      "path": "artifacts/nemo-glimmer-b70-20261231/README.md",
+      "sha256": "dba28b35aec762a020b95a631a0365ec137d90860194cb4f6d7971c027f9f3c2",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "artifacts/nemo-glimmer-b70-20261231/README.md",
+      "source_commit": null,
+      "license": "MIT for owner report/data; embedded upstream workload code retains its upstream license.",
+      "local_modifications": "Publish measured results, explicit limitations, original/export hashes and recorded redactions. Original raw files remain unchanged; embedded public-code workload is pinned to the cited Xenithium source."
+    },
+    {
+      "path": "artifacts/nemo-glimmer-b70-20261231/hardware-current.json",
+      "sha256": "ec668331579d6fd8c59a3800ac14af90052affcb1eeb107a3d5983c5965f63f7",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "artifacts/nemo-glimmer-b70-20261231/hardware-current.json",
+      "source_commit": null,
+      "license": "MIT for owner report/data; embedded upstream workload code retains its upstream license.",
+      "local_modifications": "Publish measured results, explicit limitations, original/export hashes and recorded redactions. Original raw files remain unchanged; embedded public-code workload is pinned to the cited Xenithium source."
+    },
+    {
+      "path": "artifacts/nemo-glimmer-b70-20261231/export-manifest.json",
+      "sha256": "4e8770e8bdf4344d617c9dd52d88fdd2c8c01165060eb375baf61bd801c22fd0",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "artifacts/nemo-glimmer-b70-20261231/export-manifest.json",
+      "source_commit": null,
+      "license": "MIT for owner report/data; embedded upstream workload code retains its upstream license.",
+      "local_modifications": "Publish measured results, explicit limitations, original/export hashes and recorded redactions. Original raw files remain unchanged; embedded public-code workload is pinned to the cited Xenithium source."
+    },
+    {
+      "path": "benchmarks/tests/test_benchmark_auth.py",
+      "sha256": "36a13c44c5c97fb4bdeb828da49d9788e6c76addf2b86276735e29012fdc3ed9",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "benchmarks/tests/test_benchmark_auth.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Regression tests for explicit-key model discovery, public tokenization/streaming and credential exclusion from results."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/build_nemo_f9.py",
+      "sha256": "853e9cd076951269896f5b8c1903383560222f709b08007a44f534b5534b8f56",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/build_nemo_f9.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/glimmer-derived-pack-sha256.json",
+      "sha256": "aac51b295b875ebc34a646c6762cb516f3bc61583722d4d0811e32f3232f27ba",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/glimmer-derived-pack-sha256.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/glimmer-pack-constraints.txt",
+      "sha256": "b74d59f5375a9f17d53b8f15937948bd6f2651b1c46fcf6559ccbdf7ff7668ec",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/glimmer-pack-constraints.txt",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/manifests/nemo-f9-tuned-source.json",
+      "sha256": "5c44e4e038cbaf0b764328de806670bc32a7d796ee36b8e25ddae2bc727a22ad",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/manifests/nemo-f9-tuned-source.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/pack_hashes.py",
+      "sha256": "315a4b4312691d1d06832aefa0aa7f7f9216b9c9a0464240c06a655068904cee",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/pack_hashes.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/0002-bline-native-tokenize.patch",
+      "sha256": "4eaef24ae0e2ace5281caf67b21f2c31cdf5c88fdaf482a32cd201161cbf7e52",
+      "classification": "adapted",
+      "source_repository": "b-line-glimmer",
+      "source_path": "src/server.cpp and native-count tests; see patch",
+      "source_commit": "013c4c798388e708ea31a69fe035ced1b661410c",
+      "license": "Apache-2.0",
+      "local_modifications": "Authenticated native token-count routes, media rejection, tests and documentation. Generation kernels unchanged."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/0004-nemo-f9-tuned.patch",
+      "sha256": "5fb181afe18bfe0fdde9766e8f3d1a4666c7f0e1322be7d4b83e2d63ed018f61",
+      "classification": "adapted",
+      "source_repository": "xe-serve-nemo",
+      "source_path": "Reviewed PR544, ported B70 source settings, HTTP EOS and strict configuration validation; see patch",
+      "source_commit": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+      "license": "Apache-2.0",
+      "local_modifications": "F9 port preserving existing runtime fixes; credits and reviewed merge/recipe pins are retained in NEMO-PORT-NOTICE.md."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/GLIMMER-RECIPE-LICENSE.txt",
+      "sha256": "9a06b375774440db5899083a00b24f016a34c084cbf668f110ef4f6b9001aabb",
+      "classification": "third-party-unmodified",
+      "source_repository": "glimmer-b70-recipe",
+      "source_path": "LICENSE",
+      "source_commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT",
+      "local_modifications": "None."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/NATIVE-TOKENIZE-NOTICE.md",
+      "sha256": "a4d4afef3e850229d2d4500f05f8dc69b552a24e714d2d1242236524a3513079",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/patches/NATIVE-TOKENIZE-NOTICE.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/NEMO-PORT-NOTICE.md",
+      "sha256": "5124cf838af2edf64eb489e5e76fd7a6a91443245122f00ee978ca79fa402436",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/patches/NEMO-PORT-NOTICE.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/patches/NEMO-RECIPE-LICENSE.txt",
+      "sha256": "3b26950dd21bfe2c74fbac41a05e442859390a6f2c29291131a7902ee9e45d48",
+      "classification": "third-party-unmodified",
+      "source_repository": "nemo-b70-recipe",
+      "source_path": "LICENSE",
+      "source_commit": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+      "license": "MIT",
+      "local_modifications": "None."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/glimmer-nt-baseline.json",
+      "sha256": "ade7c1e5c325e891959ef4d1dddf8cf43dd8dae3b98cb161d77eeab2bb16d018",
+      "classification": "adapted",
+      "source_repository": "glimmer-b70-recipe",
+      "source_path": "scripts/serve-b70.sh",
+      "source_commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT",
+      "local_modifications": "Pinned source recipe with local authentication, native counting, selected context/cache and runtime-file verification."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/glimmer-nt-original-512k-cache4-low.json",
+      "sha256": "e4d260d9230b6351493260466e1493247b69f6d4514b7de42c93845e3755269f",
+      "classification": "adapted",
+      "source_repository": "glimmer-b70-recipe",
+      "source_path": "scripts/serve-b70.sh",
+      "source_commit": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+      "license": "MIT",
+      "local_modifications": "Pinned source recipe with local authentication, native counting, selected context/cache and runtime-file verification."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-mtp2-512k.json",
+      "sha256": "9a3e066618d804370ee4e077943168340f515c89ccedc4e3b51a4824b181a330",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/profiles/nemo-eos1-mtp2-512k.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-f9-ref-uncompressed-wide64k.json",
+      "sha256": "3e2f69e1ef2bf784f0dd9afe899d49280605c9e898fe906fe5de3b7c6c8feedc",
+      "classification": "adapted",
+      "source_repository": "nemo-b70-recipe",
+      "source_path": "B70 launch settings and data/draft-vocab.i32 references",
+      "source_commit": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+      "license": "MIT",
+      "local_modifications": "Known B70 settings applied to the validated F9 source port with the accepted release kernel pack; authentication and local runtime hashes added."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-optimized-cache4.json",
+      "sha256": "2521e4320f600f0e7a9add6f4b85a6127ae70d5f1f6f87e4c1356078d372fe39",
+      "classification": "adapted",
+      "source_repository": "nemo-b70-recipe",
+      "source_path": "B70 launch settings and data/draft-vocab.i32 references",
+      "source_commit": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+      "license": "MIT",
+      "local_modifications": "Known B70 settings applied to the validated F9 source port with the accepted release kernel pack; authentication and local runtime hashes added."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/primary_endpoint.py",
+      "sha256": "a15ba6060f5ef8421bc07730c23b7bb7421cb5c43ad22f3b84e86447e2259105",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/primary_endpoint.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/test_primary_endpoint.py",
+      "sha256": "957272dd20008fd90abd47c59992697d7555c7b13c22ac05462ebe7c71004b6a",
+      "classification": "original",
+      "source_repository": "nemo-glimmer-lab-config",
+      "source_path": "configs/nemo-glimmer-b70/test_primary_endpoint.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Original local setup, configuration, attribution and verification workflow; upstream sources and artifacts remain separately licensed."
+    },
+    {
+      "path": "configs/nemo-glimmer-b70/profiles/nemo-daily-vision-2x256k-cache4.json",
+      "sha256": "4860f6057726ab7e349a6dc2d3866439fd0d98aead4274d89ca63cf64cc8a852",
+      "classification": "adapted",
+      "source_repository": "nemo-b70-recipe",
+      "source_path": "B70 launch settings and data/draft-vocab.i32 references",
+      "source_commit": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+      "license": "MIT",
+      "local_modifications": "Known B70 settings applied to the validated F9 source port with the accepted release kernel pack; authentication and local runtime hashes added."
+    },
+    {
       "path": ".github/workflows/validate.yml",
-      "sha256": "4aeb587d97bab0e2bd5548768570df5c18cb30828572f30b895d698ad4c85f4e",
+      "sha256": "29bef803919967e9ada1de11d021aac143b1a2253dafb6b77b8b1788c7bf2c98",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": ".github/workflows/validate.yml",
@@ -727,7 +1127,7 @@
     },
     {
       "path": "README.md",
-      "sha256": "5dbf21a18dd240a0e266abb04e390f30a340175dae96b2943199792bee4337b6",
+      "sha256": "f75a8891f5f829cd63c2bf922a3c6daa9399d6a5d5dc2fe7bcea6c4252de5068",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "README.md",
@@ -737,7 +1137,7 @@
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "sha256": "dcb6ea5ab24ce4ddf088b016ba121bef6d848cee733ebaacccc0d39374b71a02",
+      "sha256": "14765c7b170fbeaba8974af3b0e9a5cf2d996425142dc9232a0f1acc1af5bd86",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "THIRD_PARTY_NOTICES.md",
@@ -747,7 +1147,7 @@
     },
     {
       "path": "benchmarks/README.md",
-      "sha256": "82eec0b1f286d6edc103d4feac5431b2b156366e031ec6da97a97d0dc66d75ae",
+      "sha256": "beb58a6443cae7b08b78c1b50c90e14a305f8657e4289dc02ff3f3459c079c6a",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "benchmarks/README.md",
@@ -857,7 +1257,7 @@
     },
     {
       "path": "data/benchmarks.json",
-      "sha256": "530c54faac14e11ee10027bc01a7a0a07e92bb0d81d2c003ed80ca7a584dc20d",
+      "sha256": "85ac4cf14bef30c04d7de958c8d294751d72949a89203945371d6ca8dc6682f7",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "data/benchmarks.json",
@@ -867,7 +1267,7 @@
     },
     {
       "path": "data/models.json",
-      "sha256": "f30439de5c21c1c73235bb858a69da9f23ee74cecb67d1ccb1f406e234cff2ad",
+      "sha256": "bcdee93cfc6dfa0492909ad29a83863659029588d9f4e743918bde3d98a175b9",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "data/models.json",
@@ -887,7 +1287,7 @@
     },
     {
       "path": "docs/contributing-results.md",
-      "sha256": "0d827341d27908d3fdf2f9769561ebbfba510fcf9920b46669bfe65298fb1d0a",
+      "sha256": "038e6e11526a124d0f39f26a539ff5acf8b99fb9555e379af6ee84ad5e568377",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/contributing-results.md",
@@ -897,7 +1297,7 @@
     },
     {
       "path": "docs/generated/benchmarks.md",
-      "sha256": "e97fed93dd56393c2261a014f74e6b42a78bf1bf3cc9042f52937a543483e39b",
+      "sha256": "2a50d6d4fbc439b7ccd31d5ea5c27416c5bc665058711d0a1d82b7acad3f3d13",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/generated/benchmarks.md",
@@ -967,7 +1367,7 @@
     },
     {
       "path": "docs/generated/model-catalog.md",
-      "sha256": "e4711121c930f55b16787f3d00473d4d3dd9072ab33271d59b02aeffe6676121",
+      "sha256": "65590f203c1417208b6e03cc31a5731c4a05822d6a94db26c7daa4f3ba6a24ce",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/generated/model-catalog.md",
@@ -1007,7 +1407,7 @@
     },
     {
       "path": "tools/requirements.txt",
-      "sha256": "de950d3b75e4ad1a760c121533e06390c84574f7dd0b53c0eaa742ab6d5c2f38",
+      "sha256": "eca6e69e1893a8a3305c7486b0e5e48aca69794cdf2f597b699ce8557796ab75",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "tools/requirements.txt",
@@ -1077,13 +1477,103 @@
     },
     {
       "path": ".gitattributes",
-      "sha256": "a48d238322952f5f4a57fe12a66b89a4af115cc7d805979c2409cd47c359bc9e",
+      "sha256": "d34138aa64d7048fb021f3cbc797a53ab5248f0e3a6ddadcdad5e0922097a246",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": ".gitattributes",
       "source_commit": null,
       "license": "MIT",
       "local_modifications": "Preserve required unified-diff context whitespace in the archived compatibility patch"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "3d2c3847517bd7b682e1a7fa66a50c76593e0481a355adc4b7d2afe1d4a07865",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": ".gitignore",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "benchmarks/suites/openai-chat-standard-v1.json",
+      "sha256": "886f009f217dddf4c3741349faeea121beb0eb2dbf32b0074ce1daa53ec375ec",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "benchmarks/suites/openai-chat-standard-v1.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "configs/qwen4-strata-cuda/README.md",
+      "sha256": "d9a2154988a5474692d201ee18452c1c83e13966a6ebe09c1f820001bcb4180a",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "configs/qwen4-strata-cuda/README.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "data/systems.json",
+      "sha256": "401971baa52bf50fc2f53e164e8bc44b209eb18c5000cda1cdb60bf9858ffd01",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "data/systems.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "docs/benchmark-methodology.md",
+      "sha256": "6bc25b43170c6b5ee5194625d2d58b7a38b5a7b8a5973b14beb17d90c1059467",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "docs/benchmark-methodology.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "docs/publication-privacy-redactions-20270101.json",
+      "sha256": "e1314470061b0ac2bef5d0dce156284366daf5c1d7179a6b07e75e88acd86189",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "docs/publication-privacy-redactions-20270101.json",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "docs/publication-privacy-review-20270101.md",
+      "sha256": "4445a8b2b043c2756a432153e2493b3171427718b10e44253dc5bc9c3889ce48",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "docs/publication-privacy-review-20270101.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "tools/publication_privacy.py",
+      "sha256": "f21181f905a772fb2e5bce3c2b3cd14a4e4c46cdf7cd9ff20e395eeb26f67770",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "tools/publication_privacy.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": "tools/tests/test_publication_privacy.py",
+      "sha256": "826716db67739c151bf52a0004c1ea52cf00561abbd5519955de9c914e8965f4",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "tools/tests/test_publication_privacy.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
     }
   ],
   "excluded_from_public_tree": [

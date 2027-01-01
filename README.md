@@ -74,6 +74,22 @@ The accepted checkout preserves approximately **6.83 GiB** of packed weights. A 
 
 RTX 3080 Bonsai artifacts are reference controls only. The historical output identifies a GeForce RTX 3080 with 9,874 MiB reported VRAM, but no trustworthy under-load negotiated PCIe generation/width capture was recovered. Every RTX record therefore remains `comparison_eligible: false`, and this repository makes no cross-GPU performance conclusion.
 
+## RTX 3080 Strata control
+
+The [Qwen4 UD-IQ4_XS CUDA profile](configs/qwen4-strata-cuda/README.md) uses the
+existing guarded controller alongside B70. Software buffer reuse, active RAM
+cache tracking and a192-token CPU prompt-work cutoff improve fresh TTFT from
+3.306→2.817s short,9.792→8.744s4K,30.063→27.340s16K and57.257→52.024s32K.
+Short generation improves103.81→110.79tok/s. High default, MTP4,64K, model/quant,
+resource guards and B70 services are preserved. The wider slot is blocked;
+relocation is ruled out.
+
+[All38 diagnostic/control measurements and rejected settings](artifacts/rtx3080-benchmarks/qwen4-strata-fixed-link-20261227/README.md) and
+[the selected complete lab and pinned performance suite](artifacts/rtx3080-benchmarks/qwen4-strata-20261228t023448z/README.md)
+retain every run, actual token counts, ranges and observed settings. The external
+465ms result remains unmatched. No new ProxBench/128K result is claimed; these
+NVIDIA reference controls are not a matched B70 performance comparison.
+
 ## Reproduce and contribute
 
 - [Benchmark methodology](docs/benchmark-methodology.md)

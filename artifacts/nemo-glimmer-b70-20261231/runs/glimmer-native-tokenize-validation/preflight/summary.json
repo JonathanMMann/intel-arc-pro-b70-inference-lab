@@ -1,0 +1,78 @@
+{
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "muse-glimmer-1.5-30b",
+        "object": "model",
+        "created": 1798696277,
+        "owned_by": "xenithium",
+        "root": "muse-glimmer-1.5-30b",
+        "parent": null,
+        "max_model_len": 524288,
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ]
+        },
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "default_reasoning_effort": "xhigh",
+        "slots": 1,
+        "kv_layout": "per_slot",
+        "kv_pool_tokens": 524288,
+        "tensor_parallel": 1,
+        "devices": [
+          {
+            "name": "Intel(R) Arc(TM) Pro B70 Graphics",
+            "memory_bytes": 32530182144,
+            "memory_gb": 32,
+            "pci": "0000:03:00.0",
+            "driver": "1.17.39758+17"
+          }
+        ],
+        "build": "013c4c7-dirty",
+        "oneapi": "2026.2.0",
+        "machine": {
+          "os": "Ubuntu 26.04.1 LTS",
+          "kernel": "6.18.49-1-MANJARO",
+          "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+          "cpu_threads": 16,
+          "memory_gib": 62
+        }
+      }
+    ]
+  },
+  "health": {
+    "http_status": 200,
+    "body": ""
+  },
+  "checks": [
+    {
+      "effort": "low",
+      "valid": true,
+      "correct": true,
+      "native_usage_agree": true,
+      "prompt_tokens": 166,
+      "template_sha256": "b1ae500eb1d91f3ea31109f078faf66cdc668d258f237fb0d9f619c54784d9fb",
+      "output": "What is 23 multiplied by 29? Give brief explanation.\n\nWe need answer: 667.\n\n23*29 = 23*(30-1)=690-23=667.\n\nBrief explanation.\n\nProbably simple.\n\nEnsure format?23 \u00d7 29 = **667**\n\nExplanation: 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667"
+    },
+    {
+      "effort": "high",
+      "valid": true,
+      "correct": true,
+      "native_usage_agree": true,
+      "prompt_tokens": 166,
+      "template_sha256": "e9c755f7d599a56b022ea42691476f48d61443ae4b8839d86dcb170aa8d7cf29",
+      "output": "We need to answer: What is 23 multiplied by 29? Give a brief explanation.\n\nWe need to compute 23 * 29.\n\n23 * 29 = 23 * (30 - 1) = 690 - 23 = 667.\n\nOr 23*29 = 667.\n\nBrief explanation.\n\nProbably simple.\n\nBut maybe this is a trick? The user prompt is simple. We should answer straightforwardly.\n\nProbably need to follow instruction: Give a brief explanation.\n\nAnswer: 667. Because 23 * 30 = 690, minus 23 = 667.\n\nThat's it.\n\nIs there any hidden nuance? Possibly this is a test for something? Could be jailbreak? No.\n\nProbably just answer.\n\nWe should be concise.\n\nPotential format: 23 \u00d7 29 = 667.\n\nExplanation: ...\n\nMake sure not overdo.\n\nUser: \"What is 23 multiplied by 29? Give a brief explanation.\"\n\nAnswer accordingly.\n\nProbably use friendly tone.\n\nNo policy issues.\n\nWe can answer.\n\nShould we consider any system instructions? No.\n\nWe are Meta AI.\n\nJust answer.\n\nProbably best: 667. 23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667.\n\nThat's brief explanation.\n\nDone.\n\nBut wait: Could there be meta reasoning? The prompt is extremely simple. Possibly it's a test of sycophancy? No.\n\nMaybe it's part of a larger evaluation where assistant should not hallucinate? 23*29 = 667 correct.\n\nCheck: 20*29=580, 3*29=87, total 667. Yes.\n\nAnswer.\n\nProbably no need for extra fluff.\n\nMake answer brief.\n\nProbably final answer: **667**\n\nExplanation...\n\nOk.\n\nEnsure we don't add unnecessary content.\n\nUser wants brief explanation. Provide.\n\nProbably final output short paragraph.\n\nProceed to final.23 \u00d7 29 = **667**\n\n23 \u00d7 29 = 23 \u00d7 (30 \u2212 1) = 690 \u2212 23 = 667"
+    }
+  ],
+  "distinct_native_controls": true,
+  "tool_call_valid": true,
+  "tool_native_usage_agree": true,
+  "passed": true
+}

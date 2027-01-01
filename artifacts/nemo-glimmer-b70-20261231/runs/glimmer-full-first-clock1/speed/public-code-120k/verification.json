@@ -1,0 +1,21 @@
+{
+  "valid": true,
+  "warmups": 1,
+  "measured": 3,
+  "native_controls": {
+    "reasoning_effort": "low",
+    "chat_template_kwargs": {
+      "enable_thinking": true,
+      "preserve_thinking": true
+    }
+  },
+  "cached_tokens": [
+    0,
+    0,
+    0
+  ],
+  "median_decode_tps": 127.70052449729269,
+  "median_ttft_s": 44.16428981399804,
+  "median_effective_prefill_tps": 2717.127355729958,
+  "median_e2e_output_tps": 19.62705340591166
+}

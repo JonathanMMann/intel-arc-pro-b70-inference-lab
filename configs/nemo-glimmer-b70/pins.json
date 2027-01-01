@@ -1,0 +1,65 @@
+{
+  "schema": 1,
+  "xe_source": "https://github.com/SergiioB/xe-serve.git",
+  "xe_revision": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+  "xe_version": "v0.20.1",
+  "kernel_version": "v0.20.0",
+  "kernel_sha256": "540c9ff88a05590ef2cb5538a01248bca97d2278a07caa190256472df3fee684",
+  "xe_image": "b70-nemo-glimmer/xe-serve:v0.20.1-source",
+  "models": {
+    "nemo": {
+      "repo": "turboderp/NemoChonk-Nano-95B-A7B-Preview-exl3",
+      "revision": "f4660a27f1dbafca10fc82f1b0fda5f5a7d0ef4e",
+      "directory": "nemo-exl3-sc-3.12bpw"
+    },
+    "glimmer": {
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-INT4",
+      "revision": "a40eef960bfbb0afd41ced4ba1fc168f46d968bf",
+      "directory": "glimmer-int4"
+    },
+    "glimmer-assistant": {
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-INT4-assistant",
+      "revision": "1966a87abdb368b106ae19d1382667ecf6d0b928",
+      "directory": "glimmer-assistant"
+    },
+    "glimmer-bf16-assistant": {
+      "repo": "meta-models/Muse-Glimmer-1.5-30B-assistant",
+      "revision": "f8417c127ef82fd30337acd210ea2a89c9f9f65c",
+      "directory": "glimmer-bf16-assistant"
+    },
+    "nemo-dflash": {
+      "repo": "TensorFold/NemoChonk-Nano-95B-A7B-DFlash2",
+      "revision": "58774b4a72a121a0ed1dfdb33de1504649b11a3f",
+      "directory": "nemo-dflash-bf16"
+    }
+  },
+  "glimmer_native_tokenize": {
+    "recipe_revision": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+    "base": "013c4c798388e708ea31a69fe035ced1b661410c",
+    "author_tree": "90f66f95ddd75d48d552ec3de7f69d7e94d5dbe7",
+    "candidate_tree": "a1cb809f209f4bd515b7e476cfc655e78bc51a22",
+    "patch": "patches/0002-bline-native-tokenize.patch",
+    "patch_sha256": "4eaef24ae0e2ace5281caf67b21f2c31cdf5c88fdaf482a32cd201161cbf7e52"
+  },
+  "xe_http_eos": {
+    "image": "b70-nemo-glimmer/xe-serve:v0.20.1-http-eos1",
+    "patch": "patches/0001-http-ignore-eos.patch",
+    "patch_sha256": "411eca73dc15a87e2b839c0e1b7ceb07309e5089fae718abb0cbcc7429044b09",
+    "files": {
+      "CHANGELOG.md": "0dbdf1f888e9870d460a48164e2e0d3b579175746ce819582818ee07f3baf10d",
+      "docs/CLI-REFERENCE.md": "f2b5e9e167f869a7c7fc6fc5f5fcb1718ff7d271b3248bdbeea9d176f596c4b5",
+      "src/http_server.cpp": "9d3757e42729a208cd931079057113017a6b9105c03d6eb7937f2a0fe6b87a5c",
+      "src/sampling_filter_json.hpp": "e7a31b5071791c7e61a4e56f712c95fdd7c168eb6185613f10ceb588ee7c96a8",
+      "tests/cpu_suites.py": "1e64255927589700b229442a48d7b5b9b8a82d3b63e4fc75795e35a2d3f5e963",
+      "tests/test_http_eos_policy_cpu.cpp": "8e82ba9d0b56057984cf0eb66a13475c334d4d1f46ec2a478f503808742898b1"
+    }
+  },
+  "nemo_expert_seed": {
+    "source": "https://github.com/otaliptus/mistral-5-nano-b70.git",
+    "revision": "54845bea09459f8280d5cacaa2bd7f37e49a8e20",
+    "file": "data/expert-usage.nchp.b0-40",
+    "sha256": "2c7f135c2a2cbe5db39f78f38913f8ddac9007f6aeb4821b81d435706b84f764",
+    "draft_file": "data/draft-vocab.i32",
+    "draft_sha256": "12f6b3adfd30ac8f7c6afcfde2ee9eeedf3a4d71fbf1c5ee4fd223a395f3a1d8"
+  }
+}

@@ -1,0 +1,12 @@
+[
+  {
+    "stage": "stop-managed",
+    "returncode": 0,
+    "elapsed_s": 0.11392371699912474
+  },
+  {
+    "stage": "serial-canary",
+    "returncode": 1,
+    "elapsed_s": 66.65714290000324
+  }
+]

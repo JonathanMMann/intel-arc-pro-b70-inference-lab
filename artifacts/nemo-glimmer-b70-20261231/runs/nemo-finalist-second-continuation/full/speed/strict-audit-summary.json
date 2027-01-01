@@ -1,0 +1,52 @@
+{
+  "requests": 36,
+  "valid_requests": 36,
+  "short_outputs": 18,
+  "groups": [
+    {
+      "endpoint": "chat",
+      "actual_prompt_tokens": 529,
+      "requests": 15,
+      "valid": 15,
+      "median_decode_tps": 130.23537830268728,
+      "median_ttft_s": 0.8719214829907287,
+      "cached_tokens": [
+        0
+      ]
+    },
+    {
+      "endpoint": "chat",
+      "actual_prompt_tokens": 8209,
+      "requests": 3,
+      "valid": 3,
+      "median_decode_tps": 115.98657126694404,
+      "median_ttft_s": 1.8006083229993237,
+      "cached_tokens": [
+        0
+      ]
+    },
+    {
+      "endpoint": "completions",
+      "actual_prompt_tokens": 512,
+      "requests": 15,
+      "valid": 15,
+      "median_decode_tps": 151.21001504405274,
+      "median_ttft_s": 1.086768001987366,
+      "cached_tokens": [
+        0
+      ]
+    },
+    {
+      "endpoint": "completions",
+      "actual_prompt_tokens": 8192,
+      "requests": 3,
+      "valid": 3,
+      "median_decode_tps": 139.65422089761924,
+      "median_ttft_s": 1.611365778997424,
+      "cached_tokens": [
+        0
+      ]
+    }
+  ],
+  "method": "Client first-to-last generated SSE events, including reasoning; actual server usage. Speculative tokens may arrive in bursts. Grouping by actual endpoint and native prompt size combines single/C4 cells; use unchanged runner output for per-cell historical labels."
+}

@@ -1,0 +1,160 @@
+{
+  "classification": "owner_measurement",
+  "strict_receipt_status": "FAIL retained unchanged:8/16; all sampled same-seed trajectories differ",
+  "deterministic_greedy": {
+    "passed": 8,
+    "total": 8,
+    "native_context_min": 11870,
+    "native_context_max": 188268
+  },
+  "sampled_trajectory": {
+    "passed": 0,
+    "total": 8,
+    "backend_errors": 0
+  },
+  "assessment": "Performance benchmarking may continue under the documented uncoupled linear rejection-sampling clause. The source uses one stateful sampler for proposal draws and acceptance/residual draws; MTP and serial consume different RNG sequences. No sampled trajectory ndiff=0 claim is made.",
+  "source_revision": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+  "source_clean": true,
+  "source_hashes": {
+    "src/main.cpp": "33721a623ba808c767c1d9620c27873057a43ff254e547a13f91ce688caed52e",
+    "src/sampler.hpp": "50b512cb89115295856ca2a669d789349c24285e59ab79d4590a1b67402cd41b",
+    "src/glm5_spec.hpp": "00a5c0340b547eb12428d55a391da236a878d1bf45ecdb81a35276cb5b7e3c2a",
+    "src/nemochonk_model.cpp": "f82bad84c53e59a5c40204623559fff11a53407f9960b7e34c2f66ddf62853b5",
+    "skills/xe-serve-contracts/SKILL.md": "d627bdfa56fc117fffcd3cd1f49293dbb194d3b67392200cad74542d0c8934fe",
+    "REVIEW.md": "534ad18bc69a6c080598fc3b66b6b3cdb81a015f7087363b0d5dd7f47f56ab2f"
+  },
+  "cpu_validation": "7/7 upstream suites passed:spec_sampling_dist(including biased negative control),sampler_nucleus_topk,spec_eos_contract,nemochonk_adaptive_mtp_eos,glm5_spec,nemochonk,nemochonk_slot_rows",
+  "cpu_receipt": "sampling-rollback-cpu-valid.log",
+  "repeatability": "18 paired sampled512-output requests reproduced identical output after independent restart; raw baseline repeatability receipt retained",
+  "scope": "Pinned source unmodified; all targeted deterministic requests exact with thinkingoff/on; sampled distribution and rollback tests pass. Actual tool-task quality remains to be measured by Proxbench. No kernel changes or release approval is implied.",
+  "needle_observations": [
+    {
+      "case": "lc_8k_greedy_off1",
+      "thinking": false,
+      "mode": "greedy",
+      "expected": "ef36be37",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_8k_sampled_s42_off7",
+      "thinking": false,
+      "mode": "sampled",
+      "expected": "ef327381",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_32k_greedy_off7",
+      "thinking": false,
+      "mode": "greedy",
+      "expected": "bcdcd381",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_32k_sampled_s43_off15",
+      "thinking": false,
+      "mode": "sampled",
+      "expected": "bcd1c539",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_64k_greedy_off15",
+      "thinking": false,
+      "mode": "greedy",
+      "expected": "79b84539",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_64k_sampled_s137_off0",
+      "thinking": false,
+      "mode": "sampled",
+      "expected": "79b10000",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_128k_greedy_off0",
+      "thinking": false,
+      "mode": "greedy",
+      "expected": "f3620000",
+      "serial_hit": false,
+      "mtp_hit": false
+    },
+    {
+      "case": "lc_128k_sampled_s2026_off1",
+      "thinking": false,
+      "mode": "sampled",
+      "expected": "f3629e37",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_8k_greedy_off1",
+      "thinking": true,
+      "mode": "greedy",
+      "expected": "ef36be37",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_8k_sampled_s42_off7",
+      "thinking": true,
+      "mode": "sampled",
+      "expected": "ef327381",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_32k_greedy_off7",
+      "thinking": true,
+      "mode": "greedy",
+      "expected": "bcdcd381",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_32k_sampled_s43_off15",
+      "thinking": true,
+      "mode": "sampled",
+      "expected": "bcd1c539",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_64k_greedy_off15",
+      "thinking": true,
+      "mode": "greedy",
+      "expected": "79b84539",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_64k_sampled_s137_off0",
+      "thinking": true,
+      "mode": "sampled",
+      "expected": "79b10000",
+      "serial_hit": true,
+      "mtp_hit": true
+    },
+    {
+      "case": "lc_128k_greedy_off0",
+      "thinking": true,
+      "mode": "greedy",
+      "expected": "f3620000",
+      "serial_hit": false,
+      "mtp_hit": false
+    },
+    {
+      "case": "lc_128k_sampled_s2026_off1",
+      "thinking": true,
+      "mode": "sampled",
+      "expected": "f3629e37",
+      "serial_hit": true,
+      "mtp_hit": true
+    }
+  ]
+}

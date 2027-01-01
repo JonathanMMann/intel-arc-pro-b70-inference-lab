@@ -1,0 +1,53 @@
+{
+  "decision": "Rejected both tuning variants; standard updated-engine cache policy and --spec3 retained. Same IQ4_XS throughout.",
+  "groups": {
+    "engine0193-cache-sort": {
+      "all_decode_tokens_per_second": [
+        17.2490760351221,
+        28.787411421949834,
+        31.120027126762185
+      ],
+      "warm_median": 29.95371927435601,
+      "source_sha256": {
+        "results.json": "331280a4ee8218c14dd380955ee82ac227300e196c4ac8a18e173858d1c8d0db",
+        "traffic.jsonl": "9e7b6215357bd00b2780a22d5abebdea52f05f349ca45571353f0085519a0aca"
+      }
+    },
+    "engine0193-cache-code": {
+      "all_decode_tokens_per_second": [
+        19.366873595964954,
+        29.591069826324613,
+        31.371674184589462
+      ],
+      "warm_median": 30.48137200545704,
+      "source_sha256": {
+        "results.json": "0a6ff029fda7c70a151c5ee527c2a76bf357aa1e8b63a23ad428b434953227aa",
+        "traffic.jsonl": "565f8f40617930b382a10e27a1b78ade1765130ecaf57132e736f433b1a2787b"
+      }
+    },
+    "engine0193-mtp2-sort": {
+      "all_decode_tokens_per_second": [
+        15.60547835299622,
+        28.513053948293322,
+        28.986787536874182
+      ],
+      "warm_median": 28.749920742583754,
+      "source_sha256": {
+        "results.json": "b52f7ab40bcb93ae34f03b9712dcefa2293d3fa37faeb80120fc513ca2107edb",
+        "traffic.jsonl": "3088ad561028c183559bb4151d2ff3e67b261470d75de2185651e6c9d3a96fc3"
+      }
+    },
+    "engine0193-mtp2-code": {
+      "all_decode_tokens_per_second": [
+        16.901149820298333,
+        26.738233577325417,
+        28.96919540795831
+      ],
+      "warm_median": 27.853714492641863,
+      "source_sha256": {
+        "results.json": "3c2ab4a4c2b1d20578f40f4b04cd4e465e8d936989575894e57b873a6da26456",
+        "traffic.jsonl": "3fc666fb5b1a0546fd062bd4bb583458c850c32c6b75d93760f67e031807f68c"
+      }
+    }
+  }
+}

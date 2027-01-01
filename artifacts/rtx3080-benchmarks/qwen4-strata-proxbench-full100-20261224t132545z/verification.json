@@ -1,0 +1,46 @@
+{
+  "complete_matrix": true,
+  "errors": [],
+  "expected_full_trials": 100,
+  "expected_trials": 100,
+  "observed_backends": {
+    "strata-native": 100
+  },
+  "observed_contexts": {
+    "100k": 50,
+    "32k": 50
+  },
+  "observed_models": {
+    "qwen4-35b-a3b-ud-iq4_xs": 100
+  },
+  "observed_reasoning": {
+    "minimal": 50,
+    "off": 50
+  },
+  "observed_sampling_profiles": {
+    "historical-shared": 100
+  },
+  "observed_scenarios": {
+    "docker_dns_proxmox": 20,
+    "docker_nginx_stale_upstream": 20,
+    "postgres_pool_exhaustion": 20,
+    "proxmox_vlan_drift": 20,
+    "systemd_postgres_startup": 20
+  },
+  "raw_responses": 2814,
+  "requests_with_tool_choice_auto": 2814,
+  "sampling": {
+    "max_tokens": 1024,
+    "min_p": 0.0,
+    "presence_penalty": 0.0,
+    "repetition_penalty": 1.0,
+    "temperature": 0.2,
+    "top_k": 20,
+    "top_p": 0.95
+  },
+  "scenario_inventory": 5,
+  "serial_execution_required": true,
+  "trace_files": 100,
+  "unique_trials": 100,
+  "valid": true
+}

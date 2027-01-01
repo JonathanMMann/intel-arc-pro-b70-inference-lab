@@ -1,0 +1,10 @@
+{
+  "at": "2026-12-27T16:50:04.090889+00:00",
+  "ok": true,
+  "experts_checked": 10240,
+  "layers": 40,
+  "bytes_checked": 17448304640,
+  "comparison": "Every gate/up/down byte of all experts equals the unchanged source GGUF; no expert requantization",
+  "source_expert_sha256": "e077e3404ae5232dcd9c30bcb6917701ddc6846583a9199a20b5b4a3905d8e68",
+  "experts_bin_sha256": "e077e3404ae5232dcd9c30bcb6917701ddc6846583a9199a20b5b4a3905d8e68"
+}

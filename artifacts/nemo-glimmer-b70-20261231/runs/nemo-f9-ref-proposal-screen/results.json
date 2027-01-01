@@ -1,0 +1,518 @@
+[
+  {
+    "profile": "nemo-f9-ref-524288.json",
+    "returncode": 0,
+    "elapsed_s": 148.63683906599908,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 125.10712384616235,
+      "min_decode_tps": 109.4756511450299,
+      "max_decode_tps": 146.5367603012808,
+      "pooled_decode_tps": 125.35571197750896,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 116.3838157046205,
+        "code": 127.43422493580276,
+        "ops": 128.0665487801137,
+        "prose": 113.34924184990658
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 134.923301341933,
+          "ttft_s": 0.9046693260024767,
+          "effective_prefill_tps": 4503.302900742814,
+          "server_prefill_tps": 4620.61
+        },
+        "code-depth-32768": {
+          "decode_tps": 115.65309686746986,
+          "ttft_s": 7.361596198999905,
+          "effective_prefill_tps": 4446.7258343302165,
+          "server_prefill_tps": 4462.33
+        },
+        "code-depth-102400": {
+          "decode_tps": 112.10051626400193,
+          "ttft_s": 25.44772920100513,
+          "effective_prefill_tps": 4022.9522717475475,
+          "server_prefill_tps": 4027.4
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-vocab16384.json",
+    "returncode": 0,
+    "elapsed_s": 151.0881889989978,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 122.58827588861335,
+      "min_decode_tps": 101.22647209889364,
+      "max_decode_tps": 135.9436203612866,
+      "pooled_decode_tps": 122.20482141104152,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 115.89684342308885,
+        "code": 128.52532820679025,
+        "ops": 123.38321737659936,
+        "prose": 111.66434956948778
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 141.67188387488224,
+          "ttft_s": 0.9019538600041415,
+          "effective_prefill_tps": 4516.860762679472,
+          "server_prefill_tps": 4634.29
+        },
+        "code-depth-32768": {
+          "decode_tps": 119.80116921128042,
+          "ttft_s": 7.34920063699974,
+          "effective_prefill_tps": 4454.2259242719265,
+          "server_prefill_tps": 4471.44
+        },
+        "code-depth-102400": {
+          "decode_tps": 117.80211713832396,
+          "ttft_s": 25.472867477001273,
+          "effective_prefill_tps": 4018.9821618014334,
+          "server_prefill_tps": 4023.5
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-vocab8192.json",
+    "returncode": 0,
+    "elapsed_s": 153.10980206599925,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 119.31740718554383,
+      "min_decode_tps": 105.16723103853137,
+      "max_decode_tps": 140.9616300834981,
+      "pooled_decode_tps": 121.05640494989186,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 112.32271010097675,
+        "code": 132.6143321619538,
+        "ops": 119.62903931082384,
+        "prose": 112.60713403060434
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 130.41600342545124,
+          "ttft_s": 0.9052103889989667,
+          "effective_prefill_tps": 4500.611183335249,
+          "server_prefill_tps": 4618.54
+        },
+        "code-depth-32768": {
+          "decode_tps": 121.13788393993812,
+          "ttft_s": 7.36941939600365,
+          "effective_prefill_tps": 4442.005297968495,
+          "server_prefill_tps": 4459.97
+        },
+        "code-depth-102400": {
+          "decode_tps": 107.69121636831186,
+          "ttft_s": 25.466883739994955,
+          "effective_prefill_tps": 4019.9264678474665,
+          "server_prefill_tps": 4024.42
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-mtp2.json",
+    "returncode": 0,
+    "elapsed_s": 153.34946691300138,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 120.66246430625087,
+      "min_decode_tps": 107.90773512680953,
+      "max_decode_tps": 133.6991459531951,
+      "pooled_decode_tps": 121.50022263098332,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 113.07945346387339,
+        "code": 129.48928256229803,
+        "ops": 120.15983377038988,
+        "prose": 115.46782771876835
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 118.17462501159424,
+          "ttft_s": 0.9018413730009343,
+          "effective_prefill_tps": 4517.424152368955,
+          "server_prefill_tps": 4624.84
+        },
+        "code-depth-32768": {
+          "decode_tps": 115.00045127894819,
+          "ttft_s": 7.353305839002132,
+          "effective_prefill_tps": 4451.739219980853,
+          "server_prefill_tps": 4466.59
+        },
+        "code-depth-102400": {
+          "decode_tps": 100.80264138705658,
+          "ttft_s": 25.46470952600066,
+          "effective_prefill_tps": 4020.2696950252007,
+          "server_prefill_tps": 4024.34
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-copy0.json",
+    "returncode": 0,
+    "elapsed_s": 151.23947745099576,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 124.4990763619486,
+      "min_decode_tps": 110.02725984793692,
+      "max_decode_tps": 136.0373638635316,
+      "pooled_decode_tps": 123.4823019132798,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 115.86279222949557,
+        "code": 130.87023413272632,
+        "ops": 128.42382400855814,
+        "prose": 112.62026112989693
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 133.20306980235256,
+          "ttft_s": 0.901070713000081,
+          "effective_prefill_tps": 4521.287776001253,
+          "server_prefill_tps": 4638.97
+        },
+        "code-depth-32768": {
+          "decode_tps": 115.76028205292909,
+          "ttft_s": 7.361288717998832,
+          "effective_prefill_tps": 4446.911574050992,
+          "server_prefill_tps": 4462.63
+        },
+        "code-depth-102400": {
+          "decode_tps": 114.65355803008087,
+          "ttft_s": 25.44636042100319,
+          "effective_prefill_tps": 4023.1686695556123,
+          "server_prefill_tps": 4027.58
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-262144.json",
+    "returncode": 0,
+    "elapsed_s": 149.74618856699817,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 125.57171737930261,
+      "min_decode_tps": 110.31121910812944,
+      "max_decode_tps": 146.9960568306973,
+      "pooled_decode_tps": 125.82759678385938,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 117.08127874011814,
+        "code": 127.51507893827785,
+        "ops": 128.74680770685575,
+        "prose": 114.05776324214517
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 135.4493451272032,
+          "ttft_s": 0.8926266510025016,
+          "effective_prefill_tps": 4564.058215631949,
+          "server_prefill_tps": 4683.72
+        },
+        "code-depth-32768": {
+          "decode_tps": 115.96598154043188,
+          "ttft_s": 7.343733183995937,
+          "effective_prefill_tps": 4457.542121946748,
+          "server_prefill_tps": 4473.45
+        },
+        "code-depth-102400": {
+          "decode_tps": 112.40670262650671,
+          "ttft_s": 25.47719781399792,
+          "effective_prefill_tps": 4018.2990589236692,
+          "server_prefill_tps": 4022.7
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-1048576.json",
+    "returncode": 0,
+    "elapsed_s": 153.1981134250018,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 122.32787749306779,
+      "min_decode_tps": 106.81000313245791,
+      "max_decode_tps": 144.1355018993915,
+      "pooled_decode_tps": 122.09597704138525,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 112.8058408680302,
+        "code": 124.37525957238513,
+        "ops": 125.76737920131937,
+        "prose": 109.6303492637352
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 132.43607997993902,
+          "ttft_s": 0.9358090140012791,
+          "effective_prefill_tps": 4353.452402195424,
+          "server_prefill_tps": 4468.11
+        },
+        "code-depth-32768": {
+          "decode_tps": 114.23927982872992,
+          "ttft_s": 7.467891420004889,
+          "effective_prefill_tps": 4383.432773581832,
+          "server_prefill_tps": 4399.56
+        },
+        "code-depth-102400": {
+          "decode_tps": 110.9146021741406,
+          "ttft_s": 25.59690114499972,
+          "effective_prefill_tps": 3999.507573986106,
+          "server_prefill_tps": 4004.17
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-rule0.json",
+    "returncode": 0,
+    "elapsed_s": 152.85870343600254,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 125.26340269907081,
+      "min_decode_tps": 107.39209981053253,
+      "max_decode_tps": 141.57788000337058,
+      "pooled_decode_tps": 123.9942814847536,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 116.11883840060739,
+        "code": 132.7521846229711,
+        "ops": 129.00642876400454,
+        "prose": 113.88733134484929
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 132.64583225190802,
+          "ttft_s": 0.911045512999408,
+          "effective_prefill_tps": 4471.7853739132,
+          "server_prefill_tps": 4586.26
+        },
+        "code-depth-32768": {
+          "decode_tps": 115.21081649455296,
+          "ttft_s": 7.370527975996083,
+          "effective_prefill_tps": 4441.337188680307,
+          "server_prefill_tps": 4457.09
+        },
+        "code-depth-102400": {
+          "decode_tps": 114.46122119276765,
+          "ttft_s": 25.484965398994973,
+          "effective_prefill_tps": 4017.0743180227064,
+          "server_prefill_tps": 4021.53
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-mtp1.json",
+    "returncode": 0,
+    "elapsed_s": 159.75478099199972,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 112.42685487686529,
+      "min_decode_tps": 97.59003205323629,
+      "max_decode_tps": 124.0449036716235,
+      "pooled_decode_tps": 112.56730245363265,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 108.28282273749076,
+        "code": 119.6460078287198,
+        "ops": 116.21374651394012,
+        "prose": 101.56326010956462
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 114.53637086684903,
+          "ttft_s": 0.9017896489967825,
+          "effective_prefill_tps": 4517.683258542853,
+          "server_prefill_tps": 4615.22
+        },
+        "code-depth-32768": {
+          "decode_tps": 109.03067347859412,
+          "ttft_s": 7.361471796997648,
+          "effective_prefill_tps": 4446.800979846294,
+          "server_prefill_tps": 4460.15
+        },
+        "code-depth-102400": {
+          "decode_tps": 106.53412577203267,
+          "ttft_s": 25.484478032994957,
+          "effective_prefill_tps": 4017.151140684705,
+          "server_prefill_tps": 4020.95
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-uncompressed.json",
+    "returncode": 0,
+    "elapsed_s": 148.59282272999553,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 127.92154216921902,
+      "min_decode_tps": 112.68204732955567,
+      "max_decode_tps": 149.9584341485735,
+      "pooled_decode_tps": 128.33197174789316,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 119.39088790470144,
+        "code": 130.22398033305114,
+        "ops": 131.29585989029368,
+        "prose": 116.10340417573927
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 136.8474481122677,
+          "ttft_s": 0.9103886490047444,
+          "effective_prefill_tps": 4475.011858346192,
+          "server_prefill_tps": 4589.11
+        },
+        "code-depth-32768": {
+          "decode_tps": 117.46784556744143,
+          "ttft_s": 7.420487630995922,
+          "effective_prefill_tps": 4411.435154647183,
+          "server_prefill_tps": 4426.9
+        },
+        "code-depth-102400": {
+          "decode_tps": 113.9279917559093,
+          "ttft_s": 25.62268218400277,
+          "effective_prefill_tps": 3995.483348106182,
+          "server_prefill_tps": 3999.86
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-262k-uncompressed.json",
+    "returncode": 0,
+    "elapsed_s": 145.80261971900472,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 128.86148534529735,
+      "min_decode_tps": 113.59278170237887,
+      "max_decode_tps": 150.52418979812074,
+      "pooled_decode_tps": 129.19225185375294,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 120.37759663831318,
+        "code": 130.7501313223192,
+        "ops": 132.02295798828817,
+        "prose": 117.255665271013
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 137.49606048573042,
+          "ttft_s": 0.8986785130036878,
+          "effective_prefill_tps": 4533.323030483184,
+          "server_prefill_tps": 4651.01
+        },
+        "code-depth-32768": {
+          "decode_tps": 117.953457832235,
+          "ttft_s": 7.386966261001362,
+          "effective_prefill_tps": 4431.453839558015,
+          "server_prefill_tps": 4446.96
+        },
+        "code-depth-102400": {
+          "decode_tps": 114.33058838635984,
+          "ttft_s": 25.62583981699572,
+          "effective_prefill_tps": 3994.991021995784,
+          "server_prefill_tps": 3999.27
+        }
+      }
+    }
+  },
+  {
+    "profile": "nemo-f9-ref-uncompressed-wide64k.json",
+    "returncode": 0,
+    "elapsed_s": 147.84738928799925,
+    "fresh": {
+      "measured": 18,
+      "median_decode_tps": 127.90520227518283,
+      "min_decode_tps": 112.69456902314023,
+      "max_decode_tps": 149.93832951404994,
+      "pooled_decode_tps": 128.31960927164715,
+      "all_cached_tokens_zero": true,
+      "all_fixed_output_length": true,
+      "domains": {
+        "chat": 119.37563533800096,
+        "code": 130.19021276690523,
+        "ops": 131.361815345918,
+        "prose": 116.08146111535154
+      }
+    },
+    "depth": {
+      "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+      "groups": {
+        "code-depth-4096": {
+          "decode_tps": 136.82885377265737,
+          "ttft_s": 0.9070911329981755,
+          "effective_prefill_tps": 4491.279709166989,
+          "server_prefill_tps": 4606.27
+        },
+        "code-depth-32768": {
+          "decode_tps": 117.40544061605824,
+          "ttft_s": 7.218464567995397,
+          "effective_prefill_tps": 4534.897926234563,
+          "server_prefill_tps": 4551.44
+        },
+        "code-depth-102400": {
+          "decode_tps": 113.85211468504161,
+          "ttft_s": 25.245509013002447,
+          "effective_prefill_tps": 4055.1767028057457,
+          "server_prefill_tps": 4059.75
+        }
+      }
+    }
+  }
+]

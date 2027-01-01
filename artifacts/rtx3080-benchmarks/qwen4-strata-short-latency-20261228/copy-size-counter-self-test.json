@@ -1,0 +1,40 @@
+{
+  "at": "2026-12-28T15:28:53.898331+00:00",
+  "ok": true,
+  "scope": "CPU-only mocked CUDA ABI/counter test; all8 exact size boundaries, alias nesting and failed calls; no GPU or engine used.",
+  "base_bytes": [
+    0,
+    91553860,
+    16,
+    8,
+    0
+  ],
+  "base_calls": [
+    0,
+    10,
+    1,
+    1,
+    0
+  ],
+  "failed_calls": 1,
+  "size_bin_bytes": [
+    68,
+    65536,
+    262144,
+    1048576,
+    2097152,
+    4194304,
+    16777216,
+    67108864
+  ],
+  "size_bin_calls": [
+    3,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ]
+}

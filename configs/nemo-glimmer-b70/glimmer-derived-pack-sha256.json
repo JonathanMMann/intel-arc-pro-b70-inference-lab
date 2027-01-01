@@ -1,0 +1,318 @@
+{
+  "schema": "glimmer-derived-pack-sha256-v1",
+  "official_int4_revision": "a40eef960bfbb0afd41ced4ba1fc168f46d968bf",
+  "recipe_revision": "b7b277cd4e1c14b7ece198c6bb799db77116b066",
+  "files": [
+    {
+      "path": "chat_template.jinja",
+      "bytes": 17034,
+      "sha256": "ea996e9c9830d740c1527fbd51a3dd88ef2633bbfce9a6e969b2d617af5f5be3"
+    },
+    {
+      "path": "config.json",
+      "bytes": 5428,
+      "sha256": "b528fab55c1add21d3620bd6cb65b5e84d132db9930d1be86ad51563885f2711"
+    },
+    {
+      "path": "generation_config.json",
+      "bytes": 178,
+      "sha256": "2d4f50d0d337945659503d0f6398e624cb38b7d43f9efb61272dac9851c6cff9"
+    },
+    {
+      "path": "model-norms.safetensors",
+      "bytes": 2810512,
+      "sha256": "3f9e3bb0af91576e5bc585850bdde98dddc6fbc3a1244eafe56223c3b4f41742"
+    },
+    {
+      "path": "model.safetensors.index.json",
+      "bytes": 19538,
+      "sha256": "db7b388beeb774808bf1e17fb0f8c6be6fe5411aae44827683786c9b0c4b74a9"
+    },
+    {
+      "path": "qat/embed.bin",
+      "bytes": 693428736,
+      "sha256": "3382b48054a78d59629383a58c111beecb68cf621903a022ec48bb1f631f6876"
+    },
+    {
+      "path": "qat/head.bin",
+      "bytes": 693428736,
+      "sha256": "4451fd7b1e97eb76d99e53eca9659a680fe1488d8812a7075516f21cce81a3a6"
+    },
+    {
+      "path": "qat/layer-000.bin",
+      "bytes": 249520128,
+      "sha256": "0222daad268726c23e4b94857254c00b660fb416dc32d619e0f5ca0a33b6a65a"
+    },
+    {
+      "path": "qat/layer-001.bin",
+      "bytes": 249520128,
+      "sha256": "de4c1ad45883a5c2882c823df7b568d4c010f756fd946bc525db5a06f1d047ad"
+    },
+    {
+      "path": "qat/layer-002.bin",
+      "bytes": 249520128,
+      "sha256": "3ebccbb2c18b3f6d91bd8ccb25c4858358bcdd386cf91032862f952b0b4a8375"
+    },
+    {
+      "path": "qat/layer-003.bin",
+      "bytes": 249520128,
+      "sha256": "03e8eba04c59c91122147b72f1ae9381082c75c60f5462a6655bf76a0c01c0e2"
+    },
+    {
+      "path": "qat/layer-004.bin",
+      "bytes": 249520128,
+      "sha256": "6379bcc1b7dca0097186bac46f3cf1a1854783c1c766ef054805826175101fdf"
+    },
+    {
+      "path": "qat/layer-005.bin",
+      "bytes": 249520128,
+      "sha256": "e1467d8ec6c5e0ccf2e9d9dc2fe23391303411c42724f1bc91b4b86834900413"
+    },
+    {
+      "path": "qat/layer-006.bin",
+      "bytes": 249520128,
+      "sha256": "f3ec6e8a2e11235432e2fbc78a81b938904627a412273d4591ccd1b081e8e706"
+    },
+    {
+      "path": "qat/layer-007.bin",
+      "bytes": 249520128,
+      "sha256": "66505d2d487febf9b4f1745c5813f222eb1e97157dd9264bc867516d511a4e50"
+    },
+    {
+      "path": "qat/layer-008.bin",
+      "bytes": 249520128,
+      "sha256": "cab646a39fbe7d0f19e6c5f1e08c9bb5c898a4603d16380174156f4f4d8eff4c"
+    },
+    {
+      "path": "qat/layer-009.bin",
+      "bytes": 249520128,
+      "sha256": "b6ba14550c0509aa44482e0253ea88adddaceacfedb4280d21d640b81921eed8"
+    },
+    {
+      "path": "qat/layer-010.bin",
+      "bytes": 249520128,
+      "sha256": "3bbf8507e6c73e84ea17937895e66421e9b5c9c324ebe1a79610996e6cf91e98"
+    },
+    {
+      "path": "qat/layer-011.bin",
+      "bytes": 249520128,
+      "sha256": "bff853aba880bce58c2fee384b8f270a5f4353a6fadeff565ddc2a512a6f8988"
+    },
+    {
+      "path": "qat/layer-012.bin",
+      "bytes": 249520128,
+      "sha256": "836cd27954678a8f198c63bf475583d8431dd5eea1ca8a800a46c8e6fe07713a"
+    },
+    {
+      "path": "qat/layer-013.bin",
+      "bytes": 249520128,
+      "sha256": "73afb4fe3e1594af5f26d9f6bd11bbbeed836f9dff48f7c4b74c95deb4561f18"
+    },
+    {
+      "path": "qat/layer-014.bin",
+      "bytes": 249520128,
+      "sha256": "56ff3ed39f982383a59ede63d7ec45e1d31972ab4b3f0c04922b4137f3a36530"
+    },
+    {
+      "path": "qat/layer-015.bin",
+      "bytes": 249520128,
+      "sha256": "e6526397e45e24620c56efd2e2549bec595a1c2cfff597a7f76401cf2485515a"
+    },
+    {
+      "path": "qat/layer-016.bin",
+      "bytes": 249520128,
+      "sha256": "60152f6dd01d4879489d3ccef8a0df80dfaf018539914bcabd1361ec262d6f79"
+    },
+    {
+      "path": "qat/layer-017.bin",
+      "bytes": 249520128,
+      "sha256": "488120311f0a68a774a9d8325d6075c587bfe423cde0d39a2c63be775e83a335"
+    },
+    {
+      "path": "qat/layer-018.bin",
+      "bytes": 249520128,
+      "sha256": "550d9dadd428da01f9d8f95ea2c3a3431ed592d599dd82ea3e9322df4aa475ee"
+    },
+    {
+      "path": "qat/layer-019.bin",
+      "bytes": 249520128,
+      "sha256": "1c082b33438f0d1a20779d91dc9f973238989151c027d8487595b387b449e117"
+    },
+    {
+      "path": "qat/layer-020.bin",
+      "bytes": 249520128,
+      "sha256": "804494113afa5995b3f3427b7ce3ffa9fd013f2a4055af5eaea2cebcaa848719"
+    },
+    {
+      "path": "qat/layer-021.bin",
+      "bytes": 249520128,
+      "sha256": "01555a0d734772be8207493449f20921518a3a975c97bf9457ce6163e25a9d49"
+    },
+    {
+      "path": "qat/layer-022.bin",
+      "bytes": 249520128,
+      "sha256": "528e25c3e60ea69af11977eede7bee1285f479393816fe3785521a70926fc015"
+    },
+    {
+      "path": "qat/layer-023.bin",
+      "bytes": 249520128,
+      "sha256": "c4c26fff4c9bd87ec689378bfb527a734e3f66c46adf56f32231420ddc8c42f7"
+    },
+    {
+      "path": "qat/layer-024.bin",
+      "bytes": 249520128,
+      "sha256": "caa32f67bbf6aeded2a6dc92bc5bb35f84118259fd79158e355c7f388a243dd7"
+    },
+    {
+      "path": "qat/layer-025.bin",
+      "bytes": 249520128,
+      "sha256": "64c97722dea2e66b0cbf25d27b28fb3d33a8572f15d55889957bff8cc2c73964"
+    },
+    {
+      "path": "qat/layer-026.bin",
+      "bytes": 249520128,
+      "sha256": "6a8449cab9197310918617e95e3f2ce17f77b4a3c2b72f2611dbb88e77ad46c8"
+    },
+    {
+      "path": "qat/layer-027.bin",
+      "bytes": 249520128,
+      "sha256": "1c685bb1cd1d8ff5775489b8ad3b9e7e34f745f4d0988bb6e899d5037c15a88b"
+    },
+    {
+      "path": "qat/layer-028.bin",
+      "bytes": 249520128,
+      "sha256": "83521907d4d72e58d12625569509de3d8313e20795820d4b55670f9734ba3eb4"
+    },
+    {
+      "path": "qat/layer-029.bin",
+      "bytes": 249520128,
+      "sha256": "01e428caeb13d77a42f4ed1b6c8c2560d88360b985e3f674865be6eecf54f219"
+    },
+    {
+      "path": "qat/layer-030.bin",
+      "bytes": 249520128,
+      "sha256": "6c46c53a77d1ad7187678fddd187a073414519b0132d31444d74bdac367415ba"
+    },
+    {
+      "path": "qat/layer-031.bin",
+      "bytes": 249520128,
+      "sha256": "a52e6fc4dbb4dcd07c7acb2d6d32f78bc6d5848abeba6bef88ad4fe54dd9ada5"
+    },
+    {
+      "path": "qat/layer-032.bin",
+      "bytes": 249520128,
+      "sha256": "0f552f4cbcae140fd1d72515c64eee648f5f3c80b5e0e711f3daca15bad51c34"
+    },
+    {
+      "path": "qat/layer-033.bin",
+      "bytes": 249520128,
+      "sha256": "c34563f7a21989c8b43074b675b0b5765db52d14eb39cd13e290d1961fbdff86"
+    },
+    {
+      "path": "qat/layer-034.bin",
+      "bytes": 249520128,
+      "sha256": "fcfc0dd26bfc29b89d6a26f191e29b375ddbb4a160d0e564676ef7170fb2f70f"
+    },
+    {
+      "path": "qat/layer-035.bin",
+      "bytes": 249520128,
+      "sha256": "dadb88fe20c99b91840df6a7f96bdb44806e61f46c8fe68cfeeea2ad2df39504"
+    },
+    {
+      "path": "qat/layer-036.bin",
+      "bytes": 249520128,
+      "sha256": "86f7b2ea8af67eaa428df44144cc10a6aec4e9c735c94e94c479fc917b3aa55c"
+    },
+    {
+      "path": "qat/layer-037.bin",
+      "bytes": 249520128,
+      "sha256": "b5ed034ba292436f53b264c4dcc448941d894d39f5b5a1d312da4c7a0cc671b2"
+    },
+    {
+      "path": "qat/layer-038.bin",
+      "bytes": 249520128,
+      "sha256": "f6bdd1a8477c854ef55e552b4ae1040346f37bb97d16893b5e14f2ef10aa9487"
+    },
+    {
+      "path": "qat/layer-039.bin",
+      "bytes": 249520128,
+      "sha256": "9c535a29f90c36bfcc60c62507af58fe32795d6910503f2670e0948fa541add4"
+    },
+    {
+      "path": "qat/layer-040.bin",
+      "bytes": 249520128,
+      "sha256": "fec8a3da7f7f35be6f0a28e366bea43e3aa1e1b14f9d60556ed55ae065bbd9e1"
+    },
+    {
+      "path": "qat/layer-041.bin",
+      "bytes": 249520128,
+      "sha256": "33aa5c72b1e2873cf3ad4ce8e18f6ac9c273852e18348204b92c3dc36860a0b1"
+    },
+    {
+      "path": "qat/layer-042.bin",
+      "bytes": 249520128,
+      "sha256": "07717cdb8c98fd9f157713610246a8127568bfea121944f4863d2a65fadb570c"
+    },
+    {
+      "path": "qat/layer-043.bin",
+      "bytes": 249520128,
+      "sha256": "3535dd2d9677713f961eb3f8c932b3ea98428e3ded093b3b7b55bf1ad7152dd3"
+    },
+    {
+      "path": "qat/layer-044.bin",
+      "bytes": 249520128,
+      "sha256": "5ac94a0e33bf9af080035ecf26af49443b57368ebc0a63715c76f23ee2c04069"
+    },
+    {
+      "path": "qat/layer-045.bin",
+      "bytes": 249520128,
+      "sha256": "5821b6a6f51ce0177d60950e80d01d338f262365bce067adfb8d1f8be516a272"
+    },
+    {
+      "path": "qat/layer-046.bin",
+      "bytes": 249520128,
+      "sha256": "41814202da269b1018cff6556e0710bf51bf3ab2a80d15db99531ec4a775567b"
+    },
+    {
+      "path": "qat/layer-047.bin",
+      "bytes": 249520128,
+      "sha256": "ee29c46b3fe27ff5e7b0f93c40472096a90ba512fe5f0eb2a44426abe9397977"
+    },
+    {
+      "path": "qat/layer-048.bin",
+      "bytes": 249520128,
+      "sha256": "639d9ddba1b3120c4be13ae406f2cf02547b6a6a034fd4e2b6e3d1afe22cdfb8"
+    },
+    {
+      "path": "qat/layer-049.bin",
+      "bytes": 249520128,
+      "sha256": "6ddeab03499d3a481c14ed85dd9f81a4426882c97c4af8cc89c42acea63089e5"
+    },
+    {
+      "path": "qat/layer-050.bin",
+      "bytes": 249520128,
+      "sha256": "c510633d41a699eb097b9a163038a342e35f1571a372c6833d3e6c18c754b481"
+    },
+    {
+      "path": "qat/layer-051.bin",
+      "bytes": 249520128,
+      "sha256": "9d8fbb8528e780f9eed70dfa469bde91ce2e3b252c9fe0cc6ae2aa7abaf518b5"
+    },
+    {
+      "path": "qat/norms.bin",
+      "bytes": 2782208,
+      "sha256": "383fb1cdba6e9d6a9b756d727be08ed9ae47bcea10c1800f2545907e178ed5ea"
+    },
+    {
+      "path": "tokenizer.json",
+      "bytes": 28129897,
+      "sha256": "c9dbee66967b58f31a7c27f723c3760da3526ccd0427578e8905b0abb0031c4d"
+    },
+    {
+      "path": "tokenizer_config.json",
+      "bytes": 79967,
+      "sha256": "69a5398d64dd4b539c8dda2cd66a36397950241d6846acd3e24c75ef3586137f"
+    }
+  ],
+  "note": "Hashes of the locally tested derived pack. Source checkpoint and GGUF checksums and repacking validation are recorded separately. No model data is embedded in this manifest."
+}

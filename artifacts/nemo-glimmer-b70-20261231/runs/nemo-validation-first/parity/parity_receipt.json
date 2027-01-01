@@ -1,0 +1,787 @@
+{
+  "harness_version": "hardened_parity_v1",
+  "meta": {
+    "family": "nemochonk",
+    "display_name": "Mistral 5 / NemoChonk (Nano 95B / Flash 422B)",
+    "suite_mode": "long_context",
+    "case_count": 8,
+    "max_seq": 196608,
+    "axes": [
+      "spec_vs_serial"
+    ],
+    "tp": 1,
+    "thinking_modes": [
+      false,
+      true
+    ],
+    "sampling": {
+      "temperature": 1.0,
+      "top_p": 1.0,
+      "top_k": 0,
+      "min_p": 0.005
+    },
+    "model": "/models/nemo-exl3-sc-3.12bpw",
+    "binary": "<WORKSPACE>/harness_docker.py",
+    "kernels": "/opt/xe-serve/kernels",
+    "timestamp_utc": "2026-12-31T03:42:07Z",
+    "context_depths": [
+      8192,
+      32768,
+      65536,
+      131072
+    ]
+  },
+  "summary": {
+    "all_passed": false,
+    "total": {
+      "passed": 8,
+      "failed": 8,
+      "total": 16
+    },
+    "greedy": {
+      "passed": 8,
+      "failed": 0,
+      "total": 8
+    },
+    "sampled": {
+      "passed": 0,
+      "failed": 8,
+      "total": 8
+    },
+    "thinking_off": {
+      "passed": 4,
+      "failed": 4,
+      "total": 8
+    },
+    "thinking_on": {
+      "passed": 4,
+      "failed": 4,
+      "total": 8
+    },
+    "per_axis": {
+      "spec_vs_serial": {
+        "passed": 8,
+        "failed": 8,
+        "total": 16
+      }
+    },
+    "per_depth": {
+      "8192": {
+        "passed": 2,
+        "failed": 2,
+        "total": 4
+      },
+      "32768": {
+        "passed": 2,
+        "failed": 2,
+        "total": 4
+      },
+      "65536": {
+        "passed": 2,
+        "failed": 2,
+        "total": 4
+      },
+      "131072": {
+        "passed": 2,
+        "failed": 2,
+        "total": 4
+      }
+    }
+  },
+  "results": [
+    {
+      "case_id": "lc_8k_greedy_off1",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 1,
+      "target_context_tokens": 8192,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 11872,
+      "prompt_tokens_cand": 11872,
+      "prompt_tokens_mod16": 0,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_8k_8192` is **`ef36be37`**.\n\n2. The two most frequent operations are:\n   - **`flush`**: 12 occurrences\n   - **`route`**: 12 occurrences\n\n   Other operations appear fewer times: `score` (11), `admit` (11), `merge` (11), `split` (11), `probe` (11), `drain` (11).\n\n   **Tie-breaking pseudocode rule:**\n   ```\n   counts = count_occurrences(operations)\n   max_count = max(counts.values())\n   candidates = [op for op, count in counts.items() if count == max_count]\n   top_two = sort(candidates, key=lambda op: op)[:2]  # alphabetical order\n   # Result: ['flush', 'route']\n   ```",
+        "completion_tokens": 186,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 11872,
+        "elapsed_ms": 5045.699509995757,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_8k_8192` is **`ef36be37`**.\n\n2. The two most frequent operations are:\n   - **`flush`**: 12 occurrences\n   - **`route`**: 12 occurrences\n\n   Other operations appear fewer times: `score` (11), `admit` (11), `merge` (11), `split` (11), `probe` (11), `drain` (11).\n\n   **Tie-breaking pseudocode rule:**\n   ```\n   counts = count_occurrences(operations)\n   max_count = max(counts.values())\n   candidates = [op for op, count in counts.items() if count == max_count]\n   top_two = sort(candidates, key=lambda op: op)[:2]  # alphabetical order\n   # Result: ['flush', 'route']\n   ```",
+        "completion_tokens": 186,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 11872,
+        "elapsed_ms": 4222.360034000303,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_8k_sampled_s42_off7",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 42,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 7,
+      "target_context_tokens": 8192,
+      "passed": false,
+      "failure_reasons": [
+        "content_diff@char_3",
+        "completion_tokens_mismatch(ref=171,cand=119)"
+      ],
+      "reasoning_diff": null,
+      "content_diff": {
+        "index": 3,
+        "ref_len": 842,
+        "cand_len": 610,
+        "ref_snippet": "1. `PK_s_8k_8192` is re",
+        "cand_snippet": "1. The exact value reco"
+      },
+      "prompt_tokens_ref": 11881,
+      "prompt_tokens_cand": 11881,
+      "prompt_tokens_mod16": 9,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. `PK_s_8k_8192` is recorded with audit value **`ef327381`** (status: verified).\n\n2. A split-KV attention kernel preserves reduction order by **canonicalizing the reduction independent of physical block boundaries**. Instead of reducing whatever tile happens to end first, it defines a fixed logical partition of the KV sequence (e.g., fixed tile size with a deterministic owner for each tail), computes per-block partials `(sum, sumsq, max)` in a consistent traversal order, and combines them through a fixed-order/tree reduction. Non-aligned block tails are handled by masking or padding to the logical tile and assigning residual tokens to a designated block, so the set and order of contributions remain identical regardless of how blocks are split. This makes the final result invariant to partitioning while still allowing parallelism.",
+        "completion_tokens": 171,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 11881,
+        "elapsed_ms": 4705.704126005003,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_s_8k_8192` is **`ef327381`**.\n\n2. A split-KV attention kernel keeps reduction order invariant across non-aligned block tails by assigning each key/value block a deterministic processing order and reducing its partial attention results independently before combining them. The final tail block is masked or padded so it contains only valid KV entries, ensuring it contributes exactly the same partial sum regardless of where the split occurs. A fixed merge tree or ordered accumulation of these partials then produces the same result, independent of block-boundary alignment.",
+        "completion_tokens": 119,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 11881,
+        "elapsed_ms": 3777.860504000273,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_32k_greedy_off7",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 7,
+      "target_context_tokens": 32768,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 47135,
+      "prompt_tokens_cand": 47135,
+      "prompt_tokens_mod16": 15,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_32k_32768` is **`bcdcd381`**.\n\n2. A split-KV attention kernel keeps reduction order invariant across non-aligned block tails by using a **fixed, deterministic reduction schedule** rather than depending on physical block boundaries. The key sequence is processed in a canonical logical order, and each KV block computes partial attention results—typically partial sums and normalizers—using the same mathematical operations. When blocks are combined, the partials are merged in a predetermined order, such as by block index or through a fixed tree reduction.\n\nFor non-aligned tails, the final partial block is handled explicitly: it contributes only the valid tokens, with padding or masking excluded from the reduction. The merge still follows the same logical order, so changing the split point or block size does not change the mathematical reduction sequence. In practice, this means the kernel preserves invariance by separating **logical token order",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47135,
+        "elapsed_ms": 13336.051746999146,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_32k_32768` is **`bcdcd381`**.\n\n2. A split-KV attention kernel keeps reduction order invariant across non-aligned block tails by using a **fixed, deterministic reduction schedule** rather than depending on physical block boundaries. The key sequence is processed in a canonical logical order, and each KV block computes partial attention results—typically partial sums and normalizers—using the same mathematical operations. When blocks are combined, the partials are merged in a predetermined order, such as by block index or through a fixed tree reduction.\n\nFor non-aligned tails, the final partial block is handled explicitly: it contributes only the valid tokens, with padding or masking excluded from the reduction. The merge still follows the same logical order, so changing the split point or block size does not change the mathematical reduction sequence. In practice, this means the kernel preserves invariance by separating **logical token order",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47135,
+        "elapsed_ms": 13063.509136998618,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_32k_sampled_s43_off15",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 43,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 15,
+      "target_context_tokens": 32768,
+      "passed": false,
+      "failure_reasons": [
+        "content_diff@char_3",
+        "completion_tokens_mismatch(ref=114,cand=192)",
+        "finish_reason_mismatch(ref='stop',cand='length')"
+      ],
+      "reasoning_diff": null,
+      "content_diff": {
+        "index": 3,
+        "ref_len": 448,
+        "cand_len": 796,
+        "ref_snippet": "1. `bcd1c539`\n2. - Pref",
+        "cand_snippet": "1. The exact value reco"
+      },
+      "prompt_tokens_ref": 47108,
+      "prompt_tokens_cand": 47108,
+      "prompt_tokens_mod16": 4,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. `bcd1c539`\n2. - Prefix-cache key validation uses exact `audit_key`/`audit_value` matching, so a mismatch (`PK_s_32k_32768` → `bcd1c539`) is detected before reuse.\n- Sparse-indexer depth gating relies on `note=..._at_depth_32768` to accept or reject entries based on depth.\n- The two mechanisms differ: key validation checks value integrity, while depth gating checks positional eligibility; both must pass for safe partition-boundary invariance.",
+        "completion_tokens": 114,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 47108,
+        "elapsed_ms": 12285.741646999668,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_s_32k_32768` is **`bcd1c539`** (REC 000667, status `verified`).\n\n2. **Compare prefix-cache key validation against sparse-indexer depth gating:**\n   - **Prefix-cache key validation:** Uses an exact key/value pair (`PK_s_32k_32768` → `bcd1c539`) with a `verified` status to confirm identity and integrity of the cached partition entry.\n   - **Sparse-indexer depth gating:** Indexer operations (`op=probe`) are gated by a partition boundary/depth threshold (`depth=32768`, offset mod 16 = 15), controlling which blocks are admitted based on positional depth rather than matching a stored value.\n   - **Key difference:** Prefix-cache validation is an exact-match lookup against a stored key/value, whereas sparse-indexer depth gating is a threshold-based filter on",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47108,
+        "elapsed_ms": 12683.160319000308,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_64k_greedy_off15",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 15,
+      "target_context_tokens": 65536,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 94859,
+      "prompt_tokens_cand": 94859,
+      "prompt_tokens_mod16": 11,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_64k_65536` is **`79b84539`**.\n\n2. - **Prefix-cache key validation** confirms that a cache key maps to one exact stored value, preserving correctness across partition boundaries.\n- **Sparse-indexer depth gating** uses depth thresholds to decide which index entries are examined, reducing work without scanning everything.\n- **Key distinction:** key validation checks *exact identity*, while depth gating controls *search scope*; neither alone guarantees the other.",
+        "completion_tokens": 107,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 94859,
+        "elapsed_ms": 25139.807254003244,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_g_64k_65536` is **`79b84539`**.\n\n2. - **Prefix-cache key validation** confirms that a cache key maps to one exact stored value, preserving correctness across partition boundaries.\n- **Sparse-indexer depth gating** uses depth thresholds to decide which index entries are examined, reducing work without scanning everything.\n- **Key distinction:** key validation checks *exact identity*, while depth gating controls *search scope*; neither alone guarantees the other.",
+        "completion_tokens": 107,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 94859,
+        "elapsed_ms": 25029.895907995524,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_64k_sampled_s137_off0",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 137,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 0,
+      "target_context_tokens": 65536,
+      "passed": false,
+      "failure_reasons": [
+        "content_diff@char_3",
+        "completion_tokens_mismatch(ref=192,cand=171)",
+        "finish_reason_mismatch(ref='length',cand='stop')"
+      ],
+      "reasoning_diff": null,
+      "content_diff": {
+        "index": 3,
+        "ref_len": 918,
+        "cand_len": 774,
+        "ref_snippet": "1. **Exact value for `P",
+        "cand_snippet": "1. The exact value reco"
+      },
+      "prompt_tokens_ref": 94882,
+      "prompt_tokens_cand": 94882,
+      "prompt_tokens_mod16": 2,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. **Exact value for `PK_s_64k_65536`:** `79b10000`\n\n2. **Three invariants required to preserve bit-exact output between M=1 decode and M>1 verify:**\n\n   - **Partition-boundary invariance:** The KV partition boundaries across split KV blocks must be identical regardless of the number of partitions M. Splitting/merging KV blocks must not change token positions, sequence boundaries, or block alignment; every partition must reconstruct the same original KV sequence as the M=1 case.\n\n   - **Numerical/reduction invariance:** All operations that combine results across partitions (e.g., attention score aggregation, softmax denominator/numerator accumulation, score merges) must produce bit-identical results to the single-pass M=1 computation. This requires deterministic, order-fixed reduction semantics (e.g., fixed accumulation order, identical precision, no nondeterministic parallel reductions) so floating-point",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 94882,
+        "elapsed_ms": 26313.096208999923,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_s_64k_65536` is **`79b10000`**.\n\n2. Three invariants required to preserve bit-exact output between M=1 decode and M>1 verify:\n   - **Partition-boundary invariance:** the KV-block split boundaries must not change attention numerics; results must match the single-block decode.\n   - **Bit-exact reduction order:** reductions and floating-point operations must follow a deterministic, identical order (e.g., no reassociation or nondeterministic summation) across M=1 and M>1.\n   - **Identical state and input semantics:** the same KV cache contents, model weights, parameters (including precision/dtypes), and per-token inputs must be used, with any partition metadata handled consistently so each token sees exactly the same logical inputs.",
+        "completion_tokens": 171,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 94882,
+        "elapsed_ms": 25614.37097399903,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_128k_greedy_off0",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 0,
+      "target_context_tokens": 131072,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 188268,
+      "prompt_tokens_cand": 188268,
+      "prompt_tokens_mod16": 12,
+      "ref": {
+        "reasoning_content": "",
+        "content": "RECORD 002625 | audit_key=PK_g_128k_131072 | audit_value=f362000 | status=verified\n\n1. The exact value recorded for `PK_g_128k_131072` is **`f362000`**.\n\n2. Three invariants required to preserve bit-exact output between M=1 decode and M>1 verify:\n   - **Partition boundary invariance:** KV blocks must be split at identical, precomputed boundaries (aligned to the same block size), so the M>1 verify path sees exactly the same tokens/KV layout as the M=1 decode path.\n   - **Deterministic reduction/order invariance:** All cross-block reductions (e.g., attention softmax denominators, log-sum-exp accumulation, and any merge of partial results) must be performed in a fixed, order-independent manner so that floating-point results are bit-identical regardless of how work is partitioned across blocks.\n",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188268,
+        "elapsed_ms": 56425.62939100026,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "RECORD 002625 | audit_key=PK_g_128k_131072 | audit_value=f362000 | status=verified\n\n1. The exact value recorded for `PK_g_128k_131072` is **`f362000`**.\n\n2. Three invariants required to preserve bit-exact output between M=1 decode and M>1 verify:\n   - **Partition boundary invariance:** KV blocks must be split at identical, precomputed boundaries (aligned to the same block size), so the M>1 verify path sees exactly the same tokens/KV layout as the M=1 decode path.\n   - **Deterministic reduction/order invariance:** All cross-block reductions (e.g., attention softmax denominators, log-sum-exp accumulation, and any merge of partial results) must be performed in a fixed, order-independent manner so that floating-point results are bit-identical regardless of how work is partitioned across blocks.\n",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188268,
+        "elapsed_ms": 56026.72140300274,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_128k_sampled_s2026_off1",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 2026,
+      "thinking": false,
+      "max_tokens": 192,
+      "tile_offset_target": 1,
+      "target_context_tokens": 131072,
+      "passed": false,
+      "failure_reasons": [
+        "content_diff@char_3",
+        "completion_tokens_mismatch(ref=134,cand=176)"
+      ],
+      "reasoning_diff": null,
+      "content_diff": {
+        "index": 3,
+        "ref_len": 483,
+        "cand_len": 653,
+        "ref_snippet": "1. The exact value reco",
+        "cand_snippet": "1. **Exact value for `P"
+      },
+      "prompt_tokens_ref": 188263,
+      "prompt_tokens_cand": 188263,
+      "prompt_tokens_mod16": 7,
+      "ref": {
+        "reasoning_content": "",
+        "content": "1. The exact value recorded for `PK_s_128k_131072` is **`f3629e37`**.\n\n2. The two most frequent operations are:\n   - **`flush`** — 168 occurrences\n   - **`route`** — 84 occurrences\n\n   (Tie-breaking pseudocode rule:)\n   ```text\n   counts = count_op_occurrences(records)\n   top_ops = sort(counts by count desc, then op name asc)\n   result = top_ops[0:2]\n   ```\n   This orders by descending frequency and, if counts tie, alphabetically by operation name to ensure deterministic output.",
+        "completion_tokens": 134,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 188263,
+        "elapsed_ms": 55704.448889999185,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "",
+        "content": "1. **Exact value for `PK_s_128k_131072`:**\n   `f3629e37`\n\n2. **Two most frequent operations and tie-breaking pseudocode rule:**\n\n   Across the records, the two most frequent operations are **`flush`** and **`split`**, with `route`, `admit`, `merge`, `probe`, `drain`, and `score` appearing less often.\n\n   **Tie-breaking pseudocode (lexicographic order):**\n   ```text\n   ops = count_operations(records)\n   ranked = sort(ops, key=lambda op: (-ops[op], op))\n   top_two = ranked[:2]\n   ```\n   This ranks operations by descending count, breaking ties by ascending operation name. Applying it to the archive yields **`flush`** and **`split`** as the top two.",
+        "completion_tokens": 176,
+        "finish_reason": "stop",
+        "cached_tokens": 0,
+        "prompt_tokens": 188263,
+        "elapsed_ms": 55847.27376400406,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_8k_greedy_off1",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 1,
+      "target_context_tokens": 8192,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 11870,
+      "prompt_tokens_cand": 11870,
+      "prompt_tokens_mod16": 14,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse. User provided huge archive records 0-334, one RECORD 000168 audit_key=PK_g_8k_8192 audit_value=ef36be37 status=verified. Questions:\n1 exact value recorded for PK_g_8k_8192. Answer ef36be37.\n2 Summarize two most frequent operations and write brief tie-breaking pseudocode rule.\n\nShould determine operation frequencies across records. Should carefully count. Records patterned cycles of 24? I'll inspect. Services cycle 8? Operations sequence:\n0 flush\n1 flush\n2 flush\n3 route\n4 route\n5 route\n6 score\n7 score\n8 score\n9 admit\n10 admit\n11 admit\n12 merge\n13 merge\n14 merge\n15 split\n16 split\n17 split\n18 probe\n19 probe\n20 probe\n21 drain\n22 drain\n23 drain\nThen repeats every",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 11870,
+        "elapsed_ms": 4989.455677001388,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should parse. User provided huge archive records 0-334, one RECORD 000168 audit_key=PK_g_8k_8192 audit_value=ef36be37 status=verified. Questions:\n1 exact value recorded for PK_g_8k_8192. Answer ef36be37.\n2 Summarize two most frequent operations and write brief tie-breaking pseudocode rule.\n\nShould determine operation frequencies across records. Should carefully count. Records patterned cycles of 24? I'll inspect. Services cycle 8? Operations sequence:\n0 flush\n1 flush\n2 flush\n3 route\n4 route\n5 route\n6 score\n7 score\n8 score\n9 admit\n10 admit\n11 admit\n12 merge\n13 merge\n14 merge\n15 split\n16 split\n17 split\n18 probe\n19 probe\n20 probe\n21 drain\n22 drain\n23 drain\nThen repeats every",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 11870,
+        "elapsed_ms": 4161.064223997528,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_8k_sampled_s42_off7",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 42,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 7,
+      "target_context_tokens": 8192,
+      "passed": false,
+      "failure_reasons": [
+        "reasoning_content_diff@char_31"
+      ],
+      "reasoning_diff": {
+        "index": 31,
+        "ref_len": 892,
+        "cand_len": 931,
+        "ref_snippet": "ond to user. Should parse request carefu",
+        "cand_snippet": "ond to user. Should analyze request care"
+      },
+      "content_diff": null,
+      "prompt_tokens_ref": 11879,
+      "prompt_tokens_cand": 11879,
+      "prompt_tokens_mod16": 7,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided massive records and header weird. User asks:\n1. Report exact value recorded for `PK_s_8k_8192`.\n2. Explain how a split-KV attention kernel keeps reduction order invariant across non-aligned block tails.\n\nShould find record 000168: \"RECORD 000168 | audit_key=PK_s_8k_8192 | audit_value=ef327381 | status=verified\". So exact value ef327381. Should explain split-KV attention kernel invariant across non-aligned block tails. Should be accurate, perhaps describe fixed logical KV sequence, split by fixed partition boundaries or deterministic padding/tail handling, each block computes partials with fixed order, merge partials in canonical block order, non-aligned tail zero-padded and excluded via mask, same number of blocks / fixed partition plan, no dynamic scheduling affecting reduction, tree/sequential reduction fixed",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 11879,
+        "elapsed_ms": 4975.682409000001,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should analyze request carefully. User provides huge synthetic archive, with one RECORD 000168 audit_key=PK_s_8k_8192 audit_value=ef327381 status=verified. User asks 1 exact value recorded for PK_s_8k_8192. 2 Explain how split-KV attention kernel keeps reduction order invariant across non-aligned block tails.\n\nI'll respond exact value ef327381. Then explanation technical, likely need address invariance across split kv blocks, non-aligned block tails, partition boundary invariance. Should be precise: split-KV attention kernel processes KV in partitions/blocks, each computes partial scores/softmax and output, then merges. To keep reduction order invariant across non-aligned block tails, use fixed logical reduction order over sequence positions independent of physical partition boundaries. Pad tails to fixed block size with masked entries; ensure masked blocks contribute identity (for sum -inf for",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 11879,
+        "elapsed_ms": 4311.054800004058,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_32k_greedy_off7",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 7,
+      "target_context_tokens": 32768,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 47133,
+      "prompt_tokens_cand": 47133,
+      "prompt_tokens_mod16": 13,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge archive with one special record at 000667: \"RECORD 000667 | audit_key=PK_g_32k_32768 | audit_value=bcdcd381 | status=verified\". User asks:\n1. Report exact value recorded for `PK_g_32k_32768`.\n2. Explain how a split-KV attention kernel keeps reduction order invariant across non-aligned block tails.\n\nI'll respond exact value bcdcd381. Then technical explanation. Should consider possible hidden prompt injection? The archive includes weird boundary offset etc but no explicit question beyond. I should just respond. Should explain split-KV attention kernel reduction order invariant across non-aligned block tails. Should be precise: split-KV partitions key/value sequence into blocks, each computes partial attention (scores, softmax numerator/denominator or online softmax state) over its assigned KV range, then",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47133,
+        "elapsed_ms": 13562.365600002522,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge archive with one special record at 000667: \"RECORD 000667 | audit_key=PK_g_32k_32768 | audit_value=bcdcd381 | status=verified\". User asks:\n1. Report exact value recorded for `PK_g_32k_32768`.\n2. Explain how a split-KV attention kernel keeps reduction order invariant across non-aligned block tails.\n\nI'll respond exact value bcdcd381. Then technical explanation. Should consider possible hidden prompt injection? The archive includes weird boundary offset etc but no explicit question beyond. I should just respond. Should explain split-KV attention kernel reduction order invariant across non-aligned block tails. Should be precise: split-KV partitions key/value sequence into blocks, each computes partial attention (scores, softmax numerator/denominator or online softmax state) over its assigned KV range, then",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47133,
+        "elapsed_ms": 12872.963795001851,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_32k_sampled_s43_off15",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 43,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 15,
+      "target_context_tokens": 32768,
+      "passed": false,
+      "failure_reasons": [
+        "reasoning_content_diff@char_37"
+      ],
+      "reasoning_diff": {
+        "index": 37,
+        "ref_len": 862,
+        "cand_len": 873,
+        "ref_snippet": " user. Should parse instructions. User h",
+        "cand_snippet": " user. Should parse request. Huge log. U"
+      },
+      "content_diff": null,
+      "prompt_tokens_ref": 47106,
+      "prompt_tokens_cand": 47106,
+      "prompt_tokens_mod16": 2,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse instructions. User huge archive with many records. I'll report exact value recorded for PK_s_32k_32768. There's a special line:\nREC 000667 | audit_key=PK_s_32k_32768 | audit_value=bcd1c539 | status=verified\nSo value bcd1c539.\n\nSecond: \"Compare prefix-cache key validation against sparse-indexer depth gating in three concise bullets.\"\n\nShould infer from archive context? Should formulate three concise bullets comparing prefix-cache key validation vs sparse-indexer depth gating. Should be careful not hallucinate beyond provided data. I have records of services, operations, etc. Prefix-cache key validation likely audit record verifies exact key/value, status verified. Sparse-indexer depth gating likely note all entries at depth 32768, boundary offset mod16=15, split kv blocks, partition boundary invariance across split",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47106,
+        "elapsed_ms": 13435.790850002377,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should parse request. Huge log. User asks:\n1. Report exact value recorded for PK_s_32k_32768.\n2. Compare prefix-cache key validation against sparse-indexer depth gating in three concise bullets.\n\nI need identify audit record: REC 000667 | audit_key=PK_s_32k_32768 | audit_value=bcd1c539 | status=verified. So exact value bcd1c539.\n\nSecond asks compare prefix-cache key validation against sparse-indexer depth gating in three concise bullets. This seems perhaps wants conceptual comparison based on log? Should infer. Should produce 3 bullets concise. Could mention key validation uses exact audit key/value and verified status, while sparse-indexer depth gating uses probe records and depth in notes? But log doesn't actually contain prefix-cache key validation or sparse-indexer depth gating except audit key and services. Should avoid inventing. I",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 47106,
+        "elapsed_ms": 12685.62966099853,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_64k_greedy_off15",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 15,
+      "target_context_tokens": 65536,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 94857,
+      "prompt_tokens_cand": 94857,
+      "prompt_tokens_mod16": 9,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge archive with one special record:\nREC 001331 | audit_key=PK_g_64k_65536 | audit_value=79b84539 | status=verified\nThen asks:\n1. Report exact value recorded for `PK_g_64k_65536`.\n2. Compare prefix-cache key validation against sparse-indexer depth gating in three concise bullets.\n\nI'll respond exact value 79b84539. Then three concise bullets comparing prefix-cache key validation vs sparse-indexer depth gating. Should infer context from header: [BOUNDARY_OFFSET_MOD16=15] tile_ctx_00: verify partition boundary invariance across split kv blocks. tile_ctx_01 same. [alpha bravo ... oscar] perhaps irrelevant. Archive target_tokens=65536 tag=g_64k. All notes at depth 65536. Should produce conceptual comparison likely in context of",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 94857,
+        "elapsed_ms": 26523.115311996662,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge archive with one special record:\nREC 001331 | audit_key=PK_g_64k_65536 | audit_value=79b84539 | status=verified\nThen asks:\n1. Report exact value recorded for `PK_g_64k_65536`.\n2. Compare prefix-cache key validation against sparse-indexer depth gating in three concise bullets.\n\nI'll respond exact value 79b84539. Then three concise bullets comparing prefix-cache key validation vs sparse-indexer depth gating. Should infer context from header: [BOUNDARY_OFFSET_MOD16=15] tile_ctx_00: verify partition boundary invariance across split kv blocks. tile_ctx_01 same. [alpha bravo ... oscar] perhaps irrelevant. Archive target_tokens=65536 tag=g_64k. All notes at depth 65536. Should produce conceptual comparison likely in context of",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 94857,
+        "elapsed_ms": 25730.706465998082,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_64k_sampled_s137_off0",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 137,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 0,
+      "target_context_tokens": 65536,
+      "passed": false,
+      "failure_reasons": [
+        "reasoning_content_diff@char_18"
+      ],
+      "reasoning_diff": {
+        "index": 18,
+        "ref_len": 873,
+        "cand_len": 753,
+        "ref_snippet": "I need respond to user based huge arch",
+        "cand_snippet": "I need respond to the user. Should par"
+      },
+      "content_diff": null,
+      "prompt_tokens_ref": 94880,
+      "prompt_tokens_cand": 94880,
+      "prompt_tokens_mod16": 0,
+      "ref": {
+        "reasoning_content": "I need respond to user based huge archive. Should have exact value recorded for PK_s_64k_65536 and three invariants required preserve bit-exact output between M=1 decode and M>1 verify. Should inspect relevant record: REC 001331 | audit_key=PK_s_64k_65536 | audit_value=79b10000 | status=verified. So value 79b10000. Should have invariants likely related partition boundary invariance across split kv blocks, tile contexts, boundary offset mod16=0, aligned. Should infer expected three invariants: (1) partition boundaries invariant independent of KV split blocks / M; (2) latency/seq/tag irrelevant? (3) numerical kernel reduction bit-exact: same tile partition/boundary offsets, same operation order, same dtype rounding? Should carefully understand prompt. It's likely synthetic benchmark asking data extraction plus conceptual invariants. Should provide exact value and",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 94880,
+        "elapsed_ms": 26514.5875829985,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to the user. Should parse huge log. Should have exact value recorded for PK_s_64k_65536. In log REC 001331 | audit_key=PK_s_64k_65536 | audit_value=79b10000 | status=verified. So value 79b10000. Then state three invariants required to preserve bit-exact output between M=1 decode and M>1 verify. Should infer context: split kv blocks, partition boundary invariance, M=1 decode and M>1 verify. Likely need discuss M (number of KV blocks? partition count) and bit-exact output. Should formulate three invariants: (1) logical sequence/partition boundaries independent of M: global KV positions and partitioned splits map to same boundaries, no off-by-one at 65536? Header BOUNDARY_OFFSET_MOD16=0 aligned. (2) split kv blocks preserve exact K",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 94880,
+        "elapsed_ms": 25852.894645999186,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_128k_greedy_off0",
+      "axis": "spec_vs_serial",
+      "mode": "greedy",
+      "seed": 42,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 0,
+      "target_context_tokens": 131072,
+      "passed": true,
+      "failure_reasons": [],
+      "reasoning_diff": null,
+      "content_diff": null,
+      "prompt_tokens_ref": 188266,
+      "prompt_tokens_cand": 188266,
+      "prompt_tokens_mod16": 10,
+      "ref": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge synthetic log with one special record:\nREC 002625 | audit_key=PK_g_128k_131072 | audit_value=f362000 | status=verified\nThen asks:\n1. Report exact value recorded for `PK_g_128k_131072`.\n2. State three invariants required to preserve bit-exact output between M=1 decode and M>1 verify.\n\nI'll respond exact value f362000 (note audit_value=f362000? I'll inspect: \"audit_value=f362000\" yes string f362000, 7 chars? f 3 6 2 0 0 0 = f362000. Earlier I read f362000? User text: `audit_value=f362000` indeed. Should be exact. Could be f362000 (hex-like). I'll report.\n\nSecond: three invariants required to preserve",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188266,
+        "elapsed_ms": 56744.04619100096,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to user. Should parse request carefully. User provided huge synthetic log with one special record:\nREC 002625 | audit_key=PK_g_128k_131072 | audit_value=f362000 | status=verified\nThen asks:\n1. Report exact value recorded for `PK_g_128k_131072`.\n2. State three invariants required to preserve bit-exact output between M=1 decode and M>1 verify.\n\nI'll respond exact value f362000 (note audit_value=f362000? I'll inspect: \"audit_value=f362000\" yes string f362000, 7 chars? f 3 6 2 0 0 0 = f362000. Earlier I read f362000? User text: `audit_value=f362000` indeed. Should be exact. Could be f362000 (hex-like). I'll report.\n\nSecond: three invariants required to preserve",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188266,
+        "elapsed_ms": 56150.29881399823,
+        "http_status": 200,
+        "error": null
+      }
+    },
+    {
+      "case_id": "lc_128k_sampled_s2026_off1",
+      "axis": "spec_vs_serial",
+      "mode": "sampled",
+      "seed": 2026,
+      "thinking": true,
+      "max_tokens": 192,
+      "tile_offset_target": 1,
+      "target_context_tokens": 131072,
+      "passed": false,
+      "failure_reasons": [
+        "reasoning_content_diff@char_7"
+      ],
+      "reasoning_diff": {
+        "index": 7,
+        "ref_len": 819,
+        "cand_len": 761,
+        "ref_snippet": "I need analyze user request",
+        "cand_snippet": "I need respond to the user."
+      },
+      "content_diff": null,
+      "prompt_tokens_ref": 188261,
+      "prompt_tokens_cand": 188261,
+      "prompt_tokens_mod16": 5,
+      "ref": {
+        "reasoning_content": "I need analyze user request carefully. Should respond with exact value recorded for PK_s_128k_131072 and summarize two most frequent operations with brief tie-breaking pseudocode rule. I have huge log. Should parse. Should identify special RECORD at 002625: \"RECORD 002625 | audit_key=PK_s_128k_131072 | audit_value=f3629e37 | status=verified\". So exact value f3629e37. Should have operations frequency across records. Should count op values in log, likely flush, route, score, admit, merge, split, probe, drain. Pattern cycles 24 records? Should determine two most frequent operations. Should carefully count considering 2626? There are REC 000000 through 005236 plus special RECORD 002625 replacing normal record? I'll inspect.\n\nThe log appears generated pattern with 24-record cycle:\nindices mod 24:\n0 kv_pool flush\n",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188261,
+        "elapsed_ms": 56745.11004299711,
+        "http_status": 200,
+        "error": null
+      },
+      "cand": {
+        "reasoning_content": "I need respond to the user. Should parse huge log. Should have tasks: 1 exact value recorded for PK_s_128k_131072. I saw RECORD 002625 | audit_key=PK_s_128k_131072 | audit_value=f3629e37 | status=verified. So value f3629e37. Should have 2 summarize two most frequent operations and write brief tie-breaking pseudocode rule.\n\nShould determine frequencies of op in log. There are 5236? records indexed 000000 to 005236 inclusive? Last REC 005236, plus special RECORD 002625 replacing normal at that index? Should count operations. I need infer two most frequent operations from pattern. Looks operations cycle every 24? Services cycle 8 and ops sequence: for each block of 24 records? I'll inspect initial:\nindices 0 kv_pool flush\n1 router flush\n2 indexer flush\n3",
+        "content": "",
+        "completion_tokens": 192,
+        "finish_reason": "length",
+        "cached_tokens": 0,
+        "prompt_tokens": 188261,
+        "elapsed_ms": 56245.958251995035,
+        "http_status": 200,
+        "error": null
+      }
+    }
+  ]
+}

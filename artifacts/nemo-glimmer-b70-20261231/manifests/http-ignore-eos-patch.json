@@ -1,0 +1,15 @@
+{
+  "base_revision": "f9e3671593f67f44bc0eec80a515ec83f71067aa",
+  "patch": "patches/0001-http-ignore-eos.patch",
+  "sha256": "411eca73dc15a87e2b839c0e1b7ceb07309e5089fae718abb0cbcc7429044b09",
+  "files": [
+    "CHANGELOG.md",
+    "docs/CLI-REFERENCE.md",
+    "src/http_server.cpp",
+    "src/sampling_filter_json.hpp",
+    "tests/cpu_suites.py",
+    "tests/test_http_eos_policy_cpu.cpp"
+  ],
+  "cpu_tests": "4/4 passed; source files identical in isolated worktree",
+  "kernels": "unchanged pinned v0.20.0 pack"
+}

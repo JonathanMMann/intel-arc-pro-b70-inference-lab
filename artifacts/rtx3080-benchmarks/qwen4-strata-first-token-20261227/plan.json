@@ -1,0 +1,16 @@
+{
+  "metric": "Fresh prompt first-token latency, first reasoning or content token; High, MTP4 unchanged",
+  "stages": [
+    "current 584-token and 4K controls",
+    "same-profile native prefill timing; distinguish GPU computation, weight copies, CPU wait and storage",
+    "test a bounded change targeting the dominant stage",
+    "confirm winner without profiling, validate functionality and publish in canonical lab path; restore original if no improvement"
+  ],
+  "preserve": [
+    "B70 and gateway containers/configuration",
+    "shared GPU lease",
+    "18GiB memory cap initially and 4GiB host reserve",
+    "model quant and revision",
+    "current normal preset until measured adoption"
+  ]
+}

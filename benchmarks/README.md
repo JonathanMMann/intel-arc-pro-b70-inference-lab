@@ -17,6 +17,20 @@ Every run emits a `.jsonl` with one raw record per worker/repeat/cell, a `.metad
 
 Runs are ignored by Git until reviewed. Move only selected, scrubbed artifacts into `artifacts/`, then add curated measurements to `data/benchmarks.json`.
 
+For an authenticated endpoint, supply its key through `INFERENCE_BENCH_API_KEY`.
+The standard, decode-depth, and public-code runners send it in the Authorization header; it is excluded from metadata
+and saved request bodies. Other API-key environment variables are not read.
+
+Chat-only servers can use `--suite benchmarks/suites/openai-chat-standard-v1.json`.
+This explicitly named subset preserves the three chat cells of the six-cell
+standard, including their request sizes and concurrency. It omits legacy raw
+completion endpoints rather than translating them into chat requests. Record
+the backend's unsupported routes and keep the subset label in all comparisons.
+With one server slot, its four-client cell measures queued requests, not four
+simultaneous engine decodes. The raw-completion depth runner requires a backend
+that actually exposes that endpoint; a separate chat depth harness must retain
+its own name, prompt-depth accounting, and methodology.
+
 This is adapted from my earlier benchmark harness: `benchmark-suite-openai.py` supplied the fixed suite/output convention, `benchmark-openai.py` the streaming approach, and `orchestrate-benchmarks.py` the metadata contract. Process-management logic is intentionally excluded.
 
 Synthetic word counts are stable inputs, not tokenizer-verified prompt token counts. `requested_prompt_tokens` means the cell size; completion throughput is reported only when the server supplies streamed usage.
@@ -145,6 +159,10 @@ output windows do not establish simultaneous engine slot count. Unsupported
 per-request context sizes are recorded as skips; shared KV capacity can still
 queue a burst. Supply launch receipts to interpret that behavior.
 
+The separate `b70-nemo-glimmer/full_speed.py` orchestration also accepts
+`--concurrency-sweep` and `--sweep-workload`. Historical invocations keep their
+original stages. Its frozen deployment/idle checks surround the new stage too.
+
 ### Prompt arrival during ongoing decode
 
 `run_prefill_interference.py` adds a separate Xenithium-specific experiment for
@@ -224,3 +242,13 @@ python3 benchmarks/run_code_document_depth.py --url http://127.0.0.1:8000 \
   --model qwen4-xenithium --source-dir /path/to/pinned-xenithium-checkout \
   --out-dir benchmarks/runs/code-document-120k --engine-prefix-cache enabled
 ```
+
+## Proxbench run visibility
+
+Incident runs must use the shared runner's automatic dashboard registration before
+model requests, including runs in custom output folders. New wrappers register
+their output and full plan at creation; the common lifecycle independently
+enforces registration and fails before inference if it cannot register. Live
+projected scores and final verified grades remain distinct. See the
+[registration invariant](../docs/benchmark-methodology.md#proxbench-dashboard-registration).
+The separate speed/cache suites above are not Proxbench incident matrices.

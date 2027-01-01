@@ -3,3 +3,17 @@ benchmarks/runs/*
 !benchmarks/runs/.gitkeep
 __pycache__/
 *.py[cod]
+# Runtime credentials belong in the private sibling workspace.
+.env
+api-key
+id_rsa
+id_ed25519
+credentials.json
+secrets.json
+*.pem
+*.key
+*.p12
+*.pfx
+.ssh/
+.aws/
+.azure/

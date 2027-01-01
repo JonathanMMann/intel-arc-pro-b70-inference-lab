@@ -1,0 +1,101 @@
+{
+  "fresh": {
+    "A": {
+      "requests": 36,
+      "median_decode_tps": 114.00360533109401,
+      "pooled_decode_tps": 110.692134698185,
+      "min_decode_tps": 97.88925290814424,
+      "max_decode_tps": 128.85986349679303,
+      "median_ttft_s": 0.11588774749543518,
+      "median_effective_prefill_tps": 486.88005345005587
+    },
+    "B": {
+      "requests": 36,
+      "median_decode_tps": 129.59333425036783,
+      "pooled_decode_tps": 127.97358423981005,
+      "min_decode_tps": 114.73145782187358,
+      "max_decode_tps": 141.36454497341722,
+      "median_ttft_s": 0.13221821199840633,
+      "median_effective_prefill_tps": 441.3026091455596
+    }
+  },
+  "depth": {
+    "A": {
+      "code-depth-4096": {
+        "requests": 6,
+        "median_decode_tps": 111.03238105708503,
+        "pooled_decode_tps": 110.97211098553909,
+        "min_decode_tps": 107.99166769585273,
+        "max_decode_tps": 114.054420517227,
+        "median_ttft_s": 0.9997791214991594,
+        "median_effective_prefill_tps": 4074.90031593378
+      },
+      "code-depth-32768": {
+        "requests": 6,
+        "median_decode_tps": 102.51395191025807,
+        "pooled_decode_tps": 103.4947218962658,
+        "min_decode_tps": 102.12751791476379,
+        "max_decode_tps": 105.90839483633815,
+        "median_ttft_s": 7.705458215990802,
+        "median_effective_prefill_tps": 4248.287286331716
+      },
+      "code-depth-102400": {
+        "requests": 6,
+        "median_decode_tps": 104.40384899895862,
+        "pooled_decode_tps": 105.05432702477721,
+        "min_decode_tps": 103.47046328361156,
+        "max_decode_tps": 107.35625458302655,
+        "median_ttft_s": 26.389325279502373,
+        "median_effective_prefill_tps": 3879.409537642243
+      }
+    },
+    "B": {
+      "code-depth-4096": {
+        "requests": 6,
+        "median_decode_tps": 127.09730465653209,
+        "pooled_decode_tps": 127.41956652801447,
+        "min_decode_tps": 126.86769966125655,
+        "max_decode_tps": 128.31528925364867,
+        "median_ttft_s": 0.9013536160055082,
+        "median_effective_prefill_tps": 4519.870088843561
+      },
+      "code-depth-32768": {
+        "requests": 6,
+        "median_decode_tps": 113.98766719061226,
+        "pooled_decode_tps": 115.96751925503708,
+        "min_decode_tps": 111.29897228068776,
+        "max_decode_tps": 123.27599545617242,
+        "median_ttft_s": 7.200473841498024,
+        "median_effective_prefill_tps": 4546.228624382172
+      },
+      "code-depth-102400": {
+        "requests": 6,
+        "median_decode_tps": 113.75099241749868,
+        "pooled_decode_tps": 115.92437252999143,
+        "min_decode_tps": 113.0661725976241,
+        "max_decode_tps": 121.36123591959162,
+        "median_ttft_s": 25.23080085550464,
+        "median_effective_prefill_tps": 4057.540655408515
+      }
+    }
+  },
+  "scope": "Fresh single-stream generation and uncached native-depth holdouts. Warmups excluded. All attempts retained.",
+  "fresh_ratios_B_over_A": {
+    "median_decode_tps": 1.1367476833210448,
+    "pooled_decode_tps": 1.156121747843647
+  },
+  "depth_ratios_B_over_A": {
+    "code-depth-4096": {
+      "median_decode_tps": 1.1446868332147864,
+      "median_effective_prefill_tps": 1.1091977075291506
+    },
+    "code-depth-32768": {
+      "median_decode_tps": 1.111923451067406,
+      "median_effective_prefill_tps": 1.0701321068867073
+    },
+    "code-depth-102400": {
+      "median_decode_tps": 1.0895287243541498,
+      "median_effective_prefill_tps": 1.0459170696050135
+    }
+  }
+}

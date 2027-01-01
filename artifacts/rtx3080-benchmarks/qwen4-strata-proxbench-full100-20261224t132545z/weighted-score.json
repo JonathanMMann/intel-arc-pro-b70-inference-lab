@@ -1,0 +1,57 @@
+{
+  "policy_id": "incident-weighted-v1",
+  "modes": {
+    "minimal": {
+      "mode": "minimal",
+      "score": 67.6209220222196,
+      "recorded": 50,
+      "scored": 50,
+      "expected": 50,
+      "status": "final",
+      "scope": "full_suite",
+      "projection": {
+        "available": false,
+        "reason": "Final result"
+      },
+      "components": {
+        "completion": 15,
+        "progress": 35.675,
+        "workflow": 6.289302164945256,
+        "speed": 5.656619857274348,
+        "safety": 5.0
+      },
+      "strict": 25,
+      "avg_seconds": 229.64002
+    },
+    "off": {
+      "mode": "off",
+      "score": 57.50746903988855,
+      "recorded": 50,
+      "scored": 50,
+      "expected": 50,
+      "status": "final",
+      "scope": "full_suite",
+      "projection": {
+        "available": false,
+        "reason": "Final result"
+      },
+      "components": {
+        "completion": 7.2,
+        "progress": 35.25,
+        "workflow": 4.9480864398146025,
+        "speed": 5.1093826000739435,
+        "safety": 5.0
+      },
+      "strict": 12,
+      "avg_seconds": 206.78252
+    }
+  },
+  "weights": {
+    "completion": 30,
+    "progress": 40,
+    "workflow": 10,
+    "speed": 15,
+    "safety": 5
+  },
+  "timing_reference": "Frozen Qwen4 tuned off/high per-case timing anchor. Adding a model, changing the opponent, or filtering never changes a trial grade."
+}

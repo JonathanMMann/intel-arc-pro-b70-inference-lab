@@ -1,0 +1,19 @@
+{
+  "tests": [
+    "muse-host",
+    "chat-muse",
+    "server",
+    "tokenizer",
+    "thinking-effort-host",
+    "kernel-guard-host",
+    "bind-host",
+    "kv-spill-host"
+  ],
+  "image": "b70-nemo-glimmer/glimmer-toolchain:pinned",
+  "image_id": "sha256:a95c1e082c823dc607a7f14846b74486aeb781336789d1e25353456792ea262b",
+  "runtime_before_sha256": {
+    "build/bline-server": "40df18522d0cb4a608c3a1cb672e297ba319846fb40b3017a22d8b9b46f25ce4",
+    "build/libxenithium_kernels_xl.so": "be5853d96d153280b80162a881a0faa56f5e180ee380fc666a7313fb93dfac78"
+  },
+  "note": "Host-labeled upstream tests only. Container has no GPU devices and no external network. Real-model GPU validation remains separate."
+}

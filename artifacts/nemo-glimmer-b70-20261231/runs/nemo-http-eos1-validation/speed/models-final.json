@@ -1,0 +1,26 @@
+{
+  "object": "list",
+  "data": [
+    {
+      "id": "nemochonk-exl3",
+      "object": "model",
+      "created": 1798690619,
+      "owned_by": "xe-serve",
+      "type": "model",
+      "display_name": "nemochonk-exl3",
+      "max_model_len": 131072,
+      "meta": {
+        "n_ctx": 131072
+      },
+      "architecture": {
+        "input_modalities": [
+          "text"
+        ],
+        "output_modalities": [
+          "text"
+        ]
+      }
+    }
+  ],
+  "has_more": false
+}

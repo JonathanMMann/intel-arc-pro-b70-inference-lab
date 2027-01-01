@@ -1,0 +1,24 @@
+{
+  "at": "2026-12-28T02:42:37.232549+00:00",
+  "state": "accepted_and_running",
+  "artifact": "qwen4-strata-fixed-link-20261227",
+  "outcome": "Selected software settings on the existing Gen3x1 connection: active RAM-cache tracking, official scratch-buffer reuse (STRATA_PF_ALIAS=1), and a192-token CPU prompt-work cutoff. Matched normal control versus validated candidate TTFT: short3.306\u21922.817s,4K9.792\u21928.744s,16K30.063\u219227.340s,32K57.257\u219252.024s. Short generation103.81\u2192110.79tok/s. Every tested depth improves first-token latency without a material generation loss versus the normal control. Both candidates completed the full lab suite and publication gates; the final combination is selected for the normal preset. Model/revision/UD-IQ4_XS, High, MTP4,64K,512MiB VRAM reserve,4GiB host reserve and B70 configuration remain unchanged. The wider slot is physically blocked and relocation is ruled out. The465ms/179.9tok/s reference remains unmatched; no new ProxBench or128K validation is claimed.",
+  "selected_candidate": "profile-fixedlink-cutoff192.json",
+  "selected_profile": "profile.json",
+  "validation_session": "fixed-link-cutoff192-20261227",
+  "selected_full_suite_artifact": "qwen4-strata-20261228t023448z",
+  "backup": "profile-before-fixedlink20261227.json",
+  "reference_target_met": false,
+  "physical_move_performed": false,
+  "full_suite": "18 established lab workload runs plus pinned standard-1 and4K/16K/32K; full settings and all samples frozen separately for both candidates.",
+  "proxbench_rerun": false,
+  "model_changed": false,
+  "host_reserve_gib": 4,
+  "rejected": [
+    "64-slot staging/event variation gave no useful gain",
+    "Dedicated4096-token aliased workspace fell to82\u201388tok/s generation"
+  ],
+  "normal_control": "matched-normal/client.json",
+  "comparison": "comparison.json",
+  "final_verification": "Final normal-profile restart passed functional and401 authentication checks; B70/gateway/router IDs and start times unchanged;4GiB reserve retained."
+}

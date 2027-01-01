@@ -1,0 +1,46 @@
+{
+  "at": "2026-12-27T20:51:30.258614+00:00",
+  "state": "accepted_and_running",
+  "artifact": "qwen4-strata-prefill-20261227",
+  "outcome": "The validated prompt-processing preset is now the normal profile. With High thinking and MTP4 unchanged, full-suite median fresh TTFT measured 9.775s at4K and 30.005s at16K, versus the matched control's 19.971s and 41.551s. The32K median was 57.059s. Standard-1 generation remained 104.45tok/s with 3.252s TTFT. The normal service was restarted, reverified and left running with the desktop panel restored.",
+  "primary_metric": "Fresh-prompt TTFT, including the first High-thinking token",
+  "comparison": {
+    "4000": {
+      "before_ttft_seconds": 19.9712873,
+      "after_ttft_seconds": 9.774726446,
+      "reduction_percent": 51.05610219727799
+    },
+    "16000": {
+      "before_ttft_seconds": 41.55108873999999,
+      "after_ttft_seconds": 30.00533249999999,
+      "reduction_percent": 27.786892209361646
+    }
+  },
+  "historical32k_comparison": {
+    "before_ttft_seconds": 80.459,
+    "after_ttft_seconds": 57.05858732099997,
+    "before_source": "December24 full standard/depth suite; not a contemporaneous matched control"
+  },
+  "full_suite_artifact": "artifacts/rtx3080-benchmarks/qwen4-strata-20261227t203727z",
+  "full_suite_state": "validated",
+  "accepted_settings": {
+    "expert_pack": "Byte-identical contiguous pack from the original UD-IQ4_XS GGUF",
+    "prefill_chunk": 4096,
+    "prefill_cpu_share": 1.0,
+    "prefill_cpu_share_nt": 256,
+    "prefill_cpu_share_max": 8192,
+    "vram_reserve_mib": 512
+  },
+  "unchanged": "Same model/revision/UD-IQ4_XS, no adapter; 64K context, INT8 KV, one slot, vision off, MTP4, seven CPU pool workers; same image/driver;18GiB cap,10GiB requested resident experts,4GiB host reserve, shared GPU lease. B70, gateway, ESF and existing client settings preserved.",
+  "rejected": "Buffered weights under18GiB clamped resident experts and were rejected before scoring. With20GiB and matched actual expert residency, weight caching did not improve4K TTFT.896MiB GPU reserve enabled a layer-major path but worsened16K latency and generation speed.",
+  "explanation": "The CPU now processes more prompt expert work using resident/mapped weights, reducing repeated transfers of expert weights to the GPU.",
+  "validation": "Seven functional/capability checks, Pi/Hermes compatibility checks,18 lab chat runs, five measured standard-1 requests and three measured requests at each of4K/16K/32K completed. The canonical publication passed the unchanged lab gates. Authenticated live API was reverified after normal-profile restart; missing/wrong credentials return401.",
+  "limits": [
+    "Full performance suite ran with the optional desktop panel closed; panel was restored and live API reverified afterward.",
+    "High applies to llamaperf standard/depth comparisons; the established lab chat subset explicitly uses thinking off.",
+    "ProxBench was not rerun for this preset. Previous100-trial results remain tied to their frozen original configuration.",
+    "The179.9tok/s/465ms external reference remains unmatched. No physical wider-slot comparison was performed.",
+    "Shared CPU/RAM/SSD effects remain possible; unchanged B70 uptime is not a matched B70 performance result."
+  ],
+  "rollback": "profile-before-prefill20261227.json; use the normal controller after stopping the current profile. No automatic restart or boot startup configured."
+}

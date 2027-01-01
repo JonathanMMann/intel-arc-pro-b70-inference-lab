@@ -1,0 +1,20 @@
+{
+  "state": "paused",
+  "reason": "User requested pausing benchmarking and writing a continuation report.",
+  "paused_utc": "2026-12-31T12:20:20.411981+00:00",
+  "stage": "1-retention-c4",
+  "saved_request_artifacts": 23,
+  "valid_saved_requests": 23,
+  "expected_requests_in_current_control": 40,
+  "completed_configurations": 0,
+  "unstarted_configurations": [
+    "RAM8",
+    "NVMe60",
+    "four slots + RAM8"
+  ],
+  "resume_policy": "Keep this partial directory unchanged. Restart the matched control and all candidate configurations in a new output directory; do not treat partial cached histories as a completed or cold reference.",
+  "resume_command": "python3 -u b70-nemo-glimmer/glimmer_cache_second.py --out b70-nemo-glimmer/runs/glimmer-cache-second-resume1",
+  "original_runner_sha256": "08433e6324f945302dd230e6bbdd38f23670aea2e0c11070c86ae6bada3e9b8b",
+  "resume_runner_sha256": "5035e4956b81e8cccb412f56775003189c09b5baec0e35f3c852ed5c27b9acfd",
+  "runner_change": "Output-directory argument only; workload, settings and all cache checks unchanged."
+}

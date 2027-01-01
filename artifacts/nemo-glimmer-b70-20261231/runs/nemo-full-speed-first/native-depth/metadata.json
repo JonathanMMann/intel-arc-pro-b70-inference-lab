@@ -1,0 +1,6 @@
+{
+  "schema": "owner-depth-text-native-chat-v1",
+  "model": "nemochonk-exl3",
+  "effort": "off",
+  "note": "Owner synthetic cyclic MoE vocabulary and trailing question, unchanged inside a native chat template. Same512/8K/32K/64K/120K targets,256-output cap,warmup1,repeats3. Backendignore_eos unsupported; earlyEOS remains a failure. Separate from raw-completion depthv1."
+}

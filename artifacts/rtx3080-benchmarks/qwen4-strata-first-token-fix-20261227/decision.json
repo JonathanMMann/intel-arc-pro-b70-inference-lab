@@ -1,0 +1,133 @@
+{
+  "artifact": "qwen4-strata-first-token-fix-20261227",
+  "outcome": "Normal preset retained unchanged. Clean final control: 3.234s short TTFT, 9.771s at4K, 105.69tok/s short generation. RAM tracking produced only a modest short-prompt improvement with essentially unchanged4K; it is not validated at longer depths. Official engine0.1.94 and helper affinity did not resolve the bottleneck. A diagnostic byte counter measured1.74\u20131.80GB requested host-to-GPU copies before the first token; this current Gen3x1 request path cannot carry that volume within the reference465ms. The next decisive test is a physical move to the available Gen4x4 port, subject to physical clearance and separately authorized shutdown/restart. No B70 interruption or shutdown was performed. The latency target is not fixed.",
+  "selected_profile": "profile.json",
+  "default_profile_changed": false,
+  "reference_target_met": false,
+  "full_suite_rerun": false,
+  "proxbench_rerun": false,
+  "instrumented_candidates_scored_as_clean": false,
+  "hardware_test": {
+    "status": "awaiting physical access and maintenance authorization",
+    "gpu_to_move": "RTX3080 only",
+    "destination": "PCIEX16(G4)",
+    "preserve": "B70 primary slot and existing SSD",
+    "guaranteed_performance": false
+  },
+  "results": {
+    "ram-tracking": {
+      "short": {
+        "ttftMs": 3127.181263999999,
+        "promptTps": 187.069424703486,
+        "genTps": 107.00726769442895
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9656.061485499999,
+            "promptTps": 413.47658912179173,
+            "genTps": 105.28901717734438
+          }
+        }
+      ],
+      "adopted": false,
+      "instrumented": false
+    },
+    "ram-prompt": {
+      "short": {
+        "ttftMs": 3036.6277880000016,
+        "promptTps": 192.28542269243331,
+        "genTps": 114.37101868849494
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9694.316234500002,
+            "promptTps": 412.9224586580465,
+            "genTps": 112.87687394798743
+          }
+        }
+      ],
+      "adopted": false,
+      "instrumented": false
+    },
+    "engine0194": {
+      "short": {
+        "ttftMs": 3233.3612710000016,
+        "promptTps": 180.307720398869,
+        "genTps": 101.87027696313126
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9818.266482500003,
+            "promptTps": 408.6336955541345,
+            "genTps": 101.85459550329023
+          }
+        }
+      ],
+      "adopted": false,
+      "instrumented": false
+    },
+    "helper-spread": {
+      "short": {
+        "ttftMs": 3153.1315165000005,
+        "promptTps": 185.05798845822233,
+        "genTps": 105.67828754292262
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9713.535822499998,
+            "promptTps": 412.5721555612515,
+            "genTps": 105.11295930656769
+          }
+        }
+      ],
+      "adopted": false,
+      "instrumented": false
+    },
+    "copy-counter": {
+      "short": {
+        "ttftMs": 3211.3007980000007,
+        "promptTps": 181.79349821682536,
+        "genTps": 108.11045731159041
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9744.153318500003,
+            "promptTps": 410.30610759169804,
+            "genTps": 103.01435864965775
+          }
+        }
+      ],
+      "adopted": false,
+      "instrumented": true
+    },
+    "final-control-fix": {
+      "short": {
+        "ttftMs": 3233.769102000002,
+        "promptTps": 180.5942173294968,
+        "genTps": 105.69228383741566
+      },
+      "depths": [
+        {
+          "target_tokens": 4000,
+          "median": {
+            "ttftMs": 9771.488949999999,
+            "promptTps": 409.76369980951443,
+            "genTps": 99.27786225713241
+          }
+        }
+      ],
+      "adopted": true,
+      "instrumented": false
+    }
+  }
+}

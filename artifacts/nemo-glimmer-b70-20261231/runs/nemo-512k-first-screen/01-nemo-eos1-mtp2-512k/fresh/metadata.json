@@ -1,0 +1,46 @@
+{
+  "schema": "b70-fixed-fresh-v1",
+  "created_utc": "2026-12-31T04:28:12.664340+00:00",
+  "arguments": {
+    "url": "http://127.0.0.1:8001",
+    "model": "nemochonk-exl3",
+    "out": "b70-nemo-glimmer/runs/nemo-512k-first-screen/01-nemo-eos1-mtp2-512k/fresh",
+    "repeats": 3,
+    "tokens": 512,
+    "suite": "mixed",
+    "effort": "high",
+    "temperature": 1.0,
+    "top_p": 1.0,
+    "top_k": 0,
+    "min_p": 0.005,
+    "warmup": 1,
+    "require_length": true
+  },
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "nemochonk-exl3",
+        "object": "model",
+        "created": 1798691291,
+        "owned_by": "xe-serve",
+        "type": "model",
+        "display_name": "nemochonk-exl3",
+        "max_model_len": 524288,
+        "meta": {
+          "n_ctx": 524288
+        },
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ],
+          "output_modalities": [
+            "text"
+          ]
+        }
+      }
+    ],
+    "has_more": false
+  },
+  "method": "server usage; decode=(completion_tokens-1)/(last-first generated SSE event); includes reasoning; fixed prompts and seeds; no copy source supplied; warmups excluded"
+}

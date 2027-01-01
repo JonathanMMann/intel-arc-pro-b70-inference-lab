@@ -1,0 +1,21 @@
+{
+  "issue": "New F9 wide-prefill timestamp headers use rows= rather than M=. The old parser could attach their kernel rows to the preceding decode section.",
+  "correction": "Clear section on every timestamp header; restrict decode shapes to1..16 rows; reject attribution above active-time bounds.",
+  "raw_logs_unchanged": true,
+  "prior_derived_analyses_preserved": true,
+  "regression_test": "AttributionTests.test_wide_prefill_sections_cannot_pollute_decode_attribution",
+  "records": [
+    {
+      "directory": "runs/nemo-second-baseline-attribution",
+      "original_analysis_sha256": "b8c9b8d7778938bb356fb0a281370a9932f56b0307b3f21d4f60fbe39d629a56",
+      "corrected_analysis_sha256": "b8c9b8d7778938bb356fb0a281370a9932f56b0307b3f21d4f60fbe39d629a56",
+      "unchanged_runtime_log_sha256": "a72f721eb2b8b8d2fcc3735493a64380fffee056db8883274981194739aeb40c"
+    },
+    {
+      "directory": "runs/nemo-finalist-second/attribution",
+      "original_analysis_sha256": "215f59121cfe1158e04510d3f267b42cedf60e626ca7bbee0997eeb34f0c67c7",
+      "corrected_analysis_sha256": "d073d9e9fc68ed51ea232a8057c8b69d2ecbf18e4b668c1b0fa14e94abb431a1",
+      "unchanged_runtime_log_sha256": "f1dee2a65d28c6346257b3dac4d2bfb57e7f9aef57e6b39e0a26722862829bfa"
+    }
+  ]
+}

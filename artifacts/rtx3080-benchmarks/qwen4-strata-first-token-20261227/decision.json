@@ -1,0 +1,149 @@
+{
+  "at": "2026-12-27T22:11:33.727607+00:00",
+  "state": "retain_verified_all_depth_preset",
+  "primary_metric": "Fresh first reasoning/content token; default High thinking",
+  "outcome": "The main delay is model-data movement and the restoration of borrowed GPU expert-cache workspace. Dedicated prompt workspace reduced the short standard workload to 2.176s, but regressed4K to 12.839s and16K to 48.991s. A narrower cached CPU cutoff measured 2.374s at 99.95tok/s and passed seven functional checks, but4K rose to 11.154s. Both remain diagnostic alternatives. The normal preset was restored: five measured standard requests gave 3.226s TTFT and 106.27tok/s;4K gave 9.752s. No candidate delivered an overall first-token improvement across the measured depths.",
+  "initial_control": {
+    "short_ttft_seconds": 3.375135113,
+    "short_generation_tps": 107.04403142913714,
+    "depths": {
+      "4000": {
+        "ttft_seconds": 9.794242333999996,
+        "generation_tps": 104.0793503867113
+      }
+    }
+  },
+  "final_control": {
+    "short_ttft_seconds": 3.226013931000001,
+    "short_generation_tps": 106.27072230377512,
+    "depths": {
+      "4000": {
+        "ttft_seconds": 9.751982895500001,
+        "generation_tps": 104.88512564982656
+      }
+    }
+  },
+  "best_short_specialist": {
+    "short_ttft_seconds": 2.1763894629999996,
+    "short_generation_tps": 89.4128804713765,
+    "depths": {
+      "4000": {
+        "ttft_seconds": 12.839154520500001,
+        "generation_tps": 87.21489508433635
+      },
+      "16000": {
+        "ttft_seconds": 48.99056074,
+        "generation_tps": 88.62684149043969
+      }
+    }
+  },
+  "balanced_short_specialist": {
+    "short_ttft_seconds": 2.3736560259999986,
+    "short_generation_tps": 99.9470923207685,
+    "depths": {
+      "4000": {
+        "ttft_seconds": 11.154169766000003,
+        "generation_tps": 97.53591687751356
+      }
+    }
+  },
+  "best_short_reduction_percent_vs_final_control": 32.536265820607866,
+  "balanced_short_reduction_percent_vs_final_control": 26.421395667556467,
+  "largest_bottleneck_evidence": {
+    "current_timed_short_prompt_ms": {
+      "copy_wait": [
+        952,
+        1051
+      ],
+      "dequant_staging": [
+        706,
+        469
+      ],
+      "combine_cpu_and_result_return": [
+        632,
+        636
+      ],
+      "gpu_timeline": [
+        2540,
+        2415
+      ]
+    },
+    "same_cache_trace_restoration_ms": {
+      "short": [
+        681.0,
+        679.0
+      ],
+      "four_k": [
+        1990.4
+      ]
+    },
+    "caveat": "The restoration trace also enabled a stock native-share switch that did not change the observed bottleneck or improve the measured result. Native timing buckets include host submission gaps and waits; they are not pure arithmetic timings."
+  },
+  "observer_comparison": {
+    "control-traffic": {
+      "ttft_seconds": [
+        3.280180985981133,
+        3.2844462450011633,
+        3.2405153709696606
+      ],
+      "cpu_throttled_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "average_cpu_cores": [
+        3.8342902582974556,
+        3.792089463773699,
+        3.8192316910061876
+      ],
+      "storage_read_bytes": [
+        1541148672,
+        1539756032,
+        1507225600
+      ],
+      "sampled_h2d_kb_per_second_mean": [
+        679911.0392156863,
+        651961.0769230769,
+        667677.2156862745
+      ]
+    },
+    "cutoff128-traffic": {
+      "ttft_seconds": [
+        2.4426864580018446,
+        2.4419243930024095,
+        2.3777471489738673
+      ],
+      "cpu_throttled_seconds": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "average_cpu_cores": [
+        5.004229241111537,
+        4.957658408545188,
+        4.991960985053611
+      ],
+      "storage_read_bytes": [
+        281583616,
+        123650048,
+        24477696
+      ],
+      "sampled_h2d_kb_per_second_mean": [
+        473414.4358974359,
+        489987.1842105263,
+        516861.08108108107
+      ]
+    }
+  },
+  "retained_profile": "profile.json; byte-for-byte unchanged from session start",
+  "optional_functionally_checked_profile": "profile-ttft-cutoff128.json; slower at4K, no full-suite or ProxBench certification",
+  "verified_short_only_profile_settings": "profile-ttft-owned-shared.json; five short benchmark samples, but not promoted and not separately functionally certified",
+  "preserved": "Same model revision and UD-IQ4_XS, no adapter; High, MTP4,64K,INT8 KV,one slot,vision off; pinned official CUDA image and driver; B70/gateway/router and client configurations; shared GPU lease and4GiB host reserve. No other apps were closed in this pass. Desktop panel stayed running.",
+  "reference_target_met": false,
+  "external_reference_url": "https://llamaperf.com/report/dc7ce708-07eb-42d1-85cc-3d50e1952602",
+  "limitations": [
+    "The465ms reference is unmatched. No physical wider-slot comparison was performed.",
+    "55 measured benchmark requests across all screen/control arms; every result retained. Traffic probes are separate observed diagnostics with about591\u2013594 prompt tokens and fresh nonces.",
+    "No new full suite or ProxBench was run for these rejected/optional candidates; prior full-suite and ProxBench results remain frozen to their own settings."
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "public_explanation": "A successful-copy counter measured 1.74\u20131.80GB of host-to-device submissions before the first streamed token for fresh 594\u2013595-token prompts. The Gen3x1 encoding-only ceiling is 0.985GB/s, implying 1.77\u20131.82s just to carry that volume. A separate 3,609\u20133,610-token diagnostic measured 6.37\u20136.41GB, implying 6.47\u20136.51s of transfers; observed TTFT was 9.22\u20139.24s. Zero CUDA copy failures and zero CPU quota throttling were recorded. Bytes are decimal GB. Submissions are a diagnostic lower bound on API-visible requested traffic, not a complete bus counter; see copy-transfer-analysis.json for scope and timing caveats.\n\nRead-only PCIe topology confirms the current chipset port itself supports only Gen3x1. The board is ASUS B650E MAX GAMING WIFI W; its PCIEX16(G4) expansion slot supports Gen4x4 and its corresponding software port appears empty. Physical clearance remains unknown. The next decisive test is to move only the3080 to that slot during separately authorized maintenance, then remeasure and retune CPU/GPU prompt sharing. B70 stays in its primary slot. No BIOS/driver changes or shutdown were performed.\n\n[ASUS expansion-slot specifications](https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/).\n\nEnabling usage tracking makes RAM adaptation active; the clean short-prompt screening median improved modestly to3.037s, while4K remained9.694s. It has not been validated at16K/32K and is not adopted. The verified official0.1.94 CUDA13 engine did not improve performance (3.233s short,9.818s4K). Spreading helper threads did not help either. The original normal profile is retained. None of these measurements reproduces the reference465ms TTFT or179.9tok/s generation; no new full suite or ProxBench is implied.",
+  "ram_tracking": {
+    "finding": "Normal adapt_every=0 does not allocate usage tracking, so RAM_ADAPT alone is inert. Enabling tracking with a very long GPU-swap cadence activates RAM promotions without changing allocated RAM/GPU cache.",
+    "adoption": "Screen only; long-depth verification absent; normal profile retained."
+  },
+  "latest_engine": {
+    "version": "0.1.94",
+    "official_release": "v0.2.42",
+    "integrity": "Official asset hash and component manifests verified; unmodified isolated release; no adoption."
+  },
+  "next_test": {
+    "action": "Physical move of RTX3080 to PCIEX16(G4), then under-load link verification and matched fresh short/4K/16K/32K retest.",
+    "requires": "Physical access and scheduled shutdown/restart; B70 maintenance permission pending.",
+    "performed": false
+  },
+  "unchanged": [
+    "Default profile bytes",
+    "Model identity/revision/quantization",
+    "High server default",
+    "64K context",
+    "MTP4",
+    "B70/gateway/router",
+    "Shared GPU lease",
+    "4GiB host available-memory reserve",
+    "NVIDIA driver",
+    "Client configurations"
+  ]
+}

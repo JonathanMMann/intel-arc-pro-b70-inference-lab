@@ -1,0 +1,83 @@
+{
+  "method": "A B B A;9 measured fresh code requests per arm launch,1 excluded warmup; native low,T0.7/P0.95/K20/min_p0,1024 actual output. Fixed high/T1 native-depth holdout is separate. All attempts retained.",
+  "fresh": {
+    "baseline64k": {
+      "requests": 18,
+      "median_decode_tps": 148.14940468069173,
+      "pooled_decode_tps": 150.80123973524925,
+      "min_decode_tps": 135.1408673665668,
+      "max_decode_tps": 178.04671410802072,
+      "all_valid_fixed_and_zero_cache": true
+    },
+    "vocab32k": {
+      "requests": 18,
+      "median_decode_tps": 139.0903638162814,
+      "pooled_decode_tps": 143.24356686948744,
+      "min_decode_tps": 126.66532784756072,
+      "max_decode_tps": 173.16136184788476,
+      "all_valid_fixed_and_zero_cache": true
+    }
+  },
+  "depth": {
+    "baseline64k": {
+      "code-depth-4096": {
+        "requests": 2,
+        "ttft_s": 1.1569045615033247,
+        "effective_prefill_tps": 3537.8899127069594,
+        "decode_tps": 124.402334358958
+      },
+      "code-depth-32768": {
+        "requests": 2,
+        "ttft_s": 9.928362778999144,
+        "effective_prefill_tps": 3298.6305160678326,
+        "decode_tps": 170.86769314982695
+      },
+      "code-depth-102400": {
+        "requests": 2,
+        "ttft_s": 36.299922070495086,
+        "effective_prefill_tps": 2820.6710596277776,
+        "decode_tps": 138.9634905292191
+      }
+    },
+    "vocab32k": {
+      "code-depth-4096": {
+        "requests": 2,
+        "ttft_s": 1.1556638660003955,
+        "effective_prefill_tps": 3541.6886240633476,
+        "decode_tps": 136.33469758826885
+      },
+      "code-depth-32768": {
+        "requests": 2,
+        "ttft_s": 9.9163511020015,
+        "effective_prefill_tps": 3302.6261339639227,
+        "decode_tps": 174.06505803062842
+      },
+      "code-depth-102400": {
+        "requests": 2,
+        "ttft_s": 36.21027608449731,
+        "effective_prefill_tps": 2827.650579881707,
+        "decode_tps": 138.7216752838043
+      }
+    }
+  },
+  "within_arm_replays": {
+    "baseline64k": {
+      "requests": 10,
+      "identical_requests": 10,
+      "identical_generated_utf8": 10
+    },
+    "vocab32k": {
+      "requests": 10,
+      "identical_requests": 10,
+      "identical_generated_utf8": 10
+    }
+  },
+  "cross_profile_generated_text_agreement": {
+    "requests": 10,
+    "identical_requests": 10,
+    "identical_generated_utf8": 0,
+    "note": "Changing a draft tree can alter target batch shapes and rounding. This does not assert cross-policy sampled trajectory equivalence."
+  },
+  "qualified_over_150_median": false,
+  "qualified_over_150_pooled": false
+}

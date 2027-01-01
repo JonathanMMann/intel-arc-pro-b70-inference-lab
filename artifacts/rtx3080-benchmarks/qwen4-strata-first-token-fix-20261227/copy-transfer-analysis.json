@@ -1,0 +1,54 @@
+{
+  "measured_prompt_tokens": [
+    594,
+    595,
+    595
+  ],
+  "measured_ttft_seconds": [
+    2.9865817649988458,
+    2.9752771880012006,
+    2.924403495970182
+  ],
+  "h2d_bytes_before_first_token": [
+    1795807308,
+    1789745252,
+    1740707940
+  ],
+  "cuda_failures": [
+    0,
+    0,
+    0
+  ],
+  "gen3_x1_encoding_ceiling_bytes_per_second": 984615384.6153847,
+  "transfer_lower_bound_seconds": [
+    1.8238667971874998,
+    1.8177100215625,
+    1.7679065015625
+  ],
+  "external_reference_ttft_seconds": 0.465,
+  "scope": "Successful runtime H2D copy submissions, after one warmup. Graph replay and other copy APIs excluded. No kernels, quantized weights or GPU allocations changed by the counter. Bounds use the optimistic encoding-only link ceiling, before PCIe packet overhead; compute and SSD work are not added.",
+  "interpretation": "The current request path transfers more bytes before the first token than this physical Gen3x1 port can carry within465ms. A wider-slot measurement is needed to determine the actual end-to-end gain.",
+  "long_prompt_probe": {
+    "actual_prompt_tokens": [
+      3610,
+      3609
+    ],
+    "ttft_seconds": [
+      9.21778088400606,
+      9.241697811987251
+    ],
+    "h2d_bytes_before_first_token": [
+      6410228492,
+      6368301812
+    ],
+    "cuda_failures": [
+      0,
+      0
+    ],
+    "transfer_lower_bound_seconds": [
+      6.5103883121875,
+      6.4678065278125
+    ]
+  },
+  "caveat": "These counters measure successful runtime copy submissions during the client TTFT interval, not bus-level completed byte counts. They exclude CUDA graph replays/other APIs and can include brief decode work while the first streamed token reaches the client. Instrumented requests are diagnostics, not clean benchmark scores. A transfer bound describes the measured request path, not all possible implementations."
+}

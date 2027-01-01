@@ -1,0 +1,42 @@
+{
+  "format": "llamaperf-bench/1",
+  "version": "1.1.0",
+  "endpoint": "http://127.0.0.1:8091/v1",
+  "model": "qwen4-35b-a3b-ud-iq4_xs",
+  "server": {
+    "engine": "llama.cpp",
+    "build": "Strata 0.1.93",
+    "contextTokens": 65536
+  },
+  "workload": "custom",
+  "promptWords": 450,
+  "maxTokens": 256,
+  "warmup": 1,
+  "runs": 2,
+  "results": [
+    {
+      "index": 1,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3686.334006,
+      "promptTps": 158.4229749798749,
+      "genTps": 99.91552937397415
+    },
+    {
+      "index": 2,
+      "promptTokens": 584,
+      "genTokens": 256,
+      "ttftMs": 3545.374012,
+      "promptTps": 164.7216902993421,
+      "genTps": 104.91800097221305
+    }
+  ],
+  "failures": [],
+  "median": {
+    "ttftMs": 3615.854009,
+    "promptTps": 161.5723326396085,
+    "genTps": 102.41676517309361
+  },
+  "depthRuns": null,
+  "depths": []
+}

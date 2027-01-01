@@ -1,0 +1,16 @@
+{
+  "captured_utc": "2026-12-31T04:54:18.110796+00:00",
+  "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+  "os": "Manjaro Linux",
+  "kernel": "6.18.49-1-MANJARO",
+  "ram_os_reported_bytes": 66530566144,
+  "ram_installed_label": "64 GB",
+  "gpu": "Intel Arc Pro B70 32 GB",
+  "gpu_pci_id": "8086:e223",
+  "gpu_driver": "xe",
+  "runtime_reported_usable_vram_gib": 31.25,
+  "pcie_generation": null,
+  "pcie_width": null,
+  "pcie_note": "Available sysfs and runtime doctor link observations disagree; negotiated fields remain unknown.",
+  "runtime_memory_readout": "512K MTP2 startup: weights25.10GiB,KV3.27GiB,hostexperts12.10GiB pinned. These are engine components, not total peak GPU allocation."
+}

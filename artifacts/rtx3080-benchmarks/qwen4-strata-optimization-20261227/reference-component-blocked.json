@@ -1,0 +1,11 @@
+{
+  "at": "2026-12-27T17:39:14.308863+00:00",
+  "state": "blocked_by_download_speed",
+  "downloaded_bytes": 3125248,
+  "expected_bytes": 717974995,
+  "cancelled_download_pids": [
+    2410863
+  ],
+  "reason": "Observed approximately25-30KB/s; an engine-version A/B cannot be completed from this partial archive. No unverified component was installed.",
+  "partial_archive": "data-reference0177/install/archives/strata-q4-lite-0.1.77-linux-x86_64-cuda-cuda13.tar.gz.partial"
+}

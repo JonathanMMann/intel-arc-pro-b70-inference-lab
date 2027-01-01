@@ -1,0 +1,15 @@
+{
+  "measured": 18,
+  "median_decode_tps": 125.26340269907081,
+  "min_decode_tps": 107.39209981053253,
+  "max_decode_tps": 141.57788000337058,
+  "pooled_decode_tps": 123.9942814847536,
+  "all_cached_tokens_zero": true,
+  "all_fixed_output_length": true,
+  "domains": {
+    "chat": 116.11883840060739,
+    "code": 132.7521846229711,
+    "ops": 129.00642876400454,
+    "prose": 113.88733134484929
+  }
+}

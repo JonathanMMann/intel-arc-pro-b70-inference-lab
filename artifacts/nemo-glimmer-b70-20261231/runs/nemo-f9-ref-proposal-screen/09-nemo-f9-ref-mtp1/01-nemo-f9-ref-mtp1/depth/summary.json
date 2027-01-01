@@ -1,0 +1,23 @@
+{
+  "workload_sha256": "4e4548f369ed34a1aa6bd6bfd128fa42688db35497b6704d05f3d787f81a5338",
+  "groups": {
+    "code-depth-4096": {
+      "decode_tps": 114.53637086684903,
+      "ttft_s": 0.9017896489967825,
+      "effective_prefill_tps": 4517.683258542853,
+      "server_prefill_tps": 4615.22
+    },
+    "code-depth-32768": {
+      "decode_tps": 109.03067347859412,
+      "ttft_s": 7.361471796997648,
+      "effective_prefill_tps": 4446.800979846294,
+      "server_prefill_tps": 4460.15
+    },
+    "code-depth-102400": {
+      "decode_tps": 106.53412577203267,
+      "ttft_s": 25.484478032994957,
+      "effective_prefill_tps": 4017.151140684705,
+      "server_prefill_tps": 4020.95
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "passed": true,
+  "source_tree": "329353803c78326ff50b5f2125b3dffc424ed17c",
+  "runtime_binary_sha256": "4ef7a57cf6808efd3c5c688dd2944497bfeb47253f53f4645d0ae1d03b4fbe3a",
+  "kernel_mode": "accepted-v0.20.0-pack",
+  "source_proof": "<WORKSPACE>/runs/nemo-f9-reference-kernels-validation/source-gates.json",
+  "greedy_cases": 28,
+  "coin_lists_per_arm": 200,
+  "coin_permutation_pvalues": {
+    "flips": 0.18204488778054864,
+    "pairs": 0.1745635910224439,
+    "first five": 0.26184538653366585,
+    "length": 0.7481296758104738
+  },
+  "copy_path_observed": {
+    "greedy": 179,
+    "coin": 2906
+  },
+  "limitations": "Coin controls detect gross bias only; they do not prove pathwise sampled equivalence or arbitrary tool/long-context correctness. Long serial regression and CPU distribution/negative-control gates are separate."
+}

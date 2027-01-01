@@ -1,0 +1,30 @@
+{
+  "baseline4k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "baseline16k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "cache20-4k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "cpu-share-long4k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "cpu-share-long16k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "workspace896-16k": {
+    "thinking": "on",
+    "effort": "high"
+  },
+  "matched-control": {
+    "thinking": "on",
+    "effort": "high"
+  }
+}

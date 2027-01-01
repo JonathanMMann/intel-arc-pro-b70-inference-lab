@@ -1,0 +1,7 @@
+{
+  "selected_profile": "nemo-f9-ref-uncompressed-wide64k.json",
+  "status": "Finalist only; held-seed confirmation, selected-configuration correctness, full suite and High50 still required.",
+  "reason": "Retain512K capacity:262K combined screen is only0.68% faster. Keep validated32K/MTP3/copy policy. Uncompressed memory improves decode; the larger requested sweep improves matched32K/100K prefill by2.8%/1.5% with effectively unchanged fresh decode. Actual sweep width will be measured because the arena caps the requested value.",
+  "fresh_screen_median": 127.90520227518283,
+  "fresh_screen_pooled": 128.31960927164715
+}

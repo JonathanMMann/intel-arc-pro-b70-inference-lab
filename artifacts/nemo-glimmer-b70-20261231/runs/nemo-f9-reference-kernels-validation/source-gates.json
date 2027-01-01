@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "source_only": true,
+  "source_tree": "329353803c78326ff50b5f2125b3dffc424ed17c",
+  "runtime_binary_sha256": "4ef7a57cf6808efd3c5c688dd2944497bfeb47253f53f4645d0ae1d03b4fbe3a",
+  "kernel_mode": "accepted-v0.20.0-pack",
+  "scope": "Only the completed serial/source gates. This is not acceptance of a draft/copy policy; greedy and sampled-law controls still required for each promoted proposal setting.",
+  "source_run": "b70-nemo-glimmer/runs/nemo-f9-reference-kernels-validation",
+  "receipts": {
+    "serial-canary": {
+      "checks": 4,
+      "sha256": "4053bb566e25049d6f28b0d07d30a04893dad85829bc10b910a3d095ca8e086a"
+    },
+    "long-serial": {
+      "checks": 16,
+      "sha256": "0c9beb7be0bb712c004641cfd39a019b28157548d97eceb5890da05c9583f47a"
+    },
+    "short-adversarial": {
+      "checks": 40,
+      "sha256": "e97464bbd0de8102c2df8825b3d76a8b5217f23f7870ec905def5319a37f890d"
+    }
+  },
+  "stages": {
+    "serial-canary": {
+      "stage": "serial-canary",
+      "returncode": 0,
+      "elapsed_s": 65.2140701610042
+    },
+    "wide-write-raw-bit-guard": {
+      "stage": "wide-write-raw-bit-guard",
+      "returncode": 0,
+      "elapsed_s": 22.54969646799873
+    },
+    "long-serial-base-candidate": {
+      "stage": "long-serial-base-candidate",
+      "returncode": 0,
+      "elapsed_s": 822.2044364340036
+    },
+    "short-adversarial": {
+      "stage": "short-adversarial",
+      "returncode": 0,
+      "elapsed_s": 207.20255565299885
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fresh_decode_ratio": {
+    "median_decode_tps": 1.1367476833210448,
+    "pooled_decode_tps": 1.156121747843647
+  },
+  "depth_ratios": {
+    "code-depth-4096": {
+      "median_decode_tps": 1.1446868332147864,
+      "median_effective_prefill_tps": 1.1091977075291506
+    },
+    "code-depth-32768": {
+      "median_decode_tps": 1.111923451067406,
+      "median_effective_prefill_tps": 1.0701321068867073
+    },
+    "code-depth-102400": {
+      "median_decode_tps": 1.0895287243541498,
+      "median_effective_prefill_tps": 1.0459170696050135
+    }
+  },
+  "scope": "Same prompts, held sampler seeds, native counts and uncached controls. Ratios are configuration-level gains; no isolated-kernel causation or warm-cache gain is claimed."
+}

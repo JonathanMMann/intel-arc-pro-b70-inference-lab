@@ -1,0 +1,16 @@
+{
+  "scope": "Sampled supplied-source file edits; natural EOS; AST structural checks only. Not a fresh decode headline.",
+  "arms": {
+    "A": {
+      "requests": 12,
+      "median_decode_tps": 166.99443998167317,
+      "pooled_decode_tps": 167.00064942440565
+    },
+    "B": {
+      "requests": 12,
+      "median_decode_tps": 271.9440519102655,
+      "pooled_decode_tps": 274.8481868319594
+    }
+  },
+  "pooled_ratio_B_over_A": 1.6457911258385372
+}

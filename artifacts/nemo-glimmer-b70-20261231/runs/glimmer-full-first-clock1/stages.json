@@ -1,0 +1,42 @@
+[
+  {
+    "stage": "start-cold",
+    "returncode": 0,
+    "elapsed_s": 8.881057942999178
+  },
+  {
+    "stage": "mixed-holdout",
+    "returncode": 0,
+    "elapsed_s": 87.48548357000254
+  },
+  {
+    "stage": "preflight",
+    "returncode": 0,
+    "elapsed_s": 3.318544474997907
+  },
+  {
+    "stage": "speed",
+    "returncode": 0,
+    "elapsed_s": 599.5766438520004
+  },
+  {
+    "stage": "strict-speed-audit",
+    "returncode": 0,
+    "elapsed_s": 0.06376503200590378
+  },
+  {
+    "stage": "start-operational",
+    "returncode": 0,
+    "elapsed_s": 9.132058918999974
+  },
+  {
+    "stage": "cache-concurrency",
+    "returncode": 0,
+    "elapsed_s": 490.5820312540018
+  },
+  {
+    "stage": "cache-serial",
+    "returncode": 1,
+    "elapsed_s": 34.76153671600332
+  }
+]

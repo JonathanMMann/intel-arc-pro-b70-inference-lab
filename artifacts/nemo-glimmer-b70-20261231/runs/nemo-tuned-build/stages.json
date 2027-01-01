@@ -1,0 +1,27 @@
+[
+  {
+    "stage": "toolchain",
+    "returncode": 0,
+    "elapsed_s": 63.85728593300155
+  },
+  {
+    "stage": "server",
+    "returncode": 0,
+    "elapsed_s": 99.18418119299895
+  },
+  {
+    "stage": "dual-sku-kernels",
+    "returncode": 0,
+    "elapsed_s": 101.69062390199542
+  },
+  {
+    "stage": "cpu-gates",
+    "returncode": 0,
+    "elapsed_s": 50.244433926003694
+  },
+  {
+    "stage": "http-asan",
+    "returncode": 0,
+    "elapsed_s": 87.51111699899775
+  }
+]

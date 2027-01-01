@@ -1,0 +1,17 @@
+[
+  {
+    "stage": "stop-managed",
+    "returncode": 0,
+    "elapsed_s": 0.1137644639966311
+  },
+  {
+    "stage": "wide-write-raw-bit-guard",
+    "returncode": 0,
+    "elapsed_s": 21.599903556001664
+  },
+  {
+    "stage": "long-serial-base-candidate",
+    "returncode": 1,
+    "elapsed_s": 818.5579358100003
+  }
+]

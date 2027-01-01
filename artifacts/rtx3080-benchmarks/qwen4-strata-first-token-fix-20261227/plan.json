@@ -1,0 +1,18 @@
+{
+  "at": "2026-12-28T00:45:41.538343+00:00",
+  "acceptance": "A fix must improve fresh TTFT across short and longer prompts without a reproducible generation regression; same model/quant/High/MTP/context/resource guards.",
+  "directions": [
+    "Restore RAM usage tracking while deferring actual GPU-cache swaps; verify actual RAM promotions, memory residency and timings.",
+    "Check official released engine fixes against the current pinned engine without replacing the verified deployment.",
+    "Screen only materially different data-movement strategies; rejected short-only configurations stay rejected."
+  ],
+  "preserve": [
+    "B70/gateway/router",
+    "other GPUs",
+    "driver",
+    "4GiB host RAM reserve",
+    "512MiB VRAM reserve",
+    "shared GPU lease",
+    "existing client configurations"
+  ]
+}

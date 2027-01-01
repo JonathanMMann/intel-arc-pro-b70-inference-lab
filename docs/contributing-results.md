@@ -9,6 +9,18 @@
 
 Do not commit model weights, container layers, compiled extensions, credentials, private endpoints, home-directory paths, or full environment dumps.
 
+`tools/validate_repo.py` includes publication privacy checks for versioned and
+nonignored candidate files. It flags recognizable credentials, personal contact
+addresses, home paths, private service URLs and hardware UUIDs without printing
+matched values. Synthetic incident IPs, documented example addresses, loopback
+endpoints and explicit offline credential fixtures remain distinguishable from
+runtime secrets. Public artifacts must use stable placeholders for private-range
+incident addresses and withhold operational logs/container inspections. Ignored
+private workspaces and Python caches are not publication
+candidates; tracked files are checked even when an ignore rule matches them.
+Use GitHub's noreply address for commit attribution when keeping a personal email
+out of new Git history.
+
 For a complete default Qwen4 concurrency session, use
 `tools/import_concurrency_results.py --help`. It exports reviewed timing evidence,
 records source/public hashes, adds canonical `series` records for the pinned

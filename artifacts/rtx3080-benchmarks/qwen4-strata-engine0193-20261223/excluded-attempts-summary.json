@@ -1,0 +1,26 @@
+{
+  "engine0189-sort": {
+    "reason": "Registry extraction overlapped the initial request sequence; excluded from the clean engine comparison. Prior cache history was then restarted for both clean arms.",
+    "all_decode_tokens_per_second": [
+      16.80393370750625,
+      29.552514193392366,
+      31.918611395660395
+    ],
+    "source_sha256": {
+      "results.json": "3f5d83f259ad37125a4ff6aeae11d7fa733f1a2e26778241619ad140930f6139",
+      "traffic.jsonl": "c29a37e82392e99a76975110d2c3070b30f8bbdd7240ec2f97c5fd0afef96922"
+    }
+  },
+  "engine0189-code": {
+    "reason": "Registry extraction overlapped the initial request sequence; excluded from the clean engine comparison. Prior cache history was then restarted for both clean arms.",
+    "all_decode_tokens_per_second": [
+      22.823001670004615,
+      29.75005395120519,
+      30.642635194922637
+    ],
+    "source_sha256": {
+      "results.json": "41e40f63e4e484d89d1a68340d3004efa4dcffe1e46521aa6681ec52a04d4397",
+      "traffic.jsonl": "261680c24c03029559cb452af046a452d6c97922f1c54f598a2083296e52fd96"
+    }
+  }
+}

@@ -1,0 +1,782 @@
+{
+  "target_tokens_per_second": 100,
+  "kind": "short_diagnostic_engine_comparison",
+  "full_suite": false,
+  "groups": {
+    "engine0189-clean-sort": {
+      "source_sha256": {
+        "results.json": "12eca60ec7cbba76d310d2635e68b600955f4fc2086e5a1bbce5ae8741977ea0",
+        "traffic.jsonl": "100275fc67bfeb615c596f114f4e7d698d221842717d05ec721e4a3c4833da9c"
+      },
+      "all_decode_tokens_per_second": [
+        17.99145254165011,
+        32.2350146248721,
+        31.816518580934698
+      ],
+      "all_ttft_seconds": [
+        1.291545746003976,
+        0.19788201799383387,
+        0.19410890401923098
+      ],
+      "mixed_decode_median": 31.816518580934698,
+      "warm_decode_median": 32.0257666029034,
+      "effective_engine": {
+        "version": "0.1.89",
+        "max_context": 65536,
+        "kv": "int8",
+        "kv_resident": 16384,
+        "expert_slots": 2839,
+        "expert_cache_mib": 4613,
+        "arena_mib": 6435,
+        "pool_workers": 3,
+        "pcie_frac": "0.10",
+        "mtp_max": 3,
+        "spec_min_p": "0.50",
+        "prefill_cap": 8192,
+        "drafting": "mtp",
+        "images": false
+      },
+      "requests": [
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 472,
+              "seconds": 29.75227256200742,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 339126.43855932204,
+                "max": 904638,
+                "p95": 901562
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 362700.81991525425,
+                "max": 1020263,
+                "p95": 884912
+              },
+              "minimum_host_available_bytes": 6177861632
+            },
+            "decode": {
+              "samples": 450,
+              "seconds": 28.402376006997656,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 346963.9,
+                "max": 904638,
+                "p95": 901611
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 365210.0133333333,
+                "max": 1020263,
+                "p95": 884960
+              },
+              "minimum_host_available_bytes": 6177861632
+            }
+          },
+          "nvme_read_bytes": 11835555840,
+          "b70_liveness_seconds": 0.08203302201582119
+        },
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 49
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 254,
+              "seconds": 16.050717819976853,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 365357.2598425197,
+                "max": 906347,
+                "p95": 901123
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 386665.2834645669,
+                "max": 972167,
+                "p95": 886035
+              },
+              "minimum_host_available_bytes": 6296428544
+            },
+            "decode": {
+              "samples": 250,
+              "seconds": 15.852327226981288,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 369847.124,
+                "max": 906347,
+                "p95": 901123
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 383644.712,
+                "max": 972167,
+                "p95": 886035
+              },
+              "minimum_host_available_bytes": 6296428544
+            }
+          },
+          "nvme_read_bytes": 4083146752,
+          "b70_liveness_seconds": 0.0869621140009258
+        },
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 49
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 256,
+              "seconds": 16.255499079008587,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 387038.5390625,
+                "max": 904589,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 389649.9453125,
+                "max": 1094091,
+                "p95": 887548
+              },
+              "minimum_host_available_bytes": 6342762496
+            },
+            "decode": {
+              "samples": 253,
+              "seconds": 16.06083955100621,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 390807.3122529644,
+                "max": 904589,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 386998.00790513837,
+                "max": 1094091,
+                "p95": 887548
+              },
+              "minimum_host_available_bytes": 6342762496
+            }
+          },
+          "nvme_read_bytes": 3562721280,
+          "b70_liveness_seconds": 0.07892059002188034
+        }
+      ]
+    },
+    "engine0189-clean-code": {
+      "source_sha256": {
+        "results.json": "55b8b5dd3449c3623b17fdd8efa67b97f9bd636d761ca4965e1076b56b88dfc4",
+        "traffic.jsonl": "e1f6fb3adcc4cca65405c1a7d1f27c0740f18d0671424013d0fc447471993036"
+      },
+      "all_decode_tokens_per_second": [
+        22.854895229672476,
+        28.608288083224416,
+        30.590686918624492
+      ],
+      "all_ttft_seconds": [
+        1.8284933870017994,
+        0.17976522800745443,
+        0.17961158000980504
+      ],
+      "mixed_decode_median": 28.608288083224416,
+      "warm_decode_median": 29.599487500924454,
+      "effective_engine": {
+        "version": "0.1.89",
+        "max_context": 65536,
+        "kv": "int8",
+        "kv_resident": 16384,
+        "expert_slots": 2839,
+        "expert_cache_mib": 4613,
+        "arena_mib": 6435,
+        "pool_workers": 3,
+        "pcie_frac": "0.10",
+        "mtp_max": 3,
+        "spec_min_p": "0.50",
+        "prefill_cap": 8192,
+        "drafting": "mtp",
+        "images": false
+      },
+      "requests": [
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 384,
+              "seconds": 24.187416252010735,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 337608.1067708333,
+                "max": 904003,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 358499.6015625,
+                "max": 1050781,
+                "p95": 884960
+              },
+              "minimum_host_available_bytes": 6317850624
+            },
+            "decode": {
+              "samples": 355,
+              "seconds": 22.358448589016916,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 358264.93802816904,
+                "max": 904003,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 359223.8309859155,
+                "max": 1050781,
+                "p95": 886035
+              },
+              "minimum_host_available_bytes": 6317850624
+            }
+          },
+          "nvme_read_bytes": 11075219456,
+          "b70_liveness_seconds": 0.08291209102026187
+        },
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 54
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 284,
+              "seconds": 18.04201222100528,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 384500.176056338,
+                "max": 904052,
+                "p95": 901464
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 384416.51056338026,
+                "max": 989062,
+                "p95": 897167
+              },
+              "minimum_host_available_bytes": 6256721920
+            },
+            "decode": {
+              "samples": 281,
+              "seconds": 17.86195659500663,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 386230.48398576514,
+                "max": 904052,
+                "p95": 901464
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 384896.5516014235,
+                "max": 989062,
+                "p95": 898095
+              },
+              "minimum_host_available_bytes": 6256721920
+            }
+          },
+          "nvme_read_bytes": 4936138752,
+          "b70_liveness_seconds": 0.09932507300982252
+        },
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 54
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 266,
+              "seconds": 16.884355040005175,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 379400.47744360904,
+                "max": 907373,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 392185.1090225564,
+                "max": 997314,
+                "p95": 888525
+              },
+              "minimum_host_available_bytes": 6343942144
+            },
+            "decode": {
+              "samples": 263,
+              "seconds": 16.704430382989813,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 382967.2319391635,
+                "max": 907373,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 390152.12927756656,
+                "max": 997314,
+                "p95": 888525
+              },
+              "minimum_host_available_bytes": 6343942144
+            }
+          },
+          "nvme_read_bytes": 4496101376,
+          "b70_liveness_seconds": 0.08776491400203668
+        }
+      ]
+    },
+    "engine0193-sort": {
+      "source_sha256": {
+        "results.json": "d81e611a3142b56cc80dffc5067ef6ed12cd5f658a05e6c6638a5cdb6afd0e49",
+        "traffic.jsonl": "fc3ae0355d81964fe66e18cb9e52ff92638244c4549bb9317fcaf13a47a8395e"
+      },
+      "all_decode_tokens_per_second": [
+        17.99132986878017,
+        34.36800242502448,
+        32.86977719503191
+      ],
+      "all_ttft_seconds": [
+        1.187982166011352,
+        0.19989149601315148,
+        0.1911862199776806
+      ],
+      "mixed_decode_median": 32.86977719503191,
+      "warm_decode_median": 33.61888981002819,
+      "effective_engine": {
+        "version": "0.1.93",
+        "max_context": 65536,
+        "kv": "int8",
+        "kv_resident": 16384,
+        "expert_slots": 2839,
+        "expert_cache_mib": 4613,
+        "arena_mib": 6430,
+        "pool_workers": 3,
+        "pcie_frac": "0.10",
+        "mtp_max": 3,
+        "spec_min_p": "0.50",
+        "prefill_cap": 8192,
+        "drafting": "mtp",
+        "images": false
+      },
+      "requests": [
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 470,
+              "seconds": 29.590812931011897,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 337157.5978723404,
+                "max": 909277,
+                "p95": 901660
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 355980.45531914895,
+                "max": 1058447,
+                "p95": 884667
+              },
+              "minimum_host_available_bytes": 6189899776
+            },
+            "decode": {
+              "samples": 451,
+              "seconds": 28.402569666999625,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 346720.0022172949,
+                "max": 909277,
+                "p95": 901708
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 355085.667405765,
+                "max": 1058447,
+                "p95": 885107
+              },
+              "minimum_host_available_bytes": 6189899776
+            }
+          },
+          "nvme_read_bytes": 11969490944,
+          "b70_liveness_seconds": 0.10135285899741575
+        },
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 49
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 238,
+              "seconds": 15.068461955001112,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 375857.2899159664,
+                "max": 977294,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 360390.9579831933,
+                "max": 981201,
+                "p95": 893603
+              },
+              "minimum_host_available_bytes": 6438236160
+            },
+            "decode": {
+              "samples": 234,
+              "seconds": 14.86848125999677,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 381076.3205128205,
+                "max": 977294,
+                "p95": 901318
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 358631.53846153844,
+                "max": 981201,
+                "p95": 893603
+              },
+              "minimum_host_available_bytes": 6438236160
+            }
+          },
+          "nvme_read_bytes": 4441686016,
+          "b70_liveness_seconds": 0.11619604501174763
+        },
+        {
+          "usage": {
+            "prompt_tokens": 54,
+            "completion_tokens": 512,
+            "total_tokens": 566,
+            "prompt_tokens_details": {
+              "cached_tokens": 49
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 250,
+              "seconds": 15.864185229991563,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 379361.64,
+                "max": 904638,
+                "p95": 901513
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 398963.256,
+                "max": 993701,
+                "p95": 892822
+              },
+              "minimum_host_available_bytes": 6619271168
+            },
+            "decode": {
+              "samples": 245,
+              "seconds": 15.546196038019843,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 379843.0857142857,
+                "max": 904638,
+                "p95": 901513
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 398617.84897959186,
+                "max": 993701,
+                "p95": 892822
+              },
+              "minimum_host_available_bytes": 6619271168
+            }
+          },
+          "nvme_read_bytes": 3734589440,
+          "b70_liveness_seconds": 0.08764347099349834
+        }
+      ]
+    },
+    "engine0193-code": {
+      "source_sha256": {
+        "results.json": "6ac5a271748dae7debef4b357f06fbb35094b375ea52ec56f49afb4c09966b56",
+        "traffic.jsonl": "37df6646066bb226aaa51dbc40254f77a924f7f6136eed7ab0e302b0dac5168d"
+      },
+      "all_decode_tokens_per_second": [
+        21.87837504279655,
+        31.65073773478641,
+        33.8287714627067
+      ],
+      "all_ttft_seconds": [
+        1.887780118995579,
+        0.18211811600485817,
+        0.1764652499987278
+      ],
+      "mixed_decode_median": 31.65073773478641,
+      "warm_decode_median": 32.73975459874656,
+      "effective_engine": {
+        "version": "0.1.93",
+        "max_context": 65536,
+        "kv": "int8",
+        "kv_resident": 16384,
+        "expert_slots": 2839,
+        "expert_cache_mib": 4613,
+        "arena_mib": 6430,
+        "pool_workers": 3,
+        "pcie_frac": "0.10",
+        "mtp_max": 3,
+        "spec_min_p": "0.50",
+        "prefill_cap": 8192,
+        "drafting": "mtp",
+        "images": false
+      },
+      "requests": [
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 0
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 399,
+              "seconds": 25.24443137200433,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 346735.75187969924,
+                "max": 907470,
+                "p95": 901513
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 366121.2932330827,
+                "max": 1079248,
+                "p95": 887109
+              },
+              "minimum_host_available_bytes": 6446321664
+            },
+            "decode": {
+              "samples": 369,
+              "seconds": 23.35639639600413,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 367573.68834688346,
+                "max": 907470,
+                "p95": 901562
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 369785.0243902439,
+                "max": 1079248,
+                "p95": 887158
+              },
+              "minimum_host_available_bytes": 6446321664
+            }
+          },
+          "nvme_read_bytes": 11794067456,
+          "b70_liveness_seconds": 0.09589991101529449
+        },
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 54
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 257,
+              "seconds": 16.32753457900253,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 384856.906614786,
+                "max": 904150,
+                "p95": 901562
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 378437.72762645915,
+                "max": 993554,
+                "p95": 887744
+              },
+              "minimum_host_available_bytes": 6330687488
+            },
+            "decode": {
+              "samples": 255,
+              "seconds": 16.14496332698036,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 387207.30980392155,
+                "max": 904150,
+                "p95": 901562
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 379132.20392156864,
+                "max": 993554,
+                "p95": 887744
+              },
+              "minimum_host_available_bytes": 6330687488
+            }
+          },
+          "nvme_read_bytes": 4313538560,
+          "b70_liveness_seconds": 0.10239989799447358
+        },
+        {
+          "usage": {
+            "prompt_tokens": 59,
+            "completion_tokens": 512,
+            "total_tokens": 571,
+            "prompt_tokens_details": {
+              "cached_tokens": 54
+            },
+            "completion_tokens_details": {
+              "reasoning_tokens": 0
+            },
+            "service_tier": "standard"
+          },
+          "traffic": {
+            "whole_request": {
+              "samples": 241,
+              "seconds": 15.282389908999903,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 385554.45643153525,
+                "max": 905224,
+                "p95": 901416
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 393617.49377593363,
+                "max": 974658,
+                "p95": 885839
+              },
+              "minimum_host_available_bytes": 6658547712
+            },
+            "decode": {
+              "samples": 238,
+              "seconds": 15.105485003005015,
+              "nominal_sample_interval_seconds": 0.02,
+              "method": "NVML KB/s over20ms hardware windows; sampled rates, not integrated byte counters. Observer overhead present in both engine comparisons.",
+              "pcie_device_tx_kb_s": {
+                "mean": 389599.2899159664,
+                "max": 905224,
+                "p95": 901416
+              },
+              "pcie_device_rx_kb_s": {
+                "mean": 393037.8907563025,
+                "max": 974658,
+                "p95": 885839
+              },
+              "minimum_host_available_bytes": 6658547712
+            }
+          },
+          "nvme_read_bytes": 4006883328,
+          "b70_liveness_seconds": 0.15536674298346043
+        }
+      ]
+    }
+  },
+  "limitations": [
+    "One shared host; B70 actively serving; recorded CPU/IO may differ between runs.",
+    "Fresh engine processes but no host page-cache flush; first request and repeated-prefix samples separated.",
+    "NVML reports sampled20ms windows. These are not exact PCIe byte totals; the observer is present in both arms.",
+    "These are not the original high-reasoning llamaperf standard-1 workload; do not claim a speedup ratio against1.85tok/s."
+  ],
+  "target_met": false
+}

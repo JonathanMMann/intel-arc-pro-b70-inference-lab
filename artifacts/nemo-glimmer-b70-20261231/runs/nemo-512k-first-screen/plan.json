@@ -1,0 +1,16 @@
+{
+  "created_utc": "2026-12-31T04:27:47.482765+00:00",
+  "arguments": {
+    "profiles": "nemo-eos1-mtp2-512k.json",
+    "out": "b70-nemo-glimmer/runs/nemo-512k-first-screen",
+    "workload": "b70-nemo-glimmer/runs/nemo-fixed-depth-v1.json",
+    "depth_repeats": 1,
+    "fresh_repeats": 3,
+    "suite": "mixed",
+    "tokens": 512,
+    "top_p": 1,
+    "top_k": 0,
+    "min_p": 0.005
+  },
+  "method": "Exploratory serial screen, all raw evidence retained. Selected gains require a subsequent interleaved AB/BA confirmation."
+}

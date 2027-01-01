@@ -1,0 +1,274 @@
+{
+  "passed": true,
+  "greedy_native_count_and_eos_checks": [
+    {
+      "index": 0,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 1,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 2,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 3,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 4,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 5,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 6,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 7,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 8,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 9,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 10,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 11,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 12,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 13,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 14,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 15,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 16,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 17,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 18,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 19,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 20,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 21,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 22,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 23,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 24,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 25,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 26,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    },
+    {
+      "index": 27,
+      "request_equal": true,
+      "prompt_tokens_equal": true,
+      "completion_tokens_equal": true,
+      "positive_completion": true,
+      "finish_reason_equal": true,
+      "uncached": true
+    }
+  ],
+  "copy_enabled": true,
+  "copy_activity": {
+    "greedy": {
+      "rounds": 179,
+      "positive_commits": 148,
+      "proposed": 1870,
+      "kept": 1381
+    },
+    "coin": {
+      "rounds": 2906,
+      "positive_commits": 2393,
+      "proposed": 32041,
+      "kept": 6682
+    }
+  },
+  "source_assessment_sha256": "90b5aee0535ec9e8bf75fb5ad312f4e57a9e8ff63bba2e352e3fee90f1d01138",
+  "note": "Adds native count/EOS and positive-copy-commit checks to the author text/distribution controls. Sampled text is not required to match across proposal policies."
+}

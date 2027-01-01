@@ -1,0 +1,17 @@
+{
+  "target": "<USER_HOME>/Desktop/AI Scripts/intel-arc-pro-b70-inference-lab/benchmarks/run_code_document_depth.py",
+  "target_sha256": "e2b519f73b65b1cbe69153b73837ae2178b7acbf4f815cb83fb6a74b789ad199",
+  "argv": [
+    "--url",
+    "http://127.0.0.1:8001",
+    "--model",
+    "nemochonk-exl3",
+    "--source-dir",
+    "<USER_HOME>/Desktop/AI Scripts/xenithium-qwen4/source",
+    "--out-dir",
+    "<WORKSPACE>/runs/nemo-finalist-second-continuation/full/speed/public-code-120k",
+    "--engine-prefix-cache",
+    "disabled"
+  ],
+  "note": "Unchanged owner runner retains historical timing. Raw copies permit strict validity and first-to-last SSE analysis."
+}

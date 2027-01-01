@@ -1,0 +1,47 @@
+{
+  "candidate": "profile-fixedlink-alias.json",
+  "control": "matched-normal",
+  "reasoning": "High server default; first reasoning/content token",
+  "workloads": {
+    "short": {
+      "control_ttft_seconds": 3.3057201349999996,
+      "candidate_ttft_seconds": 2.8365430340000004,
+      "ttft_reduction_percent": 14.192886325508603,
+      "control_generation_tps": 103.81289800903298,
+      "candidate_generation_tps": 107.00994449708917,
+      "generation_change_percent": 3.0796235818192796
+    },
+    "4000": {
+      "control_ttft_seconds": 9.791862350999995,
+      "candidate_ttft_seconds": 9.213920638000003,
+      "ttft_reduction_percent": 5.90226549641979,
+      "control_generation_tps": 100.34938720232316,
+      "candidate_generation_tps": 112.98730268852883,
+      "generation_change_percent": 12.593913962548942
+    },
+    "16000": {
+      "control_ttft_seconds": 30.0628638065,
+      "candidate_ttft_seconds": 28.819884638999998,
+      "ttft_reduction_percent": 4.134600001850974,
+      "control_generation_tps": 96.87704677491536,
+      "candidate_generation_tps": 103.6585876983203,
+      "generation_change_percent": 7.000152408816929
+    },
+    "32000": {
+      "control_ttft_seconds": 57.256844128999994,
+      "candidate_ttft_seconds": 55.36380039700001,
+      "ttft_reduction_percent": 3.306231352421285,
+      "control_generation_tps": 91.76226714219592,
+      "candidate_generation_tps": 94.22715766583615,
+      "generation_change_percent": 2.6861700352505347
+    }
+  },
+  "gates": {
+    "ttft_nonregression": true,
+    "short_ttft_improvement_at_least_3_percent": true,
+    "generation_nonregression": true,
+    "full_suite_and_publication": true,
+    "functional": true
+  },
+  "passed": true
+}

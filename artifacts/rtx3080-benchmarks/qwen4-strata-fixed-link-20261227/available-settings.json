@@ -1,0 +1,9 @@
+{
+  "engine": "0.1.93",
+  "settings": {
+    "STRATA_PREFILL_STAGE_GRP": true,
+    "STRATA_PREFILL_STAGED_SPARSE_EV": true,
+    "STRATA_REFILL_PARTS": true,
+    "STRATA_PREFILL_LM_R": true
+  }
+}

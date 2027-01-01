@@ -1,0 +1,12 @@
+[
+  {
+    "stage": "stop-nemo",
+    "returncode": 0,
+    "elapsed_s": 0.11373795999679714
+  },
+  {
+    "stage": "1-launch",
+    "returncode": 0,
+    "elapsed_s": 8.937085199999274
+  }
+]

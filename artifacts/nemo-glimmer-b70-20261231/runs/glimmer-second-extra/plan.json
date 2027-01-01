@@ -1,0 +1,8 @@
+{
+  "profiles": [
+    "glimmer-nt-baseline.json",
+    "glimmer-nt-bf16-kv.json",
+    "glimmer-nt-neo2644-system.json"
+  ],
+  "scope": "Independent second-pass cold screens; same fresh code1024 and fixed native4K/32K/100K holdouts. BF16 KV is an intentional precision alternative, not a lossless-equivalence claim against INT8 KV. Driver-only mode retains all model weights, KV precision and compiled application code. Selected speed gains need held-seed ABBA and affected correctness/graded quality checks."
+}

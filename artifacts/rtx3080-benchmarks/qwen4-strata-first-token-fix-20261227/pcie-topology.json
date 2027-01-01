@@ -1,0 +1,68 @@
+{
+  "at": "2026-12-28T01:03:32.274516+00:00",
+  "gpu_sysfs_path": "/sys/devices/pci0000:00/0000:00:02.1/0000:06:00.0/0000:07:05.0/0000:0a:00.0",
+  "upstream": [
+    {
+      "pci_address": "0000:0a:00.0",
+      "vendor": "0x10de",
+      "device": "0x2206",
+      "current_link_speed": "8.0 GT/s PCIe",
+      "current_link_width": "1",
+      "max_link_speed": "16.0 GT/s PCIe",
+      "max_link_width": "16"
+    },
+    {
+      "pci_address": "0000:07:05.0",
+      "vendor": "0x1022",
+      "device": "0x43f5",
+      "current_link_speed": "8.0 GT/s PCIe",
+      "current_link_width": "1",
+      "max_link_speed": "8.0 GT/s PCIe",
+      "max_link_width": "1"
+    },
+    {
+      "pci_address": "0000:06:00.0",
+      "vendor": "0x1022",
+      "device": "0x43f4",
+      "current_link_speed": "16.0 GT/s PCIe",
+      "current_link_width": "4",
+      "max_link_speed": "16.0 GT/s PCIe",
+      "max_link_width": "4"
+    },
+    {
+      "pci_address": "0000:00:02.1",
+      "vendor": "0x1022",
+      "device": "0x14db",
+      "current_link_speed": "16.0 GT/s PCIe",
+      "current_link_width": "4",
+      "max_link_speed": "32.0 GT/s PCIe",
+      "max_link_width": "4"
+    }
+  ],
+  "board": {
+    "board_vendor": "ASUSTeK COMPUTER INC.",
+    "board_name": "B650E MAX GAMING WIFI W",
+    "board_version": "Rev 1.xx"
+  },
+  "tree": "-[0000:00]-+-00.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Root Complex\n           +-00.2  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge IOMMU\n           +-01.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge\n           +-01.1-[01-04]----00.0-[02-04]--+-01.0-[03]----00.0  Intel Corporation Battlemage G31 [Arc Pro B70]\n           |                               \\-02.0-[04]----00.0  Intel Corporation Device e2f7\n           +-01.2-[05]----00.0  Micron/Crucial Technology P3 Plus NVMe PCIe SSD (DRAM-less)\n           +-02.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge\n           +-02.1-[06-0f]----00.0-[07-0f]--+-00.0-[08]--\n           |                               +-04.0-[09]--\n           |                               +-05.0-[0a]--+-00.0  NVIDIA Corporation GA102 [GeForce RTX 3080]\n           |                               |            \\-00.1  NVIDIA Corporation GA102 High Definition Audio Controller\n           |                               +-08.0-[0b]--\n           |                               +-0a.0-[0c]----00.0  Realtek Semiconductor Co., Ltd. RTL8125 2.5GbE Controller\n           |                               +-0b.0-[0d]----00.0  MEDIATEK Corp. MT7922 802.11ax PCI Express Wireless Network Adapter\n           |                               +-0c.0-[0e]----00.0  Advanced Micro Devices, Inc. [AMD] 600 Series Chipset USB 3.2 Controller\n           |                               \\-0d.0-[0f]----00.0  Advanced Micro Devices, Inc. [AMD] 600 Series Chipset SATA Controller\n           +-03.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge\n           +-04.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge\n           +-08.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Dummy Host Bridge\n           +-08.1-[10]--+-00.0  Advanced Micro Devices, Inc. [AMD/ATI] Raphael\n           |            +-00.1  Advanced Micro Devices, Inc. [AMD/ATI] Radeon High Definition Audio Controller\n           |            +-00.2  Advanced Micro Devices, Inc. [AMD] Family 19h PSP/CCP\n           |            +-00.3  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI\n           |            +-00.4  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 3.1 xHCI\n           |            \\-00.6  Advanced Micro Devices, Inc. [AMD] Ryzen HD Audio Controller\n           +-08.3-[11]----00.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge USB 2.0 xHCI\n           +-14.0  Advanced Micro Devices, Inc. [AMD] FCH SMBus Controller\n           +-14.3  Advanced Micro Devices, Inc. [AMD] FCH LPC Bridge\n           +-18.0  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 0\n           +-18.1  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 1\n           +-18.2  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 2\n           +-18.3  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 3\n           +-18.4  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 4\n           +-18.5  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 5\n           +-18.6  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 6\n           \\-18.7  Advanced Micro Devices, Inc. [AMD] Raphael/Granite Ridge Data Fabric; Function 7\n",
+  "manufacturer_manual": "https://dlcdnets.asus.com/pub/ASUS/mb/SocketAM5/B650E_MAX_GAMING_WIFI_W/E25799_B650E_MAX_GAMING_WIFI_W_EM_WEB.pdf",
+  "empty_alternative_ports": [
+    {
+      "address": "0000:07:00.0",
+      "max_link_speed": "16.0 GT/s PCIe",
+      "max_link_width": "4"
+    },
+    {
+      "address": "0000:07:04.0",
+      "max_link_speed": "8.0 GT/s PCIe",
+      "max_link_width": "1"
+    },
+    {
+      "address": "0000:07:08.0",
+      "max_link_speed": "16.0 GT/s PCIe",
+      "max_link_width": "2"
+    }
+  ],
+  "manufacturer_specs": "https://www.asus.com/motherboards-components/motherboards/others/b650e-max-gaming-wifi/techspec/",
+  "slot_mapping_note": "The board specifies one chipset Gen4 x4 slot, two chipset Gen3 x1 slots, and a chipset M.2 Gen4 x2 port. Empty bridge07:00.0 is Gen4x4; the3080 is below Gen3x1 bridge07:05.0. Physical accessibility requires user inspection."
+}

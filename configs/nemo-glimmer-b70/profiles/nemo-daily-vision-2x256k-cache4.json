@@ -1,0 +1,93 @@
+{
+  "name": "nemo-daily-vision-2x262144-cache4",
+  "container": "b70-nemo-exl3",
+  "image": "b70-nemo-glimmer/xe-serve:v0.20.1-http-eos1",
+  "model": "nemochonk-exl3",
+  "port": 8001,
+  "environment": {
+    "ZE_AFFINITY_MASK": "0",
+    "ZE_FLAT_DEVICE_HIERARCHY": "FLAT",
+    "XE_NC_DRAFT_LIST": "/lists/draft-vocab.i32",
+    "XE_NC_DRAFT_RULE": "1",
+    "XE_NC_MTP_CONF": "0.3",
+    "XE_NC_SHARED_MIN_P": "1",
+    "XE_NC_TOOL_GRAMMAR": "1",
+    "XE_UNCOMPRESSED": "all",
+    "XE_NC_WIDE_MAX": "65536",
+    "XE_NC_KV_POOL_TOKENS": "524288",
+    "XE_NC_VISION_EXL3": "0"
+  },
+  "args": [
+    "-c",
+    "set -eu; IFS= read -r XE_API_KEY </run/inference.key; export XE_API_KEY; exec /xe/build/xe-serve \"$@\"",
+    "--",
+    "serve",
+    "--model",
+    "/models/nemo-exl3-sc-3.12bpw",
+    "--served-model-name",
+    "nemochonk-exl3",
+    "--device",
+    "0",
+    "--mtp-k",
+    "3",
+    "--max-concurrent",
+    "2",
+    "--max-seq",
+    "262144",
+    "--moe-host-gb",
+    "24",
+    "--vision",
+    "--no-update-check",
+    "--host",
+    "0.0.0.0",
+    "--port",
+    "8000",
+    "--kernels",
+    "/opt/xe-serve/kernels",
+    "--vram-reserve-mb",
+    "256",
+    "--moe-hot-profile",
+    "/cache/nemo-best-second/experts.nchp",
+    "--prefix-cache-mb",
+    "4096",
+    "--vision-residency",
+    "ram"
+  ],
+  "auth": true,
+  "entrypoint": "bash",
+  "mounts": [
+    {
+      "source": "source/xe-serve-nemo-f9-tuned",
+      "target": "/xe"
+    },
+    {
+      "source": "source/nemo-b70/data",
+      "target": "/lists"
+    }
+  ],
+  "initial_files": [
+    {
+      "source": "source/nemo-b70/data/expert-usage.nchp.b0-40",
+      "cache_target": "nemo-best-second/experts.nchp.b0-40",
+      "sha256": "2c7f135c2a2cbe5db39f78f38913f8ddac9007f6aeb4821b81d435706b84f764"
+    }
+  ],
+  "runtime_files": [
+    {
+      "path": "source/xe-serve-nemo-f9-tuned/build/xe-serve",
+      "sha256": "4ef7a57cf6808efd3c5c688dd2944497bfeb47253f53f4645d0ae1d03b4fbe3a"
+    },
+    {
+      "path": "source/nemo-b70/data/draft-vocab.i32",
+      "sha256": "12f6b3adfd30ac8f7c6afcfde2ee9eeedf3a4d71fbf1c5ee4fd223a395f3a1d8"
+    }
+  ],
+  "serving_requirements": {
+    "capabilities": {
+      "vision": true,
+      "max_seq": 262144,
+      "max_concurrent": 2
+    },
+    "shared_kv_pool_tokens": 524288
+  }
+}

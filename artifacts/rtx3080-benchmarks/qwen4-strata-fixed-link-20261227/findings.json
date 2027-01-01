@@ -1,0 +1,74 @@
+{
+  "physical_constraint": "User confirms Gen4x4 slot blocked; relocation is ruled out.",
+  "candidate_directions": [
+    {
+      "profile": "profile-fix-ram-prompt.json",
+      "purpose": "Use RAM adaptation that is active rather than inert; measure all depths before adoption."
+    },
+    {
+      "profile": "profile-fixedlink-stage64.json",
+      "purpose": "Increase staged expert ring from32 to64 and suppress unused per-copy events. Official source explicitly identifies32-slot grouping as limiting copy/compute overlap. Same kernels/weights/precision; increases temporary workspace modestly.",
+      "settings": {
+        "STRATA_PREFILL_STAGE_GRP": 64,
+        "STRATA_PREFILL_STAGED_SPARSE_EV": 1
+      }
+    },
+    {
+      "profile": "profile-fixedlink-alias.json",
+      "purpose": "Official opt-in scratch-buffer lifetime aliasing: GDN/QSA/PLE/GEMM/verify buffers can reuse disjoint lifetimes, reducing temporary expert-cache eviction without changing kernel math or model.",
+      "setting": "STRATA_PF_ALIAS=1",
+      "source": "Official v0.2.41 engine/include/strata/core/pf_alias.hpp saved with source-receipt.json"
+    },
+    {
+      "profile": "profile-fixedlink-owned-alias.json",
+      "purpose": "Combine new exact buffer aliasing with dedicated4096-token prompt workspace and exact sizing. Unlike rejected1024-token workspace tests, keep the current chunk size and CPU threshold; disable layer-major walk. Screen generation and4K before longer testing."
+    }
+  ],
+  "ruled_out_without_benchmark": [
+    {
+      "setting": "STRATA_REFILL_PARTS=1",
+      "reason": "FileExpertSource::blob_parts returns0 for direct/unbuffered reads; this candidate would be inert in the retained storage path."
+    },
+    {
+      "setting": "STRATA_PF_HC_REGION=1",
+      "reason": "Already enabled by the native RTX30 exact default; not a new optimization."
+    },
+    {
+      "setting": "STRATA_PREFILL_CPU_SHARE_NT>256",
+      "reason": "Official native CUDA implementation clamps this to256; not a new optimization."
+    },
+    {
+      "setting": "--prefill-head-alias",
+      "reason": "Official path lends almost the whole cache and caps chunks at2048; additionally reloads output head and may invalidate captured graphs. It does not target fewer transfers under this retained cache placement."
+    }
+  ],
+  "source": "Official Strata source retained in evidence/optimization-20261227/source; proposed env settings confirmed present in loaded released0.1.93 binary; no custom engine build.",
+  "stage64_result": {
+    "short_ttft_seconds": 3.198722122,
+    "four_k_ttft_seconds": 9.800655947,
+    "decision": "Reject: no useful gain versus RAM-tracking candidate."
+  },
+  "alias_observation": {
+    "before_borrowed_slots": 948,
+    "after_borrowed_slots": 750,
+    "same_gpu_cache_slots": 2839,
+    "temporary_memory_before_gib": 1.5,
+    "temporary_memory_after_gib": 1.19,
+    "performance_not_yet_validated": false
+  },
+  "owned_alias_result": {
+    "short_ttft_seconds": 3.0075320185,
+    "four_k_ttft_seconds": 8.2269179175,
+    "short_generation_tps": 82.4086748947,
+    "four_k_generation_tps": 88.4346548979,
+    "decision": "Reject: substantial generation regression, despite faster4K first token."
+  },
+  "alias_screen": {
+    "short_ttft_seconds": 2.9337567785,
+    "four_k_ttft_seconds": 9.1392785725,
+    "short_generation_tps": 101.7661967426,
+    "four_k_generation_tps": 105.6941007138,
+    "decision": "Proceed to matched control and full validation; not adopted from two-run screen."
+  },
+  "public_explanation": "The user confirmed the wider slot is blocked. This pass keeps the existing Gen3x1 connection. The selected software settings make RAM-cache adaptation active, reuse temporary GPU buffers across disjoint lifetimes, and balance CPU prompt work with a192-token expert cutoff. The GPU cache keeps2839 slots; the4K temporary cache loan falls from948 slots (1.50GiB) to750 (1.19GiB). No model weights or quantization changed; no custom engine was built.\n\n| Prompt target | Normal TTFT, s | Selected TTFT, s | Reduction | Normal generation, tok/s | Selected generation, tok/s |\n|---|---:|---:|---:|---:|---:|\n| short | 3.306 | 2.817 | 14.8% | 103.81 | 110.79 |\n| 4000 | 9.792 | 8.744 | 10.7% | 100.35 | 107.78 |\n| 16000 | 30.063 | 27.340 | 9.1% | 96.88 | 99.07 |\n| 32000 | 57.257 | 52.024 | 9.1% | 91.76 | 93.47 |\n\nShort workloads use five measured requests after a warmup. The matched depth control uses two measured requests per depth; selected full-suite depths use three. Actual prompt depths vary slightly and are retained in comparison.json and every raw sample. All performance rows here use High default and MTP4; the established18-run lab chat subset explicitly uses thinking off.\n\n[Selected complete lab and pinned performance suite](../qwen4-strata-20261228t023448z/README.md). Both memory-reuse candidates passed functional and Pi/Hermes checks and the unchanged lab publication gates. The64K window remains capacity, not a filled64K test. No new ProxBench/128K result is claimed. The earlier byte counter described the preceding preset; it was not rerun for these new settings.\n\n[Official released memory-reuse rules](https://github.com/Niko1221/Strata/blob/v0.2.41/engine/include/strata/core/pf_alias.hpp) are identified by URL/hash in source-receipt.json. The38 measured diagnostic/control requests and all rejected settings remain in this artifact; full-suite samples are frozen in their separate canonical artifacts."
+}

@@ -1,0 +1,292 @@
+{
+  "compared": 19,
+  "passed": true,
+  "comparisons": [
+    {
+      "id": [
+        "chat-moe",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "chat-moe",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "chat-moe",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-cache",
+        0,
+        true
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-cache",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-cache",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-cache",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-parser",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-parser",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-parser",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-queue",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-queue",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "code-queue",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "ops-postgres",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "ops-postgres",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "ops-postgres",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "prose-lighthouse",
+        1,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "prose-lighthouse",
+        2,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    },
+    {
+      "id": [
+        "prose-lighthouse",
+        3,
+        false
+      ],
+      "checks": {
+        "request_sha256": true,
+        "output": true,
+        "prompt_tokens": true,
+        "completion_tokens": true,
+        "cached_tokens": true
+      },
+      "passed": true
+    }
+  ],
+  "scope": "UTF-8 generated text and actual usage counts for identical ordinary MTP requests; not a sampled token-ID reconstruction."
+}

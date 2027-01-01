@@ -1,0 +1,29 @@
+{
+  "checks": [
+    {
+      "name": "raw default preserved",
+      "passed": true
+    },
+    {
+      "name": "raw fixed length",
+      "passed": true
+    },
+    {
+      "name": "raw invalid rejected",
+      "passed": true
+    },
+    {
+      "name": "chat default preserved",
+      "passed": true
+    },
+    {
+      "name": "chat fixed length",
+      "passed": true
+    },
+    {
+      "name": "chat invalid rejected",
+      "passed": true
+    }
+  ],
+  "passed": true
+}

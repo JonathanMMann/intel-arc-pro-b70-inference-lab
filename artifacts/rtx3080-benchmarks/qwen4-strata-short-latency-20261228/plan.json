@@ -1,0 +1,14 @@
+{
+  "goal": "Fresh short-prompt first-token latency under1 second, including first High reasoning/content token.",
+  "fixed": "Same base model/UD-IQ4_XS,64K,INT8 KV,High,MTP on,3080 current physical slot; preserve B70/gateway/router and4GiB host reserve.",
+  "metric": "Pinned standard-1 ~584 input/256 output, fresh nonce first, one warmup and five measured requests for acceptance; no prefix-cache substitution.",
+  "steps": [
+    "Fresh phase and byte-volume profile on current accepted192 cutoff",
+    "Screen160 and128 cutoff using the same alias/RAM settings",
+    "Use the measured largest remaining stage to select further official runtime options",
+    "Validate candidates at short/4K/16K/32K and retain evidence in canonical lab",
+    "Adopt only verified improvement; keep goal active until short latency is under1s"
+  ],
+  "runtime_policy": "Official released engine only; no custom engine or unrelated fork.",
+  "temporary_ram": "Temporarily stop only previously authorized desktop panel/search services if needed, record original states and restore afterward."
+}

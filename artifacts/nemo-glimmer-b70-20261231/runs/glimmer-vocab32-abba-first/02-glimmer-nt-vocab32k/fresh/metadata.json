@@ -1,0 +1,69 @@
+{
+  "schema": "b70-fixed-fresh-v1",
+  "created_utc": "2026-12-31T06:12:03.850063+00:00",
+  "arguments": {
+    "url": "http://127.0.0.1:8002",
+    "model": "muse-glimmer-1.5-30b",
+    "out": "b70-nemo-glimmer/runs/glimmer-vocab32-abba-first/02-glimmer-nt-vocab32k/fresh",
+    "repeats": 3,
+    "tokens": 1024,
+    "suite": "code",
+    "effort": "low",
+    "temperature": 0.7,
+    "top_p": 0.95,
+    "top_k": 20,
+    "min_p": 0.0,
+    "warmup": 1,
+    "require_length": true,
+    "ignore_eos": false
+  },
+  "models": {
+    "object": "list",
+    "data": [
+      {
+        "id": "muse-glimmer-1.5-30b",
+        "object": "model",
+        "created": 1798697523,
+        "owned_by": "xenithium",
+        "root": "muse-glimmer-1.5-30b",
+        "parent": null,
+        "max_model_len": 524288,
+        "architecture": {
+          "input_modalities": [
+            "text"
+          ]
+        },
+        "reasoning_efforts": [
+          "low",
+          "medium",
+          "high",
+          "xhigh"
+        ],
+        "default_reasoning_effort": "xhigh",
+        "slots": 1,
+        "kv_layout": "per_slot",
+        "kv_pool_tokens": 524288,
+        "tensor_parallel": 1,
+        "devices": [
+          {
+            "name": "Intel(R) Arc(TM) Pro B70 Graphics",
+            "memory_bytes": 32530182144,
+            "memory_gb": 32,
+            "pci": "0000:03:00.0",
+            "driver": "1.17.39758+17"
+          }
+        ],
+        "build": "013c4c7-dirty",
+        "oneapi": "2026.2.0",
+        "machine": {
+          "os": "Ubuntu 26.04.1 LTS",
+          "kernel": "6.18.49-1-MANJARO",
+          "cpu": "AMD Ryzen 7 7700X 8-Core Processor",
+          "cpu_threads": 16,
+          "memory_gib": 62
+        }
+      }
+    ]
+  },
+  "method": "server usage; decode=(completion_tokens-1)/(last-first generated SSE event); includes reasoning; fixed prompts and seeds; no copy source supplied; warmups excluded"
+}

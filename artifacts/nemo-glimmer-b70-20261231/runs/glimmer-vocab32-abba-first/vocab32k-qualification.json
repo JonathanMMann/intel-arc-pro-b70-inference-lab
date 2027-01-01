@@ -1,0 +1,14 @@
+{
+  "selected_arm": "vocab32k",
+  "scope": "Fresh original code tasks; native low;T0.7/P0.95/K20/min_p0;1024 output;18 measured requests in AB/BA confirmation",
+  "source_confirmation": "runs/glimmer-vocab32-abba-first/confirmation.json",
+  "requests": 18,
+  "median_decode_tps": 139.0903638162814,
+  "pooled_decode_tps": 143.24356686948744,
+  "min_decode_tps": 126.66532784756072,
+  "max_decode_tps": 173.16136184788476,
+  "all_valid_fixed_and_zero_cache": true,
+  "qualified_over_150_median": false,
+  "qualified_over_150_pooled": false,
+  "note": "Both statistics remain visible. Pooled decode is total generated-token intervals divided by total decode time; a pooled qualification does not claim a median above150."
+}
