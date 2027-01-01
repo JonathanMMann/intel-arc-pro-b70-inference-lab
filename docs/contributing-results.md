@@ -33,6 +33,6 @@ incomplete or unverified results are rejected.
 five SVG charts from canonical series records. The web view automatically
 discovers these runs and links those charts; do not hand-edit SVG values.
 `tools/validate_repo.py` checks canonical values against raw phase evidence and
-checks that charts/tables are current. The GitHub workflow runs these checks on
-pushes and pull requests. It fails on stale charts rather than committing data
-changes automatically.
+checks that charts/tables are current. Run these checks locally before publishing.
+No GitHub Actions workflow is configured: chart generation, privacy checks and
+validation run on the local machine, with generated charts committed to Git.

@@ -1116,16 +1116,6 @@
       "local_modifications": "Known B70 settings applied to the validated F9 source port with the accepted release kernel pack; authentication and local runtime hashes added."
     },
     {
-      "path": ".github/workflows/validate.yml",
-      "sha256": "29bef803919967e9ada1de11d021aac143b1a2253dafb6b77b8b1788c7bf2c98",
-      "classification": "original",
-      "source_repository": "baseline",
-      "source_path": ".github/workflows/validate.yml",
-      "source_commit": null,
-      "license": "MIT",
-      "local_modifications": "Original B70 concurrency measurements, publication workflow or generated reporting"
-    },
-    {
       "path": "README.md",
       "sha256": "f75a8891f5f829cd63c2bf922a3c6daa9399d6a5d5dc2fe7bcea6c4252de5068",
       "classification": "original",
@@ -1287,7 +1277,7 @@
     },
     {
       "path": "docs/contributing-results.md",
-      "sha256": "038e6e11526a124d0f39f26a539ff5acf8b99fb9555e379af6ee84ad5e568377",
+      "sha256": "069a5d3ac82a94ccd0b374c3c20e6c639a1279770eb454adfb415127e1b77e6a",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/contributing-results.md",
