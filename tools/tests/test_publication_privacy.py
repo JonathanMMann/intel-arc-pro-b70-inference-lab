@@ -23,6 +23,7 @@ class Tests(unittest.TestCase):
     def test_loopback_public_attribution_and_explicit_fake_fixtures_are_allowed(self):
         text = "http://127.0.0.1:8000/v1 http://[::1]:8000/v1 " + "owner@" + "users.noreply.github.com"
         self.assertEqual(findings(text, "README.md"), [])
+        self.assertEqual(findings("noreply@" + "github.com", "README.md"), [])
         fixture = "http://" + "user:pass@127.0.0.1:8000/v1 Bearer " + "offline-secret"
         self.assertEqual(findings(fixture, "benchmarks/tests/test_transport.py"), [])
         self.assertEqual(findings("Bearer " + "local-test-secret", "benchmarks/tests/test_transport.py"), [])
@@ -39,6 +40,11 @@ class Tests(unittest.TestCase):
             self.assertNotIn(private, publication_paths(root))
             subprocess.run(["git", "add", "--force", "private/credentials.json"], cwd=root, check=True)
             self.assertIn(private, publication_paths(root))
+
+    def test_artifact_container_metadata_is_blocked(self):
+        text = '{"container_' + 'id":"fixture","id":"' + 'a' * 64 + '"}'
+        rules = {rule for rule, _ in findings(text, "artifacts/state.json")}
+        self.assertEqual(rules, {"operational metadata in public artifact", "container identity in public artifact"})
 
 
 if __name__ == "__main__":

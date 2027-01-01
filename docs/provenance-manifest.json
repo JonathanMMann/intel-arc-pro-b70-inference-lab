@@ -1277,7 +1277,7 @@
     },
     {
       "path": "docs/contributing-results.md",
-      "sha256": "642cb22e79cd8a16c17cd0288522115d4457fe0c52cc10a7605b90e3a24f740e",
+      "sha256": "1e321fcd2abc9c6158647a2c3cd313dd04497000195a59e07d2bb62bb2c3350d",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/contributing-results.md",
@@ -1547,7 +1547,7 @@
     },
     {
       "path": "tools/publication_privacy.py",
-      "sha256": "f21181f905a772fb2e5bce3c2b3cd14a4e4c46cdf7cd9ff20e395eeb26f67770",
+      "sha256": "905aee9758843a366b51e3fc3a5482b4240697da0d51bace6f72df3f369c25e6",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "tools/publication_privacy.py",
@@ -1557,7 +1557,7 @@
     },
     {
       "path": "tools/tests/test_publication_privacy.py",
-      "sha256": "826716db67739c151bf52a0004c1ea52cf00561abbd5519955de9c914e8965f4",
+      "sha256": "462180705f451f8ff38d4841183bbf575baf30c3717ee2bddb378db32b8d8652",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "tools/tests/test_publication_privacy.py",
@@ -1567,13 +1567,43 @@
     },
     {
       "path": ".github/workflows/validate.yml",
-      "sha256": "d2dab6b214bb6d47800da7d8578fa4711696538037108031d801066973ed78c4",
+      "sha256": "448ce4c27c2db0942aadbb0d8344ddf23f70eda0eddf5c4cdd0d5b5929bb68c4",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": ".github/workflows/validate.yml",
       "source_commit": null,
       "license": "MIT",
       "local_modifications": "Public-repository-only standard Ubuntu validation; private jobs skipped; no artifact/cache uploads"
+    },
+    {
+      "path": "tools/audit_git_history.py",
+      "sha256": "c3265c4859bc3c6668c7db25e5ac6d52de0cc003dec56eae9dfd21dd7a35e63a",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "tools/audit_git_history.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Complete-history privacy audit and regression checks; sensitive values never logged"
+    },
+    {
+      "path": "tools/tests/test_history_privacy.py",
+      "sha256": "084b5f7ed92c2afcc2f0e047277a0232caa13494933878076f493489df0ea118",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "tools/tests/test_history_privacy.py",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Complete-history privacy audit and regression checks; sensitive values never logged"
+    },
+    {
+      "path": "docs/history-privacy-cleanup.md",
+      "sha256": "011c31502ae266a7e20e34e39c460822188e1507d60efcb4423eb07d3f1c7301",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": "docs/history-privacy-cleanup.md",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Complete-history privacy audit and regression checks; sensitive values never logged"
     }
   ],
   "excluded_from_public_tree": [

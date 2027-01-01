@@ -22,6 +22,8 @@ PATTERNS = {
 URLS = re.compile(r"https?://[^\s\"'<>\\]+")
 IPV4 = re.compile(r"(?<![\w.])(?:\d{1,3}\.){3}\d{1,3}(?![\w.])")
 PRIVATE_NETWORKS = [ipaddress.ip_network(value) for value in ("10.0.0.0/8", "172.16.0.0/12", "192.168.0.0/16")]
+OPERATIONAL_FIELDS = re.compile(r'"(?:container_id|container_ids|container_name|hostname|machine_id|machine_uuid|other_active_services|NetworkSettings|HostConfig|Mounts)"\s*:')
+CONTAINER_ID = re.compile(r'"id"\s*:\s*"[0-9a-f]{64}"')
 PRIVATE_NAMES = {".env", "api-key", "id_rsa", "id_ed25519", "credentials.json", "secrets.json"}
 
 
@@ -42,7 +44,7 @@ def findings(text, relative):
             value = match.group(0)
             if rule == "email address":
                 domain = value.rsplit("@", 1)[1].lower()
-                if domain.endswith(".noreply.github.com") or domain in {"users.noreply.github.com", "example.com", "example.org", "example.net"} or domain.endswith((".test", ".invalid")):
+                if value.lower() == "noreply@github.com" or domain.endswith(".noreply.github.com") or domain in {"users.noreply.github.com", "example.com", "example.org", "example.net"} or domain.endswith((".test", ".invalid")):
                     continue
             if rule == "bearer credential" and (relative.startswith("benchmarks/tests/") or Path(relative).name.startswith("test_")):
                 if value.split(None, 1)[1].startswith(("offline-", "fixture-", "local-test-")):
@@ -72,6 +74,10 @@ def findings(text, relative):
         if address.is_private and not (address.is_loopback or address.is_unspecified or documentation):
             add("private service URL", match.start())
     if relative.startswith("artifacts/"):
+        for pattern, rule in ((OPERATIONAL_FIELDS, "operational metadata in public artifact"),
+                              (CONTAINER_ID, "container identity in public artifact")):
+            for match in pattern.finditer(text):
+                add(rule, match.start())
         for match in IPV4.finditer(text):
             try:
                 address = ipaddress.ip_address(match.group(0))

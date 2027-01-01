@@ -40,3 +40,8 @@ runner, a ten-minute timeout and read-only repository permissions, with no cache
 or artifact uploads. Standard runners in public repositories are free under
 [GitHub's current billing rules](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
 Private-repository jobs are skipped. All checks also remain available locally.
+
+Run `python3 tools/audit_git_history.py` on a complete clone before publishing
+history changes. It checks the selected ancestry, including deleted file versions
+and author/committer metadata. A clean tip alone does not establish clean history.
+See the [repository-wide history review](history-privacy-cleanup.md).
