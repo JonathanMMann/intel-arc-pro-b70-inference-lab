@@ -33,6 +33,10 @@ incomplete or unverified results are rejected.
 five SVG charts from canonical series records. The web view automatically
 discovers these runs and links those charts; do not hand-edit SVG values.
 `tools/validate_repo.py` checks canonical values against raw phase evidence and
-checks that charts/tables are current. Run these checks locally before publishing.
-No GitHub Actions workflow is configured: chart generation, privacy checks and
-validation run on the local machine, with generated charts committed to Git.
+checks that charts/tables are current. Charts are generated locally and committed
+to Git. The optional cloud validation runs on pushes and pull requests only when
+the event explicitly identifies a public repository. It uses a standard Ubuntu
+runner, a ten-minute timeout and read-only repository permissions, with no cache
+or artifact uploads. Standard runners in public repositories are free under
+[GitHub's current billing rules](https://docs.github.com/en/billing/concepts/product-billing/github-actions).
+Private-repository jobs are skipped. All checks also remain available locally.

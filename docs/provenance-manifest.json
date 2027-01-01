@@ -1277,7 +1277,7 @@
     },
     {
       "path": "docs/contributing-results.md",
-      "sha256": "069a5d3ac82a94ccd0b374c3c20e6c639a1279770eb454adfb415127e1b77e6a",
+      "sha256": "642cb22e79cd8a16c17cd0288522115d4457fe0c52cc10a7605b90e3a24f740e",
       "classification": "original",
       "source_repository": "baseline",
       "source_path": "docs/contributing-results.md",
@@ -1564,6 +1564,16 @@
       "source_commit": null,
       "license": "MIT",
       "local_modifications": "Owner benchmark publication, privacy review or offline validation; runtime secrets excluded"
+    },
+    {
+      "path": ".github/workflows/validate.yml",
+      "sha256": "d2dab6b214bb6d47800da7d8578fa4711696538037108031d801066973ed78c4",
+      "classification": "original",
+      "source_repository": "baseline",
+      "source_path": ".github/workflows/validate.yml",
+      "source_commit": null,
+      "license": "MIT",
+      "local_modifications": "Public-repository-only standard Ubuntu validation; private jobs skipped; no artifact/cache uploads"
     }
   ],
   "excluded_from_public_tree": [
